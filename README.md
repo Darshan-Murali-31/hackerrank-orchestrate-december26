@@ -12,28 +12,58 @@ Read [`problem_statement.md`](./problem_statement.md) for the complete challenge
 
 ---
 
-## Quick Start
+## Quick Start (Install & Run)
 
-Clone the repository and open it at the root.
+### 1. Clone and Install
+Requires **Python 3.12+** and [`uv`](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26.git
+git clone https://github.com/Darshan-Murali-31/hackerrank-orchestrate-december26.git
 cd hackerrank-orchestrate-december26
+uv venv
 ```
 
-Start your AI coding tool from the repository root. Follow the per-turn logging format in [`AGENTS.md`](./AGENTS.md).
+Activate the virtual environment and install dependencies from [`code/requirements.txt`](./code/requirements.txt):
 
-Build your agent and evaluator in `code/`. Use the Python starter files or another language, and document your setup and run commands in your solution README.
+**Windows (PowerShell)**
+```powershell
+.venv\Scripts\Activate.ps1
+uv pip install -r code/requirements.txt
+```
 
-- Read the supplied files in `dataset/` and use the sample requests and worked plans to check your implementation.
-- Generate one campaign plan for each request in `dataset/marketing_requests.csv`. Write the generated file to `output.csv` in the repository root.
-- Run your evaluator on the agent traces for the scored requests and include the results in `code.zip`.
-
-After implementing the Python starter, run it with the command below.
-
+**macOS / Linux**
 ```bash
-python3 code/main.py
+source .venv/bin/activate
+uv pip install -r code/requirements.txt
 ```
+
+Create a `.env` file at the repository root with your Gemini API key:
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+### 2. How to Run
+- **Run a single case** (writes to a custom file without overwriting `output.csv`):
+  ```bash
+  python code/main.py --cases case_37 --output code/evaluation/single_output.csv
+  ```
+- **Run all 500 scored requests** (generates `output.csv` at the repository root, with a `$5.00` cost cap):
+  ```bash
+  python code/main.py --max-cost 5.0 --output output.csv
+  ```
+- **Resume an interrupted run** (from `code/.cache/run_checkpoint.jsonl`):
+  ```bash
+  python code/main.py --resume --max-calls 120 --max-cost 5.0 --output output.csv
+  ```
+- **Run the evaluator and unit tests**:
+  ```bash
+  python code/evaluation/main.py --requests dataset/marketing_requests.csv --output output.csv --report code/evaluation/evaluation.md
+  python -m unittest discover -s code/tests -v
+  python code/evaluate_samples.py
+  python code/verifier.py
+  ```
+
+See [`code/README.md`](./code/README.md) for architecture details, file descriptions, and troubleshooting. Start your AI coding tool from the repository root and follow the per-turn logging format in [`AGENTS.md`](./AGENTS.md).
 
 The blank template at [`dataset/output.csv`](./dataset/output.csv) shows the required header. Submit the `output.csv` generated at the repository root.
 
