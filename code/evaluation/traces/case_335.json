@@ -1,0 +1,81 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_852"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 245
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 490
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_335",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"allocation_usd\":75}]",
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_852\"},\"spend_usd\":530.74,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":5.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":245}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_853\"},\"spend_usd\":530.74,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.89,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":490}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_335\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_case_return_rate <= 10.0%, cutoff 2026-05-14.\"},{\"source_id\":\"scope_852\",\"detail\":\"Eligible scope Mumbai (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"scope_853\",\"detail\":\"Eligible scope Delhi NCR (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"delivery_1619\",\"detail\":\"ad_33 in scope_852 on 2026-02-21: spend $530.74, clicks 1915, impressions 106000.\"},{\"source_id\":\"outcome-report_3406\",\"detail\":\"ad_33 (delivery_1619) retained_eligible_stack_case_order=119 (reported 2026-02-28).\"},{\"source_id\":\"secondary-report_1688\",\"detail\":\"ad_33 (delivery_1619) eligible_case_return_rate: 14/245 over 7d (reported 2026-03-02).\"},{\"source_id\":\"ad-limit_283\",\"detail\":\"Ad limit for ad_33 in scope_852: max_spend_usd=$0.0 (Updated operations approval for compatible case models in serviceable pin codes. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1620\",\"detail\":\"ad_34 in scope_853 on 2026-02-21: spend $530.74, clicks 3552, impressions 122540.\"},{\"source_id\":\"outcome-report_3408\",\"detail\":\"ad_34 (delivery_1620) retained_eligible_stack_case_order=77 (reported 2026-02-28).\"},{\"source_id\":\"secondary-report_1689\",\"detail\":\"ad_34 (delivery_1620) eligible_case_return_rate: 35/490 over 7d (reported 2026-03-03).\"},{\"source_id\":\"ad-limit_285\",\"detail\":\"Ad limit for ad_34 in scope_853: max_spend_usd=$75.0 (Approved local backup capacity.).\"}]",
+    "rationale": "The request asks which additional spend we can actually use for retained eligible case orders before the next operating cutoff. Based on the deterministic allocations, the budget requested is USD 150.0, the deterministic allocation is USD 75.0 for ad_variant_id ad_34 under scope_853, and the deterministic unallocated budget is USD 75.0. For historical context, ad_33 under scope_852 had a spend_usd of 530.74, 119 qualifying outcomes, a cost per outcome of 4.46 USD, and a secondary eligible case return rate of 5.71 percent (numerator 14, denominator 245, meeting the <= 10.0 limit). However, ad-limit_283 set the max_spend_usd for scope_852 to 0.0 with remaining_capacity of 0.0 on 2026-05-13 due to local availability limits that cannot be transferred. Meanwhile, ad_34 under scope_853 has an approved local backup capacity under ad-limit_285 of USD 75.0, with a historical spend_usd of 530.74, 77 qualifying outcomes, a cost per outcome of 6.89 USD, and a secondary eligible case return rate of 7.14 percent (numerator 35, denominator 490, meeting the <= 10.0 limit). Therefore, the additional spend we can actually use is limited to the USD 75.0 deterministic allocation on scope_853."
+  }
+}

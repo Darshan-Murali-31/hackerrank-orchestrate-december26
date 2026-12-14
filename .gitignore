@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*/__pycache__/
+*.pyc
+code/.cache/
+code/evaluation/frames/
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript/
+chat_transcript.zip
+output.csv
+code.zip

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_879"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 567
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 217
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_367",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_880\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_879\"},\"spend_usd\":742.91,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":567}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_880\"},\"spend_usd\":742.91,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":217}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_367\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-03.\"},{\"source_id\":\"scope_879\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"scope_880\",\"detail\":\"Eligible scope Boston (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_1664\",\"detail\":\"ad_13 in scope_879 on 2026-05-15: spend $742.91, clicks 1646, impressions 62703.\"},{\"source_id\":\"outcome-report_3499\",\"detail\":\"ad_13 (delivery_1664) first_fulfilled_attributed_app_order=133 (reported 2026-05-19).\"},{\"source_id\":\"secondary-report_1733\",\"detail\":\"ad_13 (delivery_1664) seven_day_uninstall_rate: 42/567 over 7d (reported 2026-05-23).\"},{\"source_id\":\"ad-limit_301\",\"detail\":\"Ad limit for ad_13 in scope_879: max_spend_usd=$0.0 (Updated operations approval for participating store pickup slots. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1665\",\"detail\":\"ad_12 in scope_880 on 2026-05-15: spend $742.91, clicks 1490, impressions 59982.\"},{\"source_id\":\"outcome-report_3501\",\"detail\":\"ad_12 (delivery_1665) first_fulfilled_attributed_app_order=91 (reported 2026-05-19).\"},{\"source_id\":\"secondary-report_1734\",\"detail\":\"ad_12 (delivery_1665) seven_day_uninstall_rate: 14/217 over 7d (reported 2026-05-23).\"},{\"source_id\":\"ad-limit_303\",\"detail\":\"Ad limit for ad_12 in scope_880: max_spend_usd=$65.0 (Approved local backup capacity.).\"}]",
+    "rationale": "For the request with a budget_usd of 130.0, the deterministic allocation assigns 65.0 USD to ad_12 under scope_880 (Boston), resulting in a deterministic_unallocated_budget_usd of 65.0. For scope_879 (Seattle), ad_13 has an updated operations approval limit of 0.0 USD spend capacity per ad-limit_301 due to local pickup slot availability constraints. Historical spend for ad_13 was 742.91 USD with 133 qualifying outcomes, cost_per_outcome of 5.59 USD, and a seven_day_uninstall_rate of 7.41 percent (numerator 42, denominator 567). Historical spend for ad_12 was 742.91 USD with 91 qualifying outcomes, cost_per_outcome of 8.16 USD, and a seven_day_uninstall_rate of 6.45 percent (numerator 14, denominator 217). Therefore, only the 65.0 USD allocated to scope_880 can be used."
+  }
+}

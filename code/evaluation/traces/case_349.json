@@ -1,0 +1,81 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": false,
+          "numerator": 93,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80.0,
+          "meets_limit": true,
+          "numerator": 104,
+          "denominator": 130
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_349",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":77.5,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":false,\"numerator\":93,\"denominator\":120}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":80.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80.0,\"meets_limit\":true,\"numerator\":104,\"denominator\":130}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_349\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit intended_audience_share_of_delivered_guides >= 80.0%, cutoff 2026-02-20.\"},{\"source_id\":\"scope_507\",\"detail\":\"Eligible scope United States (LinkedIn/linkedin_feed, cap $140).\"},{\"source_id\":\"delivery_1086\",\"detail\":\"ad_24 in scope_507 on 2026-02-06: spend $631.08, clicks 1077, impressions 31735.\"},{\"source_id\":\"outcome-report_2256\",\"detail\":\"ad_24 (delivery_1086) unique_confirmed_intended_guide_download=126 (reported 2026-02-12).\"},{\"source_id\":\"secondary-report_2501\",\"detail\":\"ad_24 (delivery_1086) intended_audience_share_of_delivered_guides: 93/120 over 7d (reported 2026-02-19).\"},{\"source_id\":\"delivery_1087\",\"detail\":\"ad_25 in scope_507 on 2026-02-06: spend $631.08, clicks 653, impressions 39109.\"},{\"source_id\":\"outcome-report_2258\",\"detail\":\"ad_25 (delivery_1087) unique_confirmed_intended_guide_download=90 (reported 2026-02-12).\"},{\"source_id\":\"secondary-report_2502\",\"detail\":\"ad_25 (delivery_1087) intended_audience_share_of_delivered_guides: 104/130 over 7d (reported 2026-02-19).\"}]",
+    "rationale": "For the requested budget of USD 140.0 under case_349, the deterministic allocation assigns the entire budget of USD 140.0 to ad_variant_id ad_25. Historical decision metrics show that ad_24 had a spend of USD 631.08, 126 qualifying outcomes, a cost per outcome of USD 5.01, and an intended audience share of delivered guides of 77.5% (numerator 93, denominator 120, failing the >= 80.0% limit). Meanwhile, ad_25 had a historical spend of USD 631.08, 90 qualifying outcomes, a cost per outcome of USD 7.01, and an intended audience share of delivered guides of 80.0% (numerator 104, denominator 130, meeting the >= 80.0% limit)."
+  }
+}

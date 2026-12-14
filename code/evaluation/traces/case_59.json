@@ -1,0 +1,81 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 26.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 47,
+          "denominator": 799
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 46.65,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 970
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_59",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_340\"},\"spend_usd\":1024.2,\"qualifying_outcomes\":220,\"primary\":{\"name\":\"net_value\",\"value\":26.0,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":47,\"denominator\":799}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_340\"},\"spend_usd\":1024.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"net_value\",\"value\":46.65,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":970}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_59\",\"detail\":\"Budget $135, objective net_value, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-24.\"},{\"source_id\":\"scope_340\",\"detail\":\"Eligible scope Los Angeles (Instagram/instagram_feed, cap $135).\"},{\"source_id\":\"delivery_831\",\"detail\":\"ad_102 in scope_340 on 2026-07-10: spend $1024.2, clicks 1658, impressions 88982.\"},{\"source_id\":\"outcome-report_1666\",\"detail\":\"ad_102 (delivery_831) fulfilled_paid_featured_tiramisu_drink_order=220 (reported 2026-07-16).\"},{\"source_id\":\"secondary-report_900\",\"detail\":\"ad_102 (delivery_831) paid_pickup_cancellation_rate: 47/799 over 3d (reported 2026-07-16).\"},{\"source_id\":\"ad-limit_739\",\"detail\":\"Ad limit for ad_102 in scope_340: max_spend_usd=$135.0 (Signed account finance terms for this full $135 booking. Contribution is $6.30 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"},{\"source_id\":\"delivery_832\",\"detail\":\"ad_101 in scope_340 on 2026-07-10: spend $1024.2, clicks 2996, impressions 71155.\"},{\"source_id\":\"outcome-report_1668\",\"detail\":\"ad_101 (delivery_832) fulfilled_paid_featured_tiramisu_drink_order=160 (reported 2026-07-16).\"},{\"source_id\":\"secondary-report_901\",\"detail\":\"ad_101 (delivery_832) paid_pickup_cancellation_rate: 60/970 over 3d (reported 2026-07-16).\"},{\"source_id\":\"ad-limit_737\",\"detail\":\"Ad limit for ad_101 in scope_340: max_spend_usd=$135.0 (Signed account finance terms for this full $135 booking. Contribution is $9.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"}]",
+    "rationale": "For the requested budget allocation of $135.00 under case_59, we evaluate the two reservation options (ad_101 and ad_102) based on the signed contribution terms, historical outcomes per historical ad dollar, and the secondary cancellation rate limit of 8.0%. For ad_101 (source ad-limit_737), historical spend is $1024.20 with 160 qualifying outcomes, yielding approximately 0.15622046475 qualifying outcomes per historical ad dollar. With a reservation price of $135.00, the projected whole qualifying outcomes are floor(135.00 * (160 / 1024.20)) = 21. The signed contribution before incentives is $9.20 per order. Subtracting the incentive cost of $0.55 per order leaves $8.65 per order. Total contribution is 21 * 8.65 = $181.65. Subtracting the reservation price of $135.00 gives a net value of $46.65. Its confirmed paid_pickup_cancellation_rate is 6.19% (numerator 60, denominator 970), which meets the <= 8.0% limit. For ad_102 (source ad-limit_739), historical spend is $1024.20 with 220 qualifying outcomes, yielding approximately 0.21480181605 qualifying outcomes per historical ad dollar. With a reservation price of $135.00, the projected whole qualifying outcomes are floor(135.00 * (220 / 1024.20)) = 28. The signed contribution before incentives is $6.30 per order. Subtracting the incentive cost of $0.55 leaves $5.75 per order. Total contribution is 28 * 5.75 = $161.00. Subtracting the reservation price of $135.00 gives a net value of $26.00. Its confirmed paid_pickup_cancellation_rate is 5.88% (numerator 47, denominator 799), which also meets the <= 8.0% limit. Both alternatives offer positive net value within the cancellation ceiling, but ad_101 provides the superior net economic booking of $46.65 compared to ad_102's $26.00 and is therefore selected for the full $135.00 allocation."
+  }
+}

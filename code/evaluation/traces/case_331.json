@@ -1,0 +1,85 @@
+{
+  "case_id": "case_331",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_85",
+    "ad_86",
+    "ad_91"
+  ],
+  "output_row": {
+    "case_id": "case_331",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":224}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1243\"},\"spend_usd\":778.61,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":6.9,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":406}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"visual_and_layout\",\"reference\":\"ad_91\",\"proposed_change\":\"Incorporate a clean flat-lay product presentation showcasing apparel items clearly on a plain background, inspired by the structural composition of the peer ad while maintaining Flipkart branding and copy.\",\"reason\":\"Peer ad_91 utilizes a structured flat-lay format for ethnic wear which cleanly highlights the product categories, and ad_85 can adopt this structural layout to improve visual engagement for first-time apparel shoppers.\",\"source_id\":\"ad_91\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_331\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-21.\"},{\"source_id\":\"scope_1243\",\"detail\":\"Eligible scope Hyderabad (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_2184\",\"detail\":\"ad_85 in scope_1243 on 2026-11-10: spend $778.61, clicks 2191, impressions 111020.\"},{\"source_id\":\"outcome-report_4588\",\"detail\":\"ad_85 (delivery_2184) first_paid_delivered_eligible_app_order=147 (reported 2026-11-15).\"},{\"source_id\":\"secondary-report_2221\",\"detail\":\"ad_85 (delivery_2184) first_order_delivery_failure_rate: 14/224 over 3d (reported 2026-11-15).\"},{\"source_id\":\"delivery_2185\",\"detail\":\"ad_86 in scope_1243 on 2026-11-10: spend $778.61, clicks 1855, impressions 98899.\"},{\"source_id\":\"outcome-report_4590\",\"detail\":\"ad_86 (delivery_2185) first_paid_delivered_eligible_app_order=119 (reported 2026-11-15).\"},{\"source_id\":\"secondary-report_2222\",\"detail\":\"ad_86 (delivery_2185) first_order_delivery_failure_rate: 28/406 over 3d (reported 2026-11-13).\"},{\"source_id\":\"ad_91\",\"detail\":\"Ad ad_91 (peer): media=media/meesho/first-order-offer-953573607005202.jpg.\"}]",
+    "rationale": "Yes. Comparing the peer ad (ad_91) and the client campaign (campaign_19), the goal for both is driving a first app order/first-order offer with app incentives. The audience for both is shoppers looking for introductory deals, and the measurement window covers initial conversions. However, per strict rule 5, we never transfer the peer's specific offer, price, discount, or copy wording. Regarding client spend and historical performance using delivery_2187 as reference extract: ad_85 achieved a spend of USD 778.61, 147 qualifying outcomes, a primary cost per outcome of USD 5.30, and a secondary first-order delivery failure rate of 6.25% (numerator 14, denominator 224, meeting the <= 10.0% limit). ad_86 achieved a spend of USD 778.61, 119 qualifying outcomes, a primary cost per outcome of USD 6.54, and a secondary failure rate of 6.90% (numerator 28, denominator 406, meeting the limit). For the current request allocation, ad_85 receives the budget of USD 120.00 on scope_1243 (distinct from historical spend_usd of USD 778.61), while unallocated budget is USD 0.00."
+  }
+}

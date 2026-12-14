@@ -1,0 +1,81 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 672
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_306",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":546}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1232\"},\"spend_usd\":1292.2,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":14,\"denominator\":672}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_306\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff 2026-09-19.\"},{\"source_id\":\"scope_1232\",\"detail\":\"Eligible scope designated area A (Facebook/facebook_feed, cap $140).\"},{\"source_id\":\"delivery_2169\",\"detail\":\"ad_63 in scope_1232 on 2026-09-08: spend $1292.2, clicks 2324, impressions 76174.\"},{\"source_id\":\"outcome-report_4556\",\"detail\":\"ad_63 (delivery_2169) eligible_attributed_first_app_open=266 (reported 2026-09-11).\"},{\"source_id\":\"secondary-report_2209\",\"detail\":\"ad_63 (delivery_2169) install_eligibility_rejection_rate: 14/546 over 3d (reported 2026-09-11).\"},{\"source_id\":\"delivery_2170\",\"detail\":\"ad_64 in scope_1232 on 2026-09-08: spend $1292.2, clicks 2529, impressions 83972.\"},{\"source_id\":\"outcome-report_4558\",\"detail\":\"ad_64 (delivery_2170) eligible_attributed_first_app_open=210 (reported 2026-09-11).\"},{\"source_id\":\"secondary-report_2210\",\"detail\":\"ad_64 (delivery_2170) install_eligibility_rejection_rate: 14/672 over 3d (reported 2026-09-14).\"}]",
+    "rationale": "No. Comparing delivery_2172 (goal: cost_per_outcome, audience: Adult football fans checking the fantasy contest format on Facebook mobile iOS in designated area A, measurement window: historical campaign period) against the past campaign report reveals differences in goals, audience segments, and measurement windows. Therefore, delivery_2172 does not provide a usable benchmark for this client. For spending of the requested budget of USD 140.0 (note historical spend_usd was 1292.2 for ad_63 and 1292.2 for ad_64 in deterministic_decision_metrics), allocation is directed to scope_1232 (ad_63) with an allocation of USD 140.0, achieving a cost per outcome of 4.86 USD and an install eligibility rejection rate of 2.56 percent (numerator 14, denominator 546), meeting the secondary limit of <= 5.0 percent."
+  }
+}

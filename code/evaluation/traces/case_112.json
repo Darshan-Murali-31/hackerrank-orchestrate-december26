@@ -1,0 +1,84 @@
+{
+  "case_id": "case_112",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_172",
+        "scope": {
+          "scope_id": "scope_204"
+        },
+        "spend_usd": 863.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 904
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_172",
+    "ad_85"
+  ],
+  "output_row": {
+    "case_id": "case_112",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_172\",\"scope\":{\"scope_id\":\"scope_204\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_204\"},\"spend_usd\":863.12,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":605}},{\"ad_variant_id\":\"ad_172\",\"scope\":{\"scope_id\":\"scope_204\"},\"spend_usd\":863.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":904}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_86\",\"element\":\"ad_copy\",\"proposed_change\":\"Add the opening prefix line 'Check delivery for your PIN code before browsing the first-order offer.' and change the CTA from 'Shop Now' to 'Learn More'.\",\"reason\":\"Applying the proven copy and CTA update from the A/B test (ad_172 vs ad_85) to ad_86 can help improve cost per first paid delivered eligible app order, replicating the drop from USD 7.71 to USD 3.85.\",\"source_id\":\"ab-test_112\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_112\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check delivery for your PIN code before browsing the first-order offer.\\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\",\"cta\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Arm 1 (ad_85) generated a spend of USD 863.12 with 112 qualifying outcomes at a cost per outcome of USD 7.71 and a first order delivery failure rate of 9.09% (numerator 55, denominator 605). Arm 2 (ad_172) generated a spend of USD 863.12 with 224 qualifying outcomes at a cost per outcome of USD 3.85 and a first order delivery failure rate of 8.85% (numerator 80, denominator 904).\",\"decision_rule\":\"The treatment successfully lowered cost per completed first app order from USD 7.71 to USD 3.85 while keeping the secondary failure rate at 8.85%, which meets the <= 10.0% limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_112\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-20.\"},{\"source_id\":\"scope_204\",\"detail\":\"Eligible scope Hyderabad (Google Ads/google_display, cap $120).\"},{\"source_id\":\"delivery_640\",\"detail\":\"ad_85 in scope_204 on 2026-07-25: spend $863.12, clicks 3267, impressions 135908.\"},{\"source_id\":\"outcome-report_1336\",\"detail\":\"ad_85 (delivery_640) first_paid_delivered_eligible_app_order=112 (reported 2026-07-30).\"},{\"source_id\":\"secondary-report_734\",\"detail\":\"ad_85 (delivery_640) first_order_delivery_failure_rate: 55/605 over 3d (reported 2026-08-04).\"},{\"source_id\":\"delivery_641\",\"detail\":\"ad_172 in scope_204 on 2026-07-25: spend $863.12, clicks 3629, impressions 135908.\"},{\"source_id\":\"outcome-report_1338\",\"detail\":\"ad_172 (delivery_641) first_paid_delivered_eligible_app_order=224 (reported 2026-07-30).\"},{\"source_id\":\"secondary-report_735\",\"detail\":\"ad_172 (delivery_641) first_order_delivery_failure_rate: 80/904 over 3d (reported 2026-08-04).\"},{\"source_id\":\"ab-test_112\",\"detail\":\"Completed A/B comparison ab-test_112 across deliveries ['delivery_640'].\"}]",
+    "rationale": "For campaign_19, the request specifies a budget of USD 120.0, which is allocated entirely to ad_172 (USD 120.0 allocation_usd, leaving 0.0 unallocated_budget_usd). Historically in ab-test_112, ad_85 (control) achieved 112 qualifying outcomes at USD 863.12 spend with a cost per outcome of USD 7.71 and a first_order_delivery_failure_rate of 9.09% (55/605), while ad_172 (treatment) achieved 224 qualifying outcomes at USD 863.12 spend with a cost per outcome of USD 3.85 and a first_order_delivery_failure_rate of 8.85% (80/904). Both variants successfully met the secondary limit of <= 10.0%. We can claim that the creative edit introducing the opening line and updating the CTA to 'Learn More' successfully halved the cost per completed first app order from USD 7.71 to USD 3.85."
+  }
+}

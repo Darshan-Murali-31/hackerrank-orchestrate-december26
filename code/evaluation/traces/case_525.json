@@ -1,0 +1,84 @@
+{
+  "case_id": "case_525",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "spend_usd": 230.56,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_601"
+        },
+        "spend_usd": 273.8,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_107",
+    "ad_108"
+  ],
+  "output_row": {
+    "case_id": "case_525",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_601\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_601\"},\"spend_usd\":230.56,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":564}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_601\"},\"spend_usd\":273.8,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":380}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_107\",\"element\":\"ad_copy\",\"reference\":\"ad_107\",\"proposed_change\":\"Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.\",\"reason\":\"Ad ad_107 recorded a spend of USD 230.56 with a settled qualifying outcome count of zero, whereas ad_108 achieved 52 qualifying outcomes with a cost per outcome of USD 5.27 and a spend of USD 273.80. Since ad_107 has a settled count of zero, a follow-up creative test is recommended.\",\"source_id\":\"ad_107\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_525\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit live_mode_misrouting_rate <= 2.0%, cutoff 2026-10-21.\"},{\"source_id\":\"scope_601\",\"detail\":\"Eligible scope US Eastern (YouTube/youtube_in_feed, cap $140).\"},{\"source_id\":\"delivery_1229\",\"detail\":\"ad_107 in scope_601 on 2026-10-09: spend $230.56, clicks 1281, impressions 24113.\"},{\"source_id\":\"outcome-report_2575\",\"detail\":\"ad_107 (delivery_1229) first_completed_assigned_test_mode_checkout=None (reported 2026-10-18).\"},{\"source_id\":\"secondary-report_1298\",\"detail\":\"ad_107 (delivery_1229) live_mode_misrouting_rate: 0/564 over 3d (reported 2026-10-13).\"},{\"source_id\":\"delivery_1230\",\"detail\":\"ad_108 in scope_601 on 2026-10-09: spend $273.8, clicks 1058, impressions 29116.\"},{\"source_id\":\"outcome-report_2574\",\"detail\":\"ad_108 (delivery_1230) first_completed_assigned_test_mode_checkout=52 (reported 2026-10-13).\"},{\"source_id\":\"secondary-report_1299\",\"detail\":\"ad_108 (delivery_1230) live_mode_misrouting_rate: 0/380 over 3d (reported 2026-10-13).\"},{\"source_id\":\"ad-limit_117\",\"detail\":\"Ad limit for ad_108 in scope_601: max_spend_usd=$70.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_107\",\"detail\":\"Ad ad_107 (campaign): media=media/stripe/share-a-payment-link-1683921193299585.mp4.\"}]",
+    "rationale": "For campaign_23 under case_525, the total campaign budget is USD 620 with a testing allowance of up to USD 310. The request budget is USD 140.00 with an allocation of USD 70.00 and an unallocated budget of USD 70.00. This is distinct from historical spend figures: ad_107 spent USD 230.56 with 0 qualifying outcomes and a secondary live_mode_misrouting_rate of 0.0 percent (0/564), while ad_108 spent USD 273.80 with 52 qualifying outcomes, a cost per outcome of USD 5.27, and a secondary live_mode_misrouting_rate of 0.0 percent (0/380). Following the account note, because ad_107 has a settled count of zero, a follow-up creative test is recommended for ad_107 only."
+  }
+}

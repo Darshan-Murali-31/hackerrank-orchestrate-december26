@@ -1,0 +1,81 @@
+{
+  "case_id": "case_400",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_902"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_903"
+        },
+        "spend_usd": 631.86,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 576
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_400",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"spend_usd\":631.86,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":432}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_903\"},\"spend_usd\":631.86,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":576}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_400\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-08-20.\"},{\"source_id\":\"scope_902\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, no scope cap).\"},{\"source_id\":\"scope_903\",\"detail\":\"Eligible scope West Coast (LinkedIn/linkedin_feed, cap $95).\"},{\"source_id\":\"delivery_1698\",\"detail\":\"ad_46 in scope_902 on 2025-12-06: spend $631.86, clicks 1184, impressions 44384.\"},{\"source_id\":\"outcome-report_3569\",\"detail\":\"ad_46 (delivery_1698) unique_confirmed_ai_factory_guide_download=108 (reported 2025-12-09).\"},{\"source_id\":\"secondary-report_1767\",\"detail\":\"ad_46 (delivery_1698) failed_guide_delivery_rate: 24/432 over 3d (reported 2025-12-10).\"},{\"source_id\":\"ad-limit_325\",\"detail\":\"Ad limit for ad_46 in scope_902: max_spend_usd=$120.0 (Updated operations approval for verified response capacity for the assigned guide. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1699\",\"detail\":\"ad_47 in scope_903 on 2025-12-06: spend $631.86, clicks 1584, impressions 50558.\"},{\"source_id\":\"outcome-report_3571\",\"detail\":\"ad_47 (delivery_1699) unique_confirmed_ai_factory_guide_download=72 (reported 2025-12-09).\"},{\"source_id\":\"secondary-report_1768\",\"detail\":\"ad_47 (delivery_1699) failed_guide_delivery_rate: 33/576 over 3d (reported 2025-12-10).\"},{\"source_id\":\"ad-limit_327\",\"detail\":\"Ad limit for ad_47 in scope_903: max_spend_usd=$60.0 (Approved local backup capacity.).\"}]",
+    "rationale": "For campaign_10 under case_400, the requested request budget for the allocated scope_902 with ad_46 is USD 120.0 (with a deterministic allocation of USD 120.0 and deterministic unallocated budget of USD 0.0), which can actually be used for unique confirmed AI factory guide downloads before the next operating cutoff. This is distinct from the historical spend of USD 631.86 for ad_46 in scope_902 (which yielded 108 qualifying outcomes at a cost per outcome of USD 5.85 and a failed guide delivery rate of 5.56%, meeting the limit of <= 8.0%)."
+  }
+}

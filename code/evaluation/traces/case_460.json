@@ -1,0 +1,131 @@
+{
+  "case_id": "case_460",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 10758.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 1092
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_935"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 6390.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 816
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 169,
+        "primary": {
+          "name": "net_value",
+          "value": 5844.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_936"
+        },
+        "spend_usd": 1253.98,
+        "qualifying_outcomes": 338,
+        "primary": {
+          "name": "net_value",
+          "value": 12942.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_460",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":286,\"primary\":{\"name\":\"net_value\",\"value\":10758.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":63,\"denominator\":1092}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"net_value\",\"value\":6390.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":816}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":169,\"primary\":{\"name\":\"net_value\",\"value\":5844.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.76,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":834}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":338,\"primary\":{\"name\":\"net_value\",\"value\":12942.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":480}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_460\",\"detail\":\"Budget $155, objective net_value, secondary limit coastal_collection_return_rate <= 8.0%, cutoff 2026-06-20.\"},{\"source_id\":\"scope_935\",\"detail\":\"Eligible scope New York (Facebook/facebook_feed, cap $155).\"},{\"source_id\":\"scope_936\",\"detail\":\"Eligible scope New York (Facebook/facebook_feed, cap $0).\"},{\"source_id\":\"delivery_1745\",\"detail\":\"ad_123 in scope_935 on 2026-06-03: spend $1253.98, clicks 4399, impressions 86644.\"},{\"source_id\":\"outcome-report_3668\",\"detail\":\"ad_123 (delivery_1745) retained_eligible_coastal_collection_order=286 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_1814\",\"detail\":\"ad_123 (delivery_1745) coastal_collection_return_rate: 63/1092 over 7d (reported 2026-06-11).\"},{\"source_id\":\"delivery_1746\",\"detail\":\"ad_124 in scope_935 on 2026-06-03: spend $1253.98, clicks 3475, impressions 87461.\"},{\"source_id\":\"outcome-report_3670\",\"detail\":\"ad_124 (delivery_1746) retained_eligible_coastal_collection_order=182 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_1815\",\"detail\":\"ad_124 (delivery_1746) coastal_collection_return_rate: 36/816 over 7d (reported 2026-06-11).\"},{\"source_id\":\"delivery_1747\",\"detail\":\"ad_123 in scope_936 on 2026-06-03: spend $1253.98, clicks 3984, impressions 86824.\"},{\"source_id\":\"outcome-report_3672\",\"detail\":\"ad_123 (delivery_1747) retained_eligible_coastal_collection_order=169 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_1816\",\"detail\":\"ad_123 (delivery_1747) coastal_collection_return_rate: 48/834 over 7d (reported 2026-06-11).\"},{\"source_id\":\"delivery_1748\",\"detail\":\"ad_124 in scope_936 on 2026-06-03: spend $1253.98, clicks 1920, impressions 82790.\"},{\"source_id\":\"outcome-report_3674\",\"detail\":\"ad_124 (delivery_1748) retained_eligible_coastal_collection_order=338 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_1817\",\"detail\":\"ad_124 (delivery_1748) coastal_collection_return_rate: 24/480 over 7d (reported 2026-06-12).\"}]",
+    "rationale": "The next spend of USD 155.00 should be backed by the most efficient qualified delivery for net contribution from retained Coastal Collection orders in scope_935 (New York, mobile, iOS, age 35-54) for ad_variant_id ad_123, which achieved a net value of USD 10758.02 with a spend of USD 1253.98, yielding 286 qualifying outcomes and a return rate of 5.77 percent (numerator 63, denominator 1092), meeting the required limit of <= 8.0 percent. The breakdown that matters is by device and operating system (specifically mobile iOS vs desktop web within New York, scope_935 vs scope_936), as ad_123 on mobile iOS delivered USD 10758.02 in net value compared to only USD 5844.02 on desktop web (scope_936), and max_spend_usd for scope_936 is 0.0, while scope_935 has a max_spend_usd of 155.0. Historical spend (USD 1253.98 for ad_123 in scope_935) differs from the request budget of USD 155.00."
+  }
+}

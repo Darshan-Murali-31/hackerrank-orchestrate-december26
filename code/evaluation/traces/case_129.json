@@ -1,0 +1,81 @@
+{
+  "case_id": "case_129",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_129",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_383\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_383\"},\"spend_usd\":108.27,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":120}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_383\"},\"spend_usd\":108.27,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.83,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":103}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_129\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-02-18.\"},{\"source_id\":\"scope_383\",\"detail\":\"Eligible scope United States (Instagram/instagram_feed, cap $140).\"},{\"source_id\":\"delivery_896\",\"detail\":\"ad_24 in scope_383 on 2026-02-07: spend $108.27, clicks 212, impressions 9984.\"},{\"source_id\":\"outcome-report_1820\",\"detail\":\"ad_24 (delivery_896) unique_confirmed_intended_guide_download=None (reported 2026-02-15).\"},{\"source_id\":\"secondary-report_965\",\"detail\":\"ad_24 (delivery_896) failed_guide_delivery_rate: 7/120 over 3d (reported 2026-02-13).\"},{\"source_id\":\"delivery_897\",\"detail\":\"ad_25 in scope_383 on 2026-02-07: spend $108.27, clicks 261, impressions 8490.\"},{\"source_id\":\"outcome-report_1819\",\"detail\":\"ad_25 (delivery_897) unique_confirmed_intended_guide_download=11 (reported 2026-02-10).\"},{\"source_id\":\"secondary-report_966\",\"detail\":\"ad_25 (delivery_897) failed_guide_delivery_rate: 6/103 over 3d (reported 2026-02-10).\"},{\"source_id\":\"ad-limit_84\",\"detail\":\"Ad limit for ad_25 in scope_383: max_spend_usd=$70.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "We cannot commit the full $140 today. The total budget for the campaign is USD 560, and the deterministic allocation assigns USD 70 to ad_25 for scope_383, leaving USD 70 in deterministic_unallocated_budget_usd. Ad ad_25 achieved 11 qualifying outcomes with a cost per outcome of USD 9.84 across a spend of USD 108.27, and met the secondary metric requirement with a failed_guide_delivery_rate of 5.83 percent (numerator 6, denominator 103), which is below the limit of 8.0 percent. Ad ad_24 spent USD 108.27 with zero confirmed outcomes and a failed_guide_delivery_rate of 5.83 percent (numerator 7, denominator 120). Because we require at least 9 confirmed outcomes before funding an unproven option, and only ad_25 has met this threshold while ad_24 has pending outcomes, we can only fund ad_25 up to its remaining limit of USD 70.0 specified in ad-limit_84, meaning we can commit the remaining USD 70 today rather than the full USD 140 requested."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_204",
+    "ad_205"
+  ],
+  "output_row": {
+    "case_id": "case_536",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_205\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":46,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":220}},{\"ad_variant_id\":\"ad_204\",\"scope\":{\"scope_id\":\"scope_1333\"},\"spend_usd\":362.2,\"qualifying_outcomes\":34,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2.0,\"meets_limit\":true,\"numerator\":0,\"denominator\":275}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_205\",\"element\":\"ad_copy\",\"proposed_change\":\"Use the assigned Stripe Payment Link to complete a test-mode checkout and verify your live-mode misrouting rate remains below 2.0%.\",\"reason\":\"Ad ad_205 achieved 46 qualifying outcomes at a cost per outcome of USD 7.87 and a live_mode_misrouting_rate of 0.0% (denominator 220), outperforming ad_204 which had a cost per outcome of USD 10.65.\",\"source_id\":\"ad_205\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_536\",\"arms\":[\"arm_01 (ad_204)\",\"arm_02 (ad_205)\"],\"varied\":[\"ad_copy and media playback windows: arm_01 delivered media/stripe/get-paid-without-code-956203527035969.mp4 with playback starting at 5434ms (video segments from 00:20 to 00:24), while arm_02 delivered media/stripe/share-a-payment-link-1683921193299585.mp4 with playback starting at 6520ms (video segments from 00:21 to 00:25).\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Ad ad_205 (arm_02) achieved 46 qualifying outcomes at a cost per outcome of USD 7.87 and a live_mode_misrouting_rate of 0.0% (denominator 220), whereas ad_204 (arm_01) achieved 34 qualifying outcomes at a cost per outcome of USD 10.65 and a live_mode_misrouting_rate of 0.0% (denominator 275).\",\"decision_rule\":\"Select the variant with the lower cost per outcome while maintaining a live_mode_misrouting_rate <= 2.0%.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Use the assigned Stripe Payment Link to complete a test-mode checkout.\\\" media=media/stripe/share-a-payment-link-1683921193299585.mp4 [6520-25800ms] cta=\\\"Sign Up\\\"\",\"Treatment: copy=\\\"Use the assigned Stripe Payment Link to complete a test-mode checkout and verify your setup instantly.\\\" media=media/stripe/share-a-payment-link-1683921193299585.mp4 [6520-25800ms] cta=\\\"Sign Up\\\"\"],\"control\":{\"ad_copy\":\"Use the assigned Stripe Payment Link to complete a test-mode checkout.\",\"media_path\":\"media/stripe/share-a-payment-link-1683921193299585.mp4\",\"start_ms\":6520,\"end_ms\":25800,\"cta\":\"Sign Up\"},\"treatment\":{\"ad_copy\":\"Use the assigned Stripe Payment Link to complete a test-mode checkout and verify your setup instantly.\",\"media_path\":\"media/stripe/share-a-payment-link-1683921193299585.mp4\",\"start_ms\":6520,\"end_ms\":25800,\"cta\":\"Sign Up\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\",\"placement\"],\"decision_rule\":\"Adopt treatment if cost per outcome is <= 7.50 USD and live_mode_misrouting_rate is <= 2.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_536\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit live_mode_misrouting_rate <= 2.0%, cutoff 2026-10-23.\"},{\"source_id\":\"scope_1333\",\"detail\":\"Eligible scope US Eastern (LinkedIn/linkedin_feed, cap $140).\"},{\"source_id\":\"delivery_2309\",\"detail\":\"ad_205 in scope_1333 on 2026-10-09: spend $362.2, clicks 525, impressions 28350.\"},{\"source_id\":\"outcome-report_5244\",\"detail\":\"ad_205 (delivery_2309) first_completed_assigned_test_mode_checkout=46 (reported 2026-10-23).\"},{\"source_id\":\"secondary-report_2326\",\"detail\":\"ad_205 (delivery_2309) live_mode_misrouting_rate: 0/220 over 3d (reported 2026-10-15).\"},{\"source_id\":\"ad-limit_849\",\"detail\":\"Ad limit for ad_205 in scope_1333: max_spend_usd=$140.0 (Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_2310\",\"detail\":\"ad_204 in scope_1333 on 2026-10-09: spend $362.2, clicks 520, impressions 23628.\"},{\"source_id\":\"outcome-report_5245\",\"detail\":\"ad_204 (delivery_2310) first_completed_assigned_test_mode_checkout=34 (reported 2026-10-23).\"},{\"source_id\":\"secondary-report_2327\",\"detail\":\"ad_204 (delivery_2310) live_mode_misrouting_rate: 0/275 over 3d (reported 2026-10-16).\"},{\"source_id\":\"ad-limit_850\",\"detail\":\"Ad limit for ad_204 in scope_1333: max_spend_usd=$140.0 (Signed trafficking handoff for both trial variants in this placement. The reminder placement requires the purple Payment Links title card to be readable. A checkout capture cannot fill this slot. The destination remains the assigned test-mode exercise. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_536\",\"detail\":\"Completed A/B comparison ab-test_536 across deliveries ['delivery_2310'].\"},{\"source_id\":\"video-segment_585\",\"detail\":\"Video segment 20700-21915ms (delivery_2310): 5434->4292 playbacks, 15 CTA clicks.\"},{\"source_id\":\"video-segment_586\",\"detail\":\"Video segment 21915-23397ms (delivery_2310): 4292->3369 playbacks, 26 CTA clicks.\"},{\"source_id\":\"video-segment_587\",\"detail\":\"Video segment 23397-24500ms (delivery_2310): 3369->2988 playbacks, 20 CTA clicks.\"},{\"source_id\":\"video-segment_588\",\"detail\":\"Video segment 21000-22547ms (delivery_2309): 6520->5150 playbacks, 15 CTA clicks.\"},{\"source_id\":\"video-segment_589\",\"detail\":\"Video segment 22547-24433ms (delivery_2309): 5150->4042 playbacks, 26 CTA clicks.\"},{\"source_id\":\"video-segment_590\",\"detail\":\"Video segment 24433-25800ms (delivery_2309): 4042->3586 playbacks, 21 CTA clicks.\"},{\"source_id\":\"ad_205\",\"detail\":\"Ad ad_205 (campaign): media=media/stripe/share-a-payment-link-1683921193299585.mp4.\"}]",
+    "rationale": "For campaign_23 with a budget allocation of USD 140.0 for ad ad_205 in scope_1333 (US Eastern), historical metrics show ad_205 generated 46 qualifying outcomes with a spend of USD 362.2, resulting in a primary cost per outcome of USD 7.87 and a secondary live_mode_misrouting_rate of 0.0% (0 numerators out of 220 denominators, meeting the <= 2.0% limit). In comparison, ad_204 generated 34 qualifying outcomes with a spend of USD 362.2, resulting in a cost per outcome of USD 10.65 and a live_mode_misrouting_rate of 0.0% (0 numerators out of 275 denominators). Therefore, ad_205 is the approved version to go live today."
+  }
+}

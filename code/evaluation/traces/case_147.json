@@ -1,0 +1,84 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 21.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 42,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 100
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_54",
+    "ad_55"
+  ],
+  "output_row": {
+    "case_id": "case_147",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":21.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false,\"numerator\":42,\"denominator\":200}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_391\"},\"spend_usd\":307.44,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":100}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_147\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff 2026-01-17.\"},{\"source_id\":\"scope_391\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $130).\"},{\"source_id\":\"delivery_909\",\"detail\":\"ad_54 in scope_391 on 2025-12-28: spend $307.44, clicks 893, impressions 27200.\"},{\"source_id\":\"outcome-report_1848\",\"detail\":\"ad_54 (delivery_909) attended_qualified_token_spend_demo=76 (reported 2026-01-02).\"},{\"source_id\":\"secondary-report_978\",\"detail\":\"ad_54 (delivery_909) qualified_demo_no_show_rate: 42/200 over 3d (reported 2025-12-31).\"},{\"source_id\":\"delivery_910\",\"detail\":\"ad_55 in scope_391 on 2025-12-28: spend $307.44, clicks 476, impressions 16396.\"},{\"source_id\":\"outcome-report_1850\",\"detail\":\"ad_55 (delivery_910) attended_qualified_token_spend_demo=56 (reported 2026-01-02).\"},{\"source_id\":\"secondary-report_979\",\"detail\":\"ad_55 (delivery_910) qualified_demo_no_show_rate: 18/100 over 3d (reported 2026-01-01).\"}]",
+    "rationale": "For the request with a budget_usd of 130.0 for scope_391, the deterministic allocation assigns the next $130.0 (allocation_usd: 130) entirely to ad_55, resulting in 0 unallocated budget (deterministic_unallocated_budget_usd: 0). Looking at historical performance in decision_metrics, ad_54 achieved a spend_usd of 307.44 with 76 qualifying outcomes, a primary cost_per_outcome of 4.05 USD, and a secondary qualified_demo_no_show_rate of 21.0 percent (numerator: 42, denominator: 200), which exceeds the limit of <= 20.0 percent (meets_limit: false). Meanwhile, ad_55 achieved a spend_usd of 307.44 with 56 qualifying outcomes, a primary cost_per_outcome of 5.49 USD, and a secondary qualified_demo_no_show_rate of 18.0 percent (numerator: 18, denominator: 100), successfully meeting the limit of <= 20.0 percent (meets_limit: true). Since ad_54 fails the secondary constraint on qualified demo no-show rate (21.0% > 20.0%), ad_55 is the only eligible creative to earn the next $130 under the specified constraints."
+  }
+}

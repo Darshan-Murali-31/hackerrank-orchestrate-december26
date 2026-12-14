@@ -1,0 +1,84 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_71",
+    "ad_72"
+  ],
+  "output_row": {
+    "case_id": "case_452",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1296\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":312}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1297\"},\"spend_usd\":488.52,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":300}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_72\",\"element\":\"ad_copy\",\"reference\":\"ad_72\",\"proposed_change\":\"Update ad copy to explicitly state the Parbhani participating parlour wording and storefront creative as required by the placement review.\",\"reason\":\"Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative, matching ad_72 which targets Parbhani with historical spend of 488.52 USD and a cost per outcome of 5.09 USD.\",\"source_id\":\"ad_72\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_452\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff 2026-05-21.\"},{\"source_id\":\"scope_1296\",\"detail\":\"Eligible scope Nashik (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"scope_1297\",\"detail\":\"Eligible scope Parbhani (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"delivery_2259\",\"detail\":\"ad_71 in scope_1296 on 2026-02-26: spend $488.52, clicks 2223, impressions 76323.\"},{\"source_id\":\"outcome-report_4747\",\"detail\":\"ad_71 (delivery_2259) verified_eligible_in_store_purchase=96 (reported 2026-03-01).\"},{\"source_id\":\"secondary-report_2284\",\"detail\":\"ad_71 (delivery_2259) invalid_campaign_code_rate: 24/312 over 3d (reported 2026-03-02).\"},{\"source_id\":\"delivery_2260\",\"detail\":\"ad_72 in scope_1297 on 2026-02-26: spend $488.52, clicks 1663, impressions 67141.\"},{\"source_id\":\"outcome-report_4749\",\"detail\":\"ad_72 (delivery_2260) verified_eligible_in_store_purchase=96 (reported 2026-03-01).\"},{\"source_id\":\"secondary-report_2285\",\"detail\":\"ad_72 (delivery_2260) invalid_campaign_code_rate: 24/300 over 3d (reported 2026-03-01).\"},{\"source_id\":\"ad_72\",\"detail\":\"Ad ad_72 (campaign): media=media/amul/parbhani-parlour-1705825387657865.jpg.\"}]",
+    "rationale": "Under campaign_16, we can fund ad_71 under scope_1296 (Nashik) with the requested allocation of 150.0 USD, which is distinct from its historical spend_usd of 488.52 USD. Ad_71 achieved 96 qualifying outcomes with a cost per outcome of 5.09 USD and an invalid_campaign_code_rate of 7.69 percent (numerator 24, denominator 312), meeting the secondary limit of <= 10.0 percent. Ad_72 achieved 96 qualifying outcomes with a cost per outcome of 5.09 USD and an invalid_campaign_code_rate of 8.0 percent (numerator 24, denominator 300). Showing the correct parlour name first reinforces the placement review requirements for Parbhani participating parlour wording and storefront creative."
+  }
+}

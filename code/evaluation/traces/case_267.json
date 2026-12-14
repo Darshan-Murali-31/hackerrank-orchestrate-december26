@@ -1,0 +1,84 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_46",
+    "ad_47"
+  ],
+  "output_row": {
+    "case_id": "case_267",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":180}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":147}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-08-21.\"},{\"source_id\":\"scope_1194\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_2119\",\"detail\":\"ad_46 in scope_1194 on 2026-03-25: spend $174.39, clicks 487, impressions 15851.\"},{\"source_id\":\"outcome-report_4451\",\"detail\":\"ad_46 (delivery_2119) unique_confirmed_ai_factory_guide_download=45 (reported 2026-03-28).\"},{\"source_id\":\"secondary-report_2167\",\"detail\":\"ad_46 (delivery_2119) failed_guide_delivery_rate: 9/180 over 3d (reported 2026-03-29).\"},{\"source_id\":\"delivery_2120\",\"detail\":\"ad_47 in scope_1194 on 2026-03-25: spend $174.39, clicks 356, impressions 14369.\"},{\"source_id\":\"outcome-report_4453\",\"detail\":\"ad_47 (delivery_2120) unique_confirmed_ai_factory_guide_download=45 (reported 2026-03-28).\"},{\"source_id\":\"secondary-report_2168\",\"detail\":\"ad_47 (delivery_2120) failed_guide_delivery_rate: 9/147 over 3d (reported 2026-04-01).\"}]",
+    "rationale": "Under the placement review for scope_1194, we can fund existing ad ad_46 with the requested budget of USD 120.0, which is distinct from its historical spend_usd of 174.39. Ad ad_46 achieved 45 qualifying outcomes with a cost per outcome of 3.88 USD and a failed guide delivery rate of 5.0 percent (numerator 9, denominator 180), satisfying the secondary metric limit of <= 8.0 percent. We should keep visible its creative assets featuring the woman interacting with server equipment in a data center as inspected in ad_46. The alternative ad ad_47 has a historical spend_usd of 174.39, 45 qualifying outcomes, a cost per outcome of 3.88 USD, and a failed guide delivery rate of 6.12 percent (numerator 9, denominator 147)."
+  }
+}

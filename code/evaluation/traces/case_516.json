@@ -1,0 +1,84 @@
+{
+  "case_id": "case_516",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1325"
+        },
+        "spend_usd": 721.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 170,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 510
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_09",
+    "ad_11"
+  ],
+  "output_row": {
+    "case_id": "case_516",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":480}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1325\"},\"spend_usd\":721.8,\"qualifying_outcomes\":170,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":170,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":510}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_516\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff 2026-12-18.\"},{\"source_id\":\"scope_1325\",\"detail\":\"Eligible scope Twin Cities (Google Ads/google_display, cap $125).\"},{\"source_id\":\"delivery_2298\",\"detail\":\"ad_09 in scope_1325 on 2026-12-07: spend $721.8, clicks 2130, impressions 94821.\"},{\"source_id\":\"outcome-report_4827\",\"detail\":\"ad_09 (delivery_2298) net_fulfilled_featured_apple_unit=170 (reported 2026-12-12).\"},{\"source_id\":\"secondary-report_2317\",\"detail\":\"ad_09 (delivery_2298) late_gift_fulfillment_rate: 20/480 over 3d (reported 2026-12-12).\"},{\"source_id\":\"delivery_2299\",\"detail\":\"ad_11 in scope_1325 on 2026-12-07: spend $721.8, clicks 1661, impressions 70587.\"},{\"source_id\":\"outcome-report_4829\",\"detail\":\"ad_11 (delivery_2299) net_fulfilled_featured_apple_unit=170 (reported 2026-12-12).\"},{\"source_id\":\"secondary-report_2318\",\"detail\":\"ad_11 (delivery_2299) late_gift_fulfillment_rate: 15/510 over 3d (reported 2026-12-11).\"}]",
+    "rationale": "Under the deterministic allocations for case_516, ad_11 is the funded ad variant meeting the placement approval requirement to use AirPods Max 2 creative, with an allocation_usd of 125.0 under scope_1325 (distinct from historical spend_usd of 721.8). Historical decision metrics for ad_11 show 170 confirmed outcomes (max_confirmed_outcomes) and a late_gift_fulfillment_rate of 2.94 percent (numerator 15, denominator 510), which meets the limit of <= 6.0 percent."
+  }
+}

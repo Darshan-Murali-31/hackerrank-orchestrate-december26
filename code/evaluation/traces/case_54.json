@@ -1,0 +1,81 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 11,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 1180
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 7,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 972
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_54",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_336\"},\"spend_usd\":1453.08,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":11,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.63,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":90,\"denominator\":1180}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_336\"},\"spend_usd\":1453.08,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":7,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":972}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_54\",\"detail\":\"Budget $160, objective max_confirmed_outcomes, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff 2026-03-26.\"},{\"source_id\":\"scope_336\",\"detail\":\"Eligible scope California (YouTube/youtube_in_feed, cap $160).\"},{\"source_id\":\"delivery_825\",\"detail\":\"ad_41 in scope_336 on 2026-03-08: spend $1453.08, clicks 3309, impressions 120388.\"},{\"source_id\":\"outcome-report_1654\",\"detail\":\"ad_41 (delivery_825) retained_eligible_fold8_switcher_order=108 (reported 2026-03-18).\"},{\"source_id\":\"secondary-report_894\",\"detail\":\"ad_41 (delivery_825) eligible_fold8_return_rate: 90/1180 over 7d (reported 2026-03-18).\"},{\"source_id\":\"ad-limit_713\",\"detail\":\"Ad limit for ad_41 in scope_336: max_spend_usd=$150.0 (Signed indivisible booking for the next flight: $150 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"},{\"source_id\":\"delivery_826\",\"detail\":\"ad_42 in scope_336 on 2026-03-08: spend $1453.08, clicks 4276, impressions 149825.\"},{\"source_id\":\"outcome-report_1653\",\"detail\":\"ad_42 (delivery_826) retained_eligible_fold8_switcher_order=156 (reported 2026-03-16).\"},{\"source_id\":\"secondary-report_895\",\"detail\":\"ad_42 (delivery_826) eligible_fold8_return_rate: 72/972 over 7d (reported 2026-03-17).\"},{\"source_id\":\"ad-limit_715\",\"detail\":\"Ad limit for ad_42 in scope_336: max_spend_usd=$71.0 (Signed indivisible booking for the next flight: $71 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"}]",
+    "rationale": "For case_54 under campaign_09, we evaluated the signed booking for ad_41 in scope_336 (California). The signed indivisible booking quote (ad-limit_713) is $150.00, which fits within the requested budget_usd of $160.00 and is supported by deterministic_allocations of $150.00 with $10.00 unallocated. Historical spend for ad_41 is $1453.08 with 108 qualifying outcomes. Dividing the quoted budget by the historical spend ($150 / $1453.08) and multiplying by qualifying outcomes (108) yields approximately 11.15 projected outcomes, rounded down to 11. The secondary metric for ad_41 is the eligible_fold8_return_rate at 7.63 percent, which meets the limit of <= 10.0 percent (confirmed via secondary-report_894/895/896). Therefore, booking ad_41 supports 11 retained orders after checking the returns ceiling."
+  }
+}

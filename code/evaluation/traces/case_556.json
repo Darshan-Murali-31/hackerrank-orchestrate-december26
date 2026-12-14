@@ -1,0 +1,116 @@
+{
+  "case_id": "case_556",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 248
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 141
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "spend_usd": 392.44,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 153
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_28",
+    "ad_29"
+  ],
+  "output_row": {
+    "case_id": "case_556",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":248}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":141}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"spend_usd\":392.44,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":153}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_28\",\"element\":\"ad_copy\",\"proposed_change\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"reason\":\"Variant ad_28 achieved a confirmed cost per outcome of 4.2 USD in scope_1015, outperforming ad_29 (5.77 USD).\",\"source_id\":\"ad_28\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_556\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit number_transfer_failure_rate <= 10.0%, cutoff 2026-03-12.\"},{\"source_id\":\"scope_1015\",\"detail\":\"Eligible scope Dallas–Fort Worth (Instagram/instagram_feed, cap $72).\"},{\"source_id\":\"scope_1016\",\"detail\":\"Eligible scope Houston (Instagram/instagram_feed, cap $35).\"},{\"source_id\":\"delivery_1861\",\"detail\":\"ad_28 in scope_1015 on 2025-05-18: spend $369.32, clicks 1318, impressions 40986.\"},{\"source_id\":\"outcome-report_3912\",\"detail\":\"ad_28 (delivery_1861) four_distinct_lines_active_and_ports_complete=88 (reported 2025-05-26).\"},{\"source_id\":\"secondary-report_1930\",\"detail\":\"ad_28 (delivery_1861) number_transfer_failure_rate: 20/248 over 3d (reported 2025-05-21).\"},{\"source_id\":\"ad-limit_426\",\"detail\":\"Ad limit for ad_28 in scope_1015: max_spend_usd=$72.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1862\",\"detail\":\"ad_29 in scope_1015 on 2025-05-18: spend $369.32, clicks 612, impressions 19402.\"},{\"source_id\":\"outcome-report_3914\",\"detail\":\"ad_29 (delivery_1862) four_distinct_lines_active_and_ports_complete=64 (reported 2025-05-26).\"},{\"source_id\":\"secondary-report_1931\",\"detail\":\"ad_29 (delivery_1862) number_transfer_failure_rate: 12/141 over 3d (reported 2025-05-23).\"},{\"source_id\":\"ad-limit_427\",\"detail\":\"Ad limit for ad_29 in scope_1015: max_spend_usd=$72.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1863\",\"detail\":\"ad_29 in scope_1016 on 2025-05-18: spend $392.44, clicks 822, impressions 20914.\"},{\"source_id\":\"outcome-report_3916\",\"detail\":\"ad_29 (delivery_1863) four_distinct_lines_active_and_ports_complete=52 (reported 2025-05-26).\"},{\"source_id\":\"secondary-report_1932\",\"detail\":\"ad_29 (delivery_1863) number_transfer_failure_rate: 9/153 over 3d (reported 2025-05-22).\"},{\"source_id\":\"ad_28\",\"detail\":\"Ad ad_28 (campaign): media=media/att/bring-your-phone-still-1448495016928983.jpg.\"}]",
+    "rationale": "The claim from the performance deck regarding the creative is confirmed. Specifically, ad_28 achieved a cost per outcome of 4.2 USD with a number transfer failure rate of 8.06% (numerator 20, denominator 248), while ad_29 in scope_1015 achieved 5.77 USD with an 8.51% transfer failure rate (numerator 12, denominator 141), and ad_29 in scope_1016 achieved 7.55 USD with a 5.88% transfer failure rate (numerator 9, denominator 153). Under the request budget of 145.0 USD (distinct from historical spend_usd values of 369.32 USD and 392.44 USD), funding should be allocated to ad_28 in scope_1015 up to its approved limit."
+  }
+}

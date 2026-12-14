@@ -1,0 +1,84 @@
+{
+  "case_id": "case_196",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 528
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_170",
+    "ad_81"
+  ],
+  "output_row": {
+    "case_id": "case_196",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_198\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_198\"},\"spend_usd\":673.5,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":678}},{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_198\"},\"spend_usd\":673.5,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":528}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_170\",\"element\":\"ad_copy\",\"reference\":\"ad_170\",\"proposed_change\":\"Check grocery delivery for your ZIP code before building a basket.\\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.\",\"reason\":\"Ad ad_170 with the added opening line achieved a confirmed primary cost per fulfilled first grocery order of 5.10 USD compared to 8.63 USD for ad_81, while meeting the secondary substitution rate limit of <= 10.0% at 9.09% (numerator 48, denominator 528).\",\"source_id\":\"ad_170\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_196\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_170) achieved 132 qualifying outcomes at a cost of 5.10 USD per fulfilled first grocery order and a substitution rate of 9.09% (48/528), while Arm A (ad_81) achieved 78 qualifying outcomes at a cost of 8.63 USD per fulfilled first grocery order and a substitution rate of 8.85% (60/678).\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per fulfilled first grocery order while keeping the substitution rate at or below 10.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_196\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-04.\"},{\"source_id\":\"scope_198\",\"detail\":\"Eligible scope Atlanta (Instagram/instagram_feed, cap $160).\"},{\"source_id\":\"delivery_631\",\"detail\":\"ad_81 in scope_198 on 2026-06-19: spend $673.5, clicks 1713, impressions 45088.\"},{\"source_id\":\"outcome-report_1318\",\"detail\":\"ad_81 (delivery_631) fulfilled_eligible_first_grocery_order=78 (reported 2026-06-23).\"},{\"source_id\":\"secondary-report_724\",\"detail\":\"ad_81 (delivery_631) substitution_rate: 60/678 over 3d (reported 2026-06-29).\"},{\"source_id\":\"delivery_632\",\"detail\":\"ad_170 in scope_198 on 2026-06-19: spend $673.5, clicks 1769, impressions 45088.\"},{\"source_id\":\"outcome-report_1320\",\"detail\":\"ad_170 (delivery_632) fulfilled_eligible_first_grocery_order=132 (reported 2026-06-23).\"},{\"source_id\":\"secondary-report_725\",\"detail\":\"ad_170 (delivery_632) substitution_rate: 48/528 over 3d (reported 2026-06-29).\"},{\"source_id\":\"ab-test_196\",\"detail\":\"Completed A/B comparison ab-test_196 across deliveries ['delivery_631'].\"},{\"source_id\":\"ad_170\",\"detail\":\"Ad ad_170 (campaign): media=media/amazon/grocery-feeding-a-household-1075967455322605.mp4.\"}]",
+    "rationale": "Reviewing the A/B test report for fulfilled first grocery orders in Atlanta (scope_198), the team can apply the proposed creative edit (ad_170) before the next flight. In historical decision metrics, control ad_81 incurred 673.50 USD in spend with 78 qualifying outcomes, a cost per outcome of 8.63 USD, and a substitution rate of 8.85% (60/678). Treatment ad_170 incurred 673.50 USD in spend with 132 qualifying outcomes, a cost per outcome of 5.10 USD, and a substitution rate of 9.09% (48/528). Both variants met the secondary limit of <= 10.0% substitution rate. For the upcoming request budget, exactly 160.00 USD is allocated to ad_170 under deterministic_allocations with 0.00 USD unallocated, which is distinct from the historical spend figures."
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "case_id": "case_538",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_538",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":549}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":232}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":712}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":456}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_538\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-12.\"},{\"source_id\":\"scope_998\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $0).\"},{\"source_id\":\"scope_999\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_1832\",\"detail\":\"ad_21 in scope_998 on 2026-11-24: spend $533.84, clicks 983, impressions 48968.\"},{\"source_id\":\"outcome-report_3851\",\"detail\":\"ad_21 (delivery_1832) confirmed_eligible_gift_claim=136 (reported 2026-11-27).\"},{\"source_id\":\"secondary-report_1901\",\"detail\":\"ad_21 (delivery_1832) rejected_eligible_area_claim_rate: 27/549 over 3d (reported 2026-11-28).\"},{\"source_id\":\"delivery_1833\",\"detail\":\"ad_23 in scope_998 on 2026-11-24: spend $533.84, clicks 870, impressions 39486.\"},{\"source_id\":\"outcome-report_3853\",\"detail\":\"ad_23 (delivery_1833) confirmed_eligible_gift_claim=72 (reported 2026-11-27).\"},{\"source_id\":\"secondary-report_1902\",\"detail\":\"ad_23 (delivery_1833) rejected_eligible_area_claim_rate: 8/232 over 3d (reported 2026-11-27).\"},{\"source_id\":\"delivery_1834\",\"detail\":\"ad_21 in scope_999 on 2026-11-24: spend $533.84, clicks 1143, impressions 42585.\"},{\"source_id\":\"outcome-report_3855\",\"detail\":\"ad_21 (delivery_1834) confirmed_eligible_gift_claim=64 (reported 2026-11-27).\"},{\"source_id\":\"secondary-report_1903\",\"detail\":\"ad_21 (delivery_1834) rejected_eligible_area_claim_rate: 40/712 over 3d (reported 2026-11-30).\"},{\"source_id\":\"delivery_1835\",\"detail\":\"ad_23 in scope_999 on 2026-11-24: spend $533.84, clicks 1239, impressions 35730.\"},{\"source_id\":\"outcome-report_3857\",\"detail\":\"ad_23 (delivery_1835) confirmed_eligible_gift_claim=168 (reported 2026-11-27).\"},{\"source_id\":\"secondary-report_1904\",\"detail\":\"ad_23 (delivery_1835) rejected_eligible_area_claim_rate: 16/456 over 3d (reported 2026-12-01).\"}]",
+    "rationale": "The requested budget for this allocation is USD 135.0, with an unallocated budget of USD 0.0, which is distinct from historical spend figures. Reviewing the deterministic decision metrics, ad_23 under scope_999 (Greater London, desktop, web, en-GB, age 18+) achieved 168 qualifying outcomes with a spend of USD 533.84 and a cost per confirmed free-gift claim of USD 3.18, alongside a secondary rejected eligible area claim rate of 3.51% (numerator 16, denominator 456, meeting the <= 8.0% limit). In comparison, ad_21 under scope_999 achieved a cost per outcome of USD 8.34 with a secondary rate of 5.62%. Under scope_998 (mobile, iOS), ad_23 recorded a cost per outcome of USD 7.41 with a secondary rate of 3.45%, whereas ad_21 recorded USD 3.93 with a secondary rate of 4.92%. Therefore, the next spend should be backed by the most efficient qualified delivery for confirmed free-gift claims using ad_23 on desktop (scope_999), which yields the lowest cost per outcome at USD 3.18."
+  }
+}

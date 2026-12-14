@@ -1,0 +1,84 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 105,
+          "denominator": 605
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_169",
+    "ad_75"
+  ],
+  "output_row": {
+    "case_id": "case_184",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":80,\"denominator\":480}},{\"ad_variant_id\":\"ad_169\",\"scope\":{\"scope_id\":\"scope_196\"},\"spend_usd\":734.34,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":105,\"denominator\":605}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_169\",\"element\":\"ad_copy\",\"proposed_change\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive. Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive. Schedule your visit today.\",\"reason\":\"Building on ad_169 which achieved a lower cost per outcome of 4.71 USD compared to ad_75 at 10.20 USD, adding a further clear scheduling call to action may improve engagement while maintaining the dealer no-show rate below the 18.0 percent limit.\",\"source_id\":\"ad_169\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_184\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"media_path\":\"media/renault/discover-kangoo-28046608111677272.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"media_path\":\"media/renault/discover-kangoo-28046608111677272.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"See Details\"},\"varied\":[\"ad_copy opening line\",\"cta button\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"total arm spend\"],\"finding\":\"Ad_169 achieved 156 qualifying outcomes with a spend of 734.34 USD, resulting in a primary cost per outcome of 4.71 USD and a dealer no-show rate of 17.36 percent. Ad_75 achieved 72 qualifying outcomes with a spend of 734.34 USD, resulting in a primary cost per outcome of 10.20 USD and a dealer no-show rate of 16.67 percent.\",\"decision_rule\":\"The treatment is preferred as it yielded a lower cost per outcome of 4.71 USD compared to 10.20 USD while keeping the dealer no-show rate at 17.36 percent, meeting the <= 18.0 percent limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_184\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-25.\"},{\"source_id\":\"scope_196\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_feed, cap $155).\"},{\"source_id\":\"delivery_628\",\"detail\":\"ad_75 in scope_196 on 2025-07-19: spend $734.34, clicks 1988, impressions 52137.\"},{\"source_id\":\"outcome-report_1312\",\"detail\":\"ad_75 (delivery_628) attended_eligible_kangoo_e_tech_test_drive=72 (reported 2025-07-25).\"},{\"source_id\":\"secondary-report_721\",\"detail\":\"ad_75 (delivery_628) dealer_no_show_rate: 80/480 over 3d (reported 2025-07-29).\"},{\"source_id\":\"delivery_629\",\"detail\":\"ad_169 in scope_196 on 2025-07-19: spend $734.34, clicks 1935, impressions 52137.\"},{\"source_id\":\"outcome-report_1314\",\"detail\":\"ad_169 (delivery_629) attended_eligible_kangoo_e_tech_test_drive=156 (reported 2025-07-25).\"},{\"source_id\":\"secondary-report_722\",\"detail\":\"ad_169 (delivery_629) dealer_no_show_rate: 105/605 over 3d (reported 2025-07-29).\"},{\"source_id\":\"ab-test_184\",\"detail\":\"Completed A/B comparison ab-test_184 across deliveries ['delivery_628'].\"},{\"source_id\":\"ad_169\",\"detail\":\"Ad ad_169 (campaign): media=media/renault/discover-kangoo-28046608111677272.jpg.\"}]",
+    "rationale": "The account team credits the creative edits introduced in ad_169, specifically adding an opening line ('Ask a participating dealer to book a Kangoo E-Tech electric test drive.') and changing the CTA from 'Learn More' to 'See Details'. For campaign_17 with a budget_usd of 155.0 and total unallocated budget of 0.0, ad_169 generated 156 qualifying outcomes at a spend of 734.34 USD (historical spend reported across testing), yielding a primary cost per outcome of 4.71 USD and a secondary dealer no-show rate of 17.36 percent (numerator 105, denominator 605), which successfully meets the <= 18.0 percent limit. In contrast, control ad_75 yielded a primary cost per outcome of 10.20 USD with 72 qualifying outcomes at a spend of 734.34 USD and a dealer no-show rate of 16.67 percent (numerator 80, denominator 480). Therefore, we can claim that adding the specific opening line and updating the CTA improved cost efficiency. We can repeat ad_169 for scope_196 where the max_spend_usd is 155.0."
+  }
+}

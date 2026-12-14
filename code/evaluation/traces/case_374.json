@@ -1,0 +1,120 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "allocation_usd": 88
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 37,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 44
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 55
+        }
+      }
+    ],
+    "test_feasibility": {
+      "per_arm_usd": 20,
+      "setup_fee_usd": 16,
+      "estimated_cost_usd": 56,
+      "available_for_test_usd": 37,
+      "fits_budget": false,
+      "fits_deadline": null
+    }
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_374",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"allocation_usd\":88},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"allocation_usd\":82}]",
+    "unallocated_budget_usd": 37,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":47}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_306\"},\"spend_usd\":100.0,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":44}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_305\"},\"spend_usd\":100.0,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":12.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":7,\"denominator\":55}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_33\",\"element\":\"ad_copy\",\"reference\":\"ad_33\",\"proposed_change\":\"Check your exact phone model first, then pick your preferred colour for the Stack Leatherette case.\",\"reason\":\"Directly testing whether leading with phone compatibility improves order outcomes while keeping the core offer intact.\",\"source_id\":\"ad_33\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\\\" media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"Check your exact phone model first, then pick your preferred colour for the Stack Leatherette case.\\\" media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"Find the Stack Leatherette case for your phone model and pick the colour that suits you.\",\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check your exact phone model first, then pick your preferred colour for the Stack Leatherette case.\",\"media_path\":\"media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\"],\"decision_rule\":\"Switch to treatment if cost per retained eligible case order is <= $5.00 and eligible_case_return_rate is <= 10.0 percent.\",\"comparison_id\":null,\"estimated_cost_usd\":56,\"available_for_test_usd\":37,\"fits_budget\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_374\",\"detail\":\"Budget $207, objective cost_per_outcome, secondary limit eligible_case_return_rate <= 10.0%, cutoff 2026-05-13.\"},{\"source_id\":\"scope_305\",\"detail\":\"Eligible scope Mumbai (Facebook/facebook_feed, cap $106).\"},{\"source_id\":\"scope_306\",\"detail\":\"Eligible scope Delhi NCR (Facebook/facebook_feed, cap $82).\"},{\"source_id\":\"delivery_777\",\"detail\":\"ad_33 in scope_305 on 2026-05-02: spend $100.0, clicks 198, impressions 6655.\"},{\"source_id\":\"outcome-report_1553\",\"detail\":\"ad_33 (delivery_777) retained_eligible_stack_case_order=20 (reported 2026-05-09).\"},{\"source_id\":\"secondary-report_846\",\"detail\":\"ad_33 (delivery_777) eligible_case_return_rate: 3/47 over 7d (reported 2026-05-09).\"},{\"source_id\":\"ad-limit_37\",\"detail\":\"Ad limit for ad_33 in scope_305: max_spend_usd=$88.0 (Signed placement clearance for the current rollout.).\"},{\"source_id\":\"delivery_778\",\"detail\":\"ad_34 in scope_306 on 2026-05-02: spend $100.0, clicks 237, impressions 7065.\"},{\"source_id\":\"outcome-report_1555\",\"detail\":\"ad_34 (delivery_778) retained_eligible_stack_case_order=14 (reported 2026-05-09).\"},{\"source_id\":\"secondary-report_847\",\"detail\":\"ad_34 (delivery_778) eligible_case_return_rate: 3/44 over 7d (reported 2026-05-09).\"},{\"source_id\":\"delivery_779\",\"detail\":\"ad_34 in scope_305 on 2026-05-02: spend $100.0, clicks 276, impressions 7475.\"},{\"source_id\":\"outcome-report_1557\",\"detail\":\"ad_34 (delivery_779) retained_eligible_stack_case_order=27 (reported 2026-05-09).\"},{\"source_id\":\"secondary-report_848\",\"detail\":\"ad_34 (delivery_779) eligible_case_return_rate: 7/55 over 7d (reported 2026-05-09).\"},{\"source_id\":\"ad_33\",\"detail\":\"Ad ad_33 (campaign): media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg.\"}]",
+    "rationale": "For case_374, the requested total budget is USD 207.0. Based on deterministic allocations, we fund the approved rollout placements in Mumbai (scope_305) with USD 88 for ad_33 and Delhi NCR (scope_306) with USD 82 for ad_34, leaving an unallocated budget of USD 37. As per deterministic_test_feasibility, the estimated cost for a test is USD 56 (requiring $20 per arm plus a $16 setup fee), which exceeds the available unallocated balance of USD 37 (fits_budget: false). Historical spend figures from decision metrics show ad_33 achieved a cost per outcome of USD 5.0 with an eligible case return rate of 6.38 percent (numerator 3, denominator 47), and ad_34 achieved USD 7.14 with a 6.82 percent return rate (numerator 3, denominator 44). Meanwhile, ad_34 on scope_305 reached a cost per outcome of USD 3.7 but failed the secondary limit with a return rate of 12.73 percent (numerator 7, denominator 55)."
+  }
+}

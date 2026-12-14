@@ -1,0 +1,85 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 175
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 192
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_75",
+    "ad_76",
+    "ad_78"
+  ],
+  "output_row": {
+    "case_id": "case_371",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":175}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1261\"},\"spend_usd\":600.88,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":192}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"visual\",\"reference\":\"ad_78\",\"proposed_change\":\"Incorporate a contextual workplace setting showing delivery workers handling packages to better illustrate daily operational utility, replacing the plain studio background.\",\"reason\":\"The peer ad ad_78 successfully highlights practical utility through workers handling cargo in an urban delivery context, which can be adapted structurally for ad_75 while avoiding any prohibited promotional claims or copy.\",\"source_id\":\"ad_78\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_371\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-26.\"},{\"source_id\":\"scope_1261\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $155).\"},{\"source_id\":\"delivery_2208\",\"detail\":\"ad_75 in scope_1261 on 2026-04-15: spend $600.88, clicks 776, impressions 55760.\"},{\"source_id\":\"outcome-report_4640\",\"detail\":\"ad_75 (delivery_2208) attended_eligible_kangoo_e_tech_test_drive=120 (reported 2026-04-21).\"},{\"source_id\":\"secondary-report_2239\",\"detail\":\"ad_75 (delivery_2208) dealer_no_show_rate: 25/175 over 3d (reported 2026-04-22).\"},{\"source_id\":\"delivery_2209\",\"detail\":\"ad_76 in scope_1261 on 2026-04-15: spend $600.88, clicks 950, impressions 43443.\"},{\"source_id\":\"outcome-report_4642\",\"detail\":\"ad_76 (delivery_2209) attended_eligible_kangoo_e_tech_test_drive=88 (reported 2026-04-21).\"},{\"source_id\":\"secondary-report_2240\",\"detail\":\"ad_76 (delivery_2209) dealer_no_show_rate: 27/192 over 3d (reported 2026-04-19).\"},{\"source_id\":\"ad_78\",\"detail\":\"Ad ad_78 (peer): media=media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg.\"}]",
+    "rationale": "No. Comparing Ford Pro UK (ad_78) to set an engagement target is not appropriate because the goal differs (transit van grant awareness versus test drive attendance), the audience differs (general commercial vehicle buyers versus local owner-operators in Greater London and West Midlands), and the measurement window differs. Regarding the client spend, ad_75 continues to make sense with a confirmed cost per outcome of 5.01 USD and a qualifying dealer no-show rate of 14.29 percent (numerator 25, denominator 175), which meets the secondary limit of <= 18.0 percent. This contrasts with historical spend where ad_75 accumulated 600.88 USD in historical spend, whereas the current requested allocation for scope_1261 is 155.0 USD."
+  }
+}

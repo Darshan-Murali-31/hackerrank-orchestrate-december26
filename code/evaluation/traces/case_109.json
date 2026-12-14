@@ -1,0 +1,81 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 356
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_109",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":378}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":356}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"ad_copy\",\"proposed_change\":\"Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"reason\":\"Ad_58 has a settled count of zero qualifying outcomes across a historical spend of USD 271.52, while ad_61 achieved 44 qualifying outcomes with a cost per outcome of USD 7.33 on a spend of USD 322.44. Per the account note, ad_58 qualifies for a follow-up creative test because its settled cohort count is zero. We propose updating ad_58's copy to mirror ad_61's higher-performing structure.\",\"source_id\":\"ad_61\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_109\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff 2026-04-07.\"},{\"source_id\":\"scope_366\",\"detail\":\"Eligible scope US Eastern (Fanout/publishing_checklist, no scope cap).\"},{\"source_id\":\"delivery_871\",\"detail\":\"ad_58 in scope_366 on 2026-03-24: spend $271.52, clicks 634, impressions 30946.\"},{\"source_id\":\"outcome-report_1762\",\"detail\":\"ad_58 (delivery_871) first_confirmed_two_channel_cross_post=0 (reported 2026-04-06).\"},{\"source_id\":\"secondary-report_940\",\"detail\":\"ad_58 (delivery_871) two_channel_publication_failure_rate: 39/378 over 3d (reported 2026-03-30).\"},{\"source_id\":\"delivery_872\",\"detail\":\"ad_61 in scope_366 on 2026-03-24: spend $322.44, clicks 1274, impressions 38868.\"},{\"source_id\":\"outcome-report_1760\",\"detail\":\"ad_61 (delivery_872) first_confirmed_two_channel_cross_post=44 (reported 2026-03-30).\"},{\"source_id\":\"secondary-report_941\",\"detail\":\"ad_61 (delivery_872) two_channel_publication_failure_rate: 36/356 over 3d (reported 2026-03-30).\"},{\"source_id\":\"ad-limit_79\",\"detail\":\"Ad limit for ad_61 in scope_366: max_spend_usd=$67.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_61\",\"detail\":\"Ad ad_61 (campaign): media=.\"}]",
+    "rationale": "For campaign_13, the request's specified budget is USD 135.0, with an allocation of USD 67.0 for ad_61 and an unallocated budget of USD 68.0. This is distinct from historical spend figures: ad_58 recorded a historical spend of USD 271.52 with 0 qualifying outcomes and a two_channel_publication_failure_rate of 10.32% (39 numerators out of 378 denominators, meeting the 12.0% limit), while ad_61 recorded a historical spend of USD 322.44 with 44 qualifying outcomes, a cost per outcome of USD 7.33, and a two_channel_publication_failure_rate of 10.11% (36 numerators out of 356 denominators, meeting the 12.0% limit). Because ad_58 has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for ad_58 per the account note."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 576
+        }
+      },
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 636
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_166",
+    "ad_67"
+  ],
+  "output_row": {
+    "case_id": "case_415",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.96,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":7.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":576}},{\"ad_variant_id\":\"ad_166\",\"scope\":{\"scope_id\":\"scope_185\"},\"spend_usd\":584.94,\"qualifying_outcomes\":138,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":636}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_166\",\"element\":\"ad_copy\",\"reference\":\"ad_67\",\"proposed_change\":\"Retain the winning caption introduced in ad_166: \\\"Check participating retailers for the featured multipack before the holidays.\\nGetting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.\\\"\",\"reason\":\"Ad_166 successfully improved performance in Greater London compared to ad_67, lowering cost per outcome from 6.96 USD to 4.24 USD while keeping the stock-related cancellation rate well below the 8.0 percent limit at 6.6 percent.\",\"source_id\":\"ad_166\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_415\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_166) with the added opening line achieved 138 qualifying outcomes at a spend of 584.94 USD, yielding a cost per outcome of 4.24 USD and a stock-related cancellation rate of 6.6 percent (numerator 42, denominator 636). Arm A (ad_67) achieved 84 qualifying outcomes at a spend of 584.94 USD, yielding a cost per outcome of 6.96 USD and a stock-related cancellation rate of 7.29 percent (numerator 42, denominator 576).\",\"decision_rule\":\"Isolate the added opening line in ad copy to test its impact on cost per outcome and stock-related cancellation rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_415\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit stock_related_cancellation_rate <= 8.0%, cutoff 2026-12-19.\"},{\"source_id\":\"scope_185\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_feed, cap $145).\"},{\"source_id\":\"delivery_611\",\"detail\":\"ad_67 in scope_185 on 2026-11-29: spend $584.94, clicks 2006, impressions 45627.\"},{\"source_id\":\"outcome-report_1278\",\"detail\":\"ad_67 (delivery_611) fulfilled_featured_multipack_order=84 (reported 2026-12-04).\"},{\"source_id\":\"secondary-report_703\",\"detail\":\"ad_67 (delivery_611) stock_related_cancellation_rate: 42/576 over 3d (reported 2026-12-09).\"},{\"source_id\":\"delivery_612\",\"detail\":\"ad_166 in scope_185 on 2026-11-29: spend $584.94, clicks 2433, impressions 45627.\"},{\"source_id\":\"outcome-report_1280\",\"detail\":\"ad_166 (delivery_612) fulfilled_featured_multipack_order=138 (reported 2026-12-04).\"},{\"source_id\":\"secondary-report_704\",\"detail\":\"ad_166 (delivery_612) stock_related_cancellation_rate: 42/636 over 3d (reported 2026-12-09).\"},{\"source_id\":\"ab-test_415\",\"detail\":\"Completed A/B comparison ab-test_415 across deliveries ['delivery_611'].\"},{\"source_id\":\"ad_166\",\"detail\":\"Ad ad_166 (campaign): media=media/red-bull/festive-plans-1-1141689365129194.mp4.\"}]",
+    "rationale": "Reviewing the A/B report for fulfilled featured multipack orders in Greater London (scope_185), the team can and should apply the proven creative edit from ad_166 for the upcoming flight with a budget allocation of 145.0 USD (distinct from historical spend of 584.94 USD per arm). Ad_166 delivered a cost per outcome of 4.24 USD with 138 qualifying outcomes, outperforming ad_67 which recorded a cost per outcome of 6.96 USD with 84 qualifying outcomes. Furthermore, ad_166 satisfied the secondary metric requirement by maintaining a stock-related cancellation rate of 6.6 percent (42 cancellations out of 636 orders), well below the 8.0 percent limit."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 816
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_92",
+    "ad_93",
+    "ad_95"
+  ],
+  "output_row": {
+    "case_id": "case_68",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":26,\"denominator\":416}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":816}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"visual\",\"reference\":\"ad_95\",\"proposed_change\":\"Introduce a multi-box product presentation layout featuring three boxed product angles against a neutral studio background.\",\"reason\":\"Borrowing the clean, multi-bag product staging structure from peer creative ad_95 inspires a cleaner presentation format without copying text or promotional offers.\",\"source_id\":\"ad_95\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_68\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff 2026-09-27.\"},{\"source_id\":\"scope_1092\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_1974\",\"detail\":\"ad_92 in scope_1092 on 2026-09-16: spend $885.82, clicks 1235, impressions 63440.\"},{\"source_id\":\"outcome-report_4148\",\"detail\":\"ad_92 (delivery_1974) retained_eligible_air_monarch_iv_order=195 (reported 2026-09-24).\"},{\"source_id\":\"secondary-report_2041\",\"detail\":\"ad_92 (delivery_1974) eligible_air_monarch_iv_return_rate: 26/416 over 7d (reported 2026-09-23).\"},{\"source_id\":\"delivery_1975\",\"detail\":\"ad_93 in scope_1092 on 2026-09-16: spend $885.82, clicks 1821, impressions 65515.\"},{\"source_id\":\"outcome-report_4150\",\"detail\":\"ad_93 (delivery_1975) retained_eligible_air_monarch_iv_order=143 (reported 2026-09-24).\"},{\"source_id\":\"secondary-report_2042\",\"detail\":\"ad_93 (delivery_1975) eligible_air_monarch_iv_return_rate: 60/816 over 7d (reported 2026-09-23).\"},{\"source_id\":\"ad_95\",\"detail\":\"Ad ad_95 (peer): media=media/new-balance/holiday-footwear-in-store-29554070647538336.jpg.\"}]",
+    "rationale": "No, we cannot use New Balance to set an engagement target for the next creative test. Comparing goal, audience, and measurement window field by field: the goal of New Balance ad ad_95 is retail store footwear promotion with an off-site discount, whereas our campaign goal (campaign_20) is cost per retained Air Monarch IV order; the target audience for ad_95 is general holiday shoppers, while our audience in scope_1092 is Air Monarch IV shoppers checking size availability in California; and the measurement window differs significantly. Therefore, target metrics cannot be shared. Regarding client spend, using delivery_1977 as the reference extract, historical spend_usd for ad_92 was 885.82 USD with 195 qualifying outcomes at a cost per outcome of 4.54 USD and a return rate of 6.25% (meeting the limit <= 10.0%). The current requested budget allocation for ad_92 (scope_1092) is 125.0 USD (with 0 USD unallocated), which makes full sense to retain as it meets all performance criteria."
+  }
+}

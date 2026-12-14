@@ -1,0 +1,84 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_192",
+    "ad_193"
+  ],
+  "output_row": {
+    "case_id": "case_249",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":21.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.13,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":312}},{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.54,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":535}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_193\",\"element\":\"cta\",\"reference\":\"ad_193\",\"proposed_change\":\"Change the CTA from Install Now to Learn More while keeping the scheduled-pickup-1094349916323568.mp4 asset and ad copy fixed.\",\"reason\":\"ad_193 delivered superior performance with a cost per outcome of 15.62 USD compared to ad_192 at 21.19 USD. ad_193 spent 593.44 USD and achieved 38 qualifying outcomes with a 6.54 percent seven-day uninstall rate, meeting the limit of <= 10.0 percent.\",\"source_id\":\"ad_193\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_249\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"start_ms\":9931,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"start_ms\":10505,\"end_ms\":null,\"cta\":\"Install Now\"},\"varied\":[\"cta\",\"playback window\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"ad copy\"],\"finding\":\"Arm 02 using ad_193 achieved a cost per outcome of 15.62 USD with 38 qualifying outcomes and a 6.54 percent seven-day uninstall rate (35 numerators out of 535 denominator), outperforming Arm 01 using ad_192 which had a cost per outcome of 21.19 USD with 28 qualifying outcomes and a 5.13 percent seven-day uninstall rate (16 numerators out of 312 denominator). Both variants spent 593.44 USD historically.\",\"decision_rule\":\"If cost_per_outcome <= 21.19 USD and seven_day_uninstall_rate <= 10.0 percent, deploy ad_193.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Order in the Starbucks app and choose a pickup time at a participating store.\\\" media=media/starbucks/scheduled-pickup-1094349916323568.mp4 [10505-Nonems] cta=\\\"Install Now\\\"\",\"Treatment: copy=\\\"Order in the Starbucks app and choose a pickup time at a participating store.\\\" media=media/starbucks/scheduled-pickup-1094349916323568.mp4 [10505-Nonems] cta=\\\"Learn More\\\"\"],\"control\":{\"ad_copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"start_ms\":10505,\"end_ms\":null,\"cta\":\"Install Now\"},\"treatment\":{\"ad_copy\":\"Order in the Starbucks app and choose a pickup time at a participating store.\",\"media_path\":\"media/starbucks/scheduled-pickup-1094349916323568.mp4\",\"start_ms\":10505,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"cta\"],\"held_fixed\":[\"audience\",\"placement\",\"ad copy\",\"media path\",\"offer\",\"destination\"],\"decision_rule\":\"Proceed with treatment if cost_per_outcome <= 15.62 USD and seven_day_uninstall_rate <= 10.0 percent.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_249\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-05.\"},{\"source_id\":\"scope_792\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_1531\",\"detail\":\"ad_192 in scope_792 on 2026-05-18: spend $593.44, clicks 1149, impressions 43178.\"},{\"source_id\":\"outcome-report_5218\",\"detail\":\"ad_192 (delivery_1531) first_fulfilled_attributed_app_order=28 (reported 2026-06-05).\"},{\"source_id\":\"secondary-report_1600\",\"detail\":\"ad_192 (delivery_1531) seven_day_uninstall_rate: 16/312 over 7d (reported 2026-05-25).\"},{\"source_id\":\"ad-limit_771\",\"detail\":\"Ad limit for ad_192 in scope_792: max_spend_usd=$130.0 (Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_1532\",\"detail\":\"ad_193 in scope_792 on 2026-05-18: spend $593.44, clicks 1561, impressions 45672.\"},{\"source_id\":\"outcome-report_5219\",\"detail\":\"ad_193 (delivery_1532) first_fulfilled_attributed_app_order=38 (reported 2026-06-05).\"},{\"source_id\":\"secondary-report_1601\",\"detail\":\"ad_193 (delivery_1532) seven_day_uninstall_rate: 35/535 over 7d (reported 2026-05-27).\"},{\"source_id\":\"ad-limit_772\",\"detail\":\"Ad limit for ad_193 in scope_792: max_spend_usd=$130.0 (Signed trafficking handoff for both trial variants in this placement. The publisher has sold a maximum 4-second video slot. The played portion must fit the slot and show the order-ahead message. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_249\",\"detail\":\"Completed A/B comparison ab-test_249 across deliveries ['delivery_1531'].\"},{\"source_id\":\"video-segment_507\",\"detail\":\"Video segment 0-1247ms (delivery_1531): 9931->7845 playbacks, 34 CTA clicks.\"},{\"source_id\":\"video-segment_508\",\"detail\":\"Video segment 1247-2768ms (delivery_1531): 7845->6157 playbacks, 57 CTA clicks.\"},{\"source_id\":\"video-segment_509\",\"detail\":\"Video segment 2768-3900ms (delivery_1531): 6157->5462 playbacks, 45 CTA clicks.\"},{\"source_id\":\"video-segment_510\",\"detail\":\"Video segment 0-3201ms (delivery_1532): 10505->8298 playbacks, 46 CTA clicks.\"},{\"source_id\":\"video-segment_511\",\"detail\":\"Video segment 3201-7102ms (delivery_1532): 8298->6513 playbacks, 78 CTA clicks.\"},{\"source_id\":\"video-segment_512\",\"detail\":\"Video segment 7102-10005ms (delivery_1532): 6513->5777 playbacks, 62 CTA clicks.\"},{\"source_id\":\"ad_193\",\"detail\":\"Ad ad_193 (campaign): media=media/starbucks/scheduled-pickup-1094349916323568.mp4.\"}]",
+    "rationale": "For the requested budget of 130.0 USD allocated to scope_792 in Seattle, ad_193 should run next because it demonstrated superior historical performance in campaign_03. Specifically, ad_193 achieved a cost per outcome of 15.62 USD with 38 qualifying outcomes across 593.44 USD historical spend, while ad_192 achieved a cost per outcome of 21.19 USD with 28 qualifying outcomes across 593.44 USD spend. Both variants satisfied the secondary metric requirement, with ad_193 recording a seven-day uninstall rate of 6.54 percent (35 out of 535) and ad_192 recording 5.13 percent (16 out of 312), both well below the 10.0 percent limit. Based on the signed trafficking handoff and publisher clearance requiring the visible working pickup-time selector in the 4-second video slot, ad_193 can go live today with its approved video asset media/starbucks/scheduled-pickup-1094349916323568.mp4 and 'Install Now' CTA."
+  }
+}

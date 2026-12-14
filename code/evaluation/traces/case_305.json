@@ -1,0 +1,84 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_212",
+    "ad_213"
+  ],
+  "output_row": {
+    "case_id": "case_305",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":476}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":357}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"media_path\",\"reference\":\"ad_212\",\"proposed_change\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\",\"reason\":\"Ad_213 achieved a lower cost per outcome of 14.07 USD compared to ad_212 at 19.15 USD, while maintaining a kit eligibility rejection rate of 8.82% versus 9.8% for ad_212.\",\"source_id\":\"ab-test_305\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Check your dresser model before you request IKEA’s free wall-anchoring kit.\",\"media_path\":\"media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Check your dresser model before you request IKEA’s free wall-anchoring kit.\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"media_path\"],\"held_fixed\":[\"ad_copy\",\"cta\",\"audience\",\"placement\"],\"finding\":\"Arm 01 using ad_213 achieved a cost per outcome of 14.07 USD with a kit eligibility rejection rate of 8.82%, whereas Arm 02 using ad_212 achieved a cost per outcome of 19.15 USD with a kit eligibility rejection rate of 9.8%.\",\"decision_rule\":\"Select the ad variant that minimizes cost per outcome while keeping the kit eligibility rejection rate at or below 12.0%.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Check your dresser model before you request IKEA’s free wall-anchoring kit.\\\" media=media/ikea/free-kit-family-context-1336231831609815.jpg cta=\\\"Learn More\\\"\",\"Treatment: copy=\\\"Verify your dresser model before ordering IKEA's complimentary wall-anchoring hardware kit.\\\" media=media/ikea/free-kit-family-context-1336231831609815.jpg cta=\\\"Learn More\\\"\"],\"control\":{\"ad_copy\":\"Check your dresser model before you request IKEA’s free wall-anchoring kit.\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Verify your dresser model before ordering IKEA's complimentary wall-anchoring hardware kit.\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\",\"placement\"],\"decision_rule\":\"Adopt treatment if primary cost per outcome is <= 14.00 USD and secondary kit_eligibility_rejection_rate is <= 12.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_305\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff 2026-01-29.\"},{\"source_id\":\"scope_1229\",\"detail\":\"Eligible scope New York City (Google Ads/google_display, cap $120).\"},{\"source_id\":\"delivery_2166\",\"detail\":\"ad_213 in scope_1229 on 2026-01-02: spend $689.43, clicks 1192, impressions 61055.\"},{\"source_id\":\"outcome-report_5258\",\"detail\":\"ad_213 (delivery_2166) confirmed_eligible_kit_request=49 (reported 2026-01-29).\"},{\"source_id\":\"secondary-report_2206\",\"detail\":\"ad_213 (delivery_2166) kit_eligibility_rejection_rate: 42/476 over 3d (reported 2026-01-19).\"},{\"source_id\":\"ad-limit_891\",\"detail\":\"Ad limit for ad_213 in scope_1229: max_spend_usd=$120.0 (Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"delivery_2167\",\"detail\":\"ad_212 in scope_1229 on 2026-01-02: spend $689.43, clicks 1258, impressions 57679.\"},{\"source_id\":\"outcome-report_5259\",\"detail\":\"ad_212 (delivery_2167) confirmed_eligible_kit_request=36 (reported 2026-01-29).\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"ad_212 (delivery_2167) kit_eligibility_rejection_rate: 35/357 over 3d (reported 2026-01-20).\"},{\"source_id\":\"ad-limit_892\",\"detail\":\"Ad limit for ad_212 in scope_1229: max_spend_usd=$120.0 (Signed trafficking handoff for both trial variants in this placement. The model-check education slot needs the written anchoring safety headline and model-check caption. Do not ship the demonstration-only tilt visual in this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"ab-test_305\",\"detail\":\"Completed A/B comparison ab-test_305 across deliveries ['delivery_2166'].\"}]",
+    "rationale": "The requested budget for this campaign review is 120.0 USD under scope_1229, matching the deterministic allocation of 120.0 USD for ad_213 with an unallocated budget of 0.0 USD. This is distinct from historical spend figures where ad_213 spent 689.43 USD resulting in 49 qualifying outcomes, a primary cost per outcome of 14.07 USD, and a secondary kit_eligibility_rejection_rate of 8.82% (42 numerators, 476 denominators, meeting the <= 12.0% limit). Ad_212 spent 689.43 USD with 36 qualifying outcomes, a primary cost per outcome of 19.15 USD, and a secondary kit_eligibility_rejection_rate of 9.8% (35 numerators, 357 denominators). Ad_213 can go live today based on its superior performance."
+  }
+}

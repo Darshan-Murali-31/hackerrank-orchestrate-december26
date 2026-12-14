@@ -1,0 +1,84 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_218",
+    "ad_219"
+  ],
+  "output_row": {
+    "case_id": "case_78",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":399}},{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":23,\"denominator\":322}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"ad_copy\",\"reference\":\"ad_219\",\"proposed_change\":\"Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"reason\":\"Variant ad_219 successfully met our primary metric with a cost per outcome of 5.07 USD (historic spend 518.14 USD yielding 93 qualifying outcomes) and an eligible return rate of 7.02 percent meeting the 10.0 percent limit. Proposing to test ad copy expansion from ad_173 while retaining the approved white SKU media path media/nike/air-monarch-on-and-off-field-1362780035846833.jpg.\",\"source_id\":\"ad_219\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_78\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"media_path\":\"media/nike/air-monarch-work-3422506447952881.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"media_path\"],\"held_fixed\":[\"ad_copy\",\"cta\",\"audience\",\"placement\"],\"finding\":\"Arm arm_02 using ad_219 achieved 93 qualifying outcomes at a cost per outcome of 5.57 USD (spend of 518.14 USD) with an eligible return rate of 7.02 percent (28 returns out of 399, meeting the <= 10.0 percent limit). Arm arm_01 using ad_218 achieved 69 qualifying outcomes at a cost per outcome of 7.51 USD (spend of 518.14 USD) with an eligible return rate of 7.14 percent (23 returns out of 322).\",\"decision_rule\":\"Select the variant with the lower cost per outcome provided the eligible return rate is <= 10.0 percent.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"See available sizes for the Nike Air Monarch IV before ordering.\\\" media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\\\" media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"See available sizes for the Nike Air Monarch IV before ordering.\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check available Air Monarch IV sizes before ordering.\\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\",\"placement\"],\"decision_rule\":\"Adopt treatment if cost_per_outcome is <= 5.57 USD and eligible_air_monarch_iv_return_rate is <= 7.02 percent while keeping eligible_air_monarch_iv_return_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_78\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff 2026-09-25.\"},{\"source_id\":\"scope_1104\",\"detail\":\"Eligible scope California (Google Ads/google_display, cap $125).\"},{\"source_id\":\"delivery_1992\",\"detail\":\"ad_219 in scope_1104 on 2026-07-26: spend $518.14, clicks 1211, impressions 66481.\"},{\"source_id\":\"outcome-report_5270\",\"detail\":\"ad_219 (delivery_1992) retained_eligible_air_monarch_iv_order=93 (reported 2026-09-25).\"},{\"source_id\":\"secondary-report_2056\",\"detail\":\"ad_219 (delivery_1992) eligible_air_monarch_iv_return_rate: 28/399 over 7d (reported 2026-08-04).\"},{\"source_id\":\"ad-limit_927\",\"detail\":\"Ad limit for ad_219 in scope_1104: max_spend_usd=$125.0 (Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"delivery_1993\",\"detail\":\"ad_218 in scope_1104 on 2026-07-26: spend $518.14, clicks 705, impressions 35907.\"},{\"source_id\":\"outcome-report_5271\",\"detail\":\"ad_218 (delivery_1993) retained_eligible_air_monarch_iv_order=69 (reported 2026-09-25).\"},{\"source_id\":\"secondary-report_2057\",\"detail\":\"ad_218 (delivery_1993) eligible_air_monarch_iv_return_rate: 23/322 over 7d (reported 2026-08-03).\"},{\"source_id\":\"ad-limit_928\",\"detail\":\"Ad limit for ad_218 in scope_1104: max_spend_usd=$125.0 (Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"ab-test_78\",\"detail\":\"Completed A/B comparison ab-test_78 across deliveries ['delivery_1993'].\"},{\"source_id\":\"ad_219\",\"detail\":\"Ad ad_219 (campaign): media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg.\"}]",
+    "rationale": "For campaign_20 under scope_1104 in California, the completed test ab-test_78 compared arm_01 (ad_218 with media/nike/air-monarch-work-3422506447952881.jpg) against arm_02 (ad_219 with media/nike/air-monarch-on-and-off-field-1362780035846833.jpg). Arm_02 achieved 93 qualifying outcomes with a cost per outcome of 5.57 USD on a historical spend of 518.14 USD, and an eligible return rate of 7.02 percent (28 returns out of 399), meeting the <= 10.0 percent limit. Arm_01 achieved 69 qualifying outcomes with a cost per outcome of 7.51 USD on a historical spend of 518.14 USD, and an eligible return rate of 7.14 percent (23 returns out of 322). Ad-limit_927 and ad-limit_928 confirm that the white SKU display is the only approved presentation for this placement, requiring the light upper and contrasting Swoosh visible in ad_219's image. Therefore, ad_219 goes live today with the request budget allocation of 125.0 USD. A follow-up A/B test is proposed to evaluate expanding the ad copy from ad_173 while keeping the approved media path media/nike/air-monarch-on-and-off-field-1362780035846833.jpg fixed."
+  }
+}

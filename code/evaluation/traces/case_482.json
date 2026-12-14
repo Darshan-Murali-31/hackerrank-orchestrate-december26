@@ -1,0 +1,84 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 540.0,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 303
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_101",
+    "ad_102"
+  ],
+  "output_row": {
+    "case_id": "case_482",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":454.72,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":324}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_574\"},\"spend_usd\":540.0,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":303}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"ad_copy\",\"reference\":\"ad_102\",\"proposed_change\":\"Revise copy to highlight the Da Hong Pao oolong tiramisu ingredients and preparation details directly from the creative inspection to address zero fulfilled orders.\",\"reason\":\"ad_102 has a settled count of zero qualifying outcomes with spend_usd of 454.72 USD, whereas ad_101 achieved 48 qualifying outcomes at 11.25 USD cost per outcome.\",\"source_id\":\"ad_102\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_482\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-22.\"},{\"source_id\":\"scope_574\",\"detail\":\"Eligible scope Los Angeles (Google Ads/google_display, cap $135).\"},{\"source_id\":\"delivery_1187\",\"detail\":\"ad_102 in scope_574 on 2026-07-07: spend $454.72, clicks 616, impressions 28926.\"},{\"source_id\":\"outcome-report_2484\",\"detail\":\"ad_102 (delivery_1187) fulfilled_paid_featured_tiramisu_drink_order=0 (reported 2026-07-21).\"},{\"source_id\":\"secondary-report_1256\",\"detail\":\"ad_102 (delivery_1187) paid_pickup_cancellation_rate: 18/324 over 3d (reported 2026-07-14).\"},{\"source_id\":\"delivery_1188\",\"detail\":\"ad_101 in scope_574 on 2026-07-07: spend $540.0, clicks 655, impressions 43700.\"},{\"source_id\":\"outcome-report_2482\",\"detail\":\"ad_101 (delivery_1188) fulfilled_paid_featured_tiramisu_drink_order=48 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_1257\",\"detail\":\"ad_101 (delivery_1188) paid_pickup_cancellation_rate: 18/303 over 3d (reported 2026-07-14).\"},{\"source_id\":\"ad-limit_113\",\"detail\":\"Ad limit for ad_101 in scope_574: max_spend_usd=$67.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_102\",\"detail\":\"Ad ad_102 (campaign): media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg.\"}]",
+    "rationale": "For case_482, ad_102 has a settled count of zero qualifying outcomes with 454.72 USD spend and a paid pickup cancellation rate of 5.56 percent (numerator 18, denominator 324), meeting the secondary limit of <= 8.0 percent. Meanwhile, ad_101 achieved 48 qualifying outcomes with 540.00 USD spend, a cost per outcome of 11.25 USD, and a paid pickup cancellation rate of 5.94 percent (numerator 18, denominator 303). Under the account note, we recommend a follow-up creative test for ad_102 only since its current cohort has a settled count of zero. The requested case budget is 135.00 USD with an allocation of 67.00 USD for ad_101 and an unallocated budget of 68.00 USD, which is distinct from the historical spend figures."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_427",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_135",
+    "ad_185"
+  ],
+  "output_row": {
+    "case_id": "case_427",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":309}},{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":276}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_185\",\"element\":\"ad_copy\",\"reference\":\"ad_185\",\"proposed_change\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"reason\":\"Ad ad_185 achieved a lower cost per outcome of 2.72 USD with 78 qualifying outcomes and a spend of 212.49 USD compared to ad_135 which had a cost per outcome of 5.9 USD with 36 qualifying outcomes and a spend of 212.49 USD.\",\"source_id\":\"ad_185\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_427\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"start_ms\":1710,\"end_ms\":null,\"cta\":\"Open the starter exercise\"},\"treatment\":{\"ad_copy\":\"Run the starter tests before submitting your first agent-change review.\\nRun one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"start_ms\":1755,\"end_ms\":null,\"cta\":\"Open the starter exercise\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Ad ad_185 (treatment) achieved 78 qualifying outcomes with a cost per outcome of 2.72 USD and a secondary first_exercise_test_failure_rate of 10.87 percent (numerator: 30, denominator: 276), while ad_135 (control) achieved 36 qualifying outcomes with a cost per outcome of 5.9 USD and a secondary first_exercise_test_failure_rate of 10.68 percent (numerator: 33, denominator: 309). Both variants met the secondary limit of <= 12.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_427\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff 2026-10-09.\"},{\"source_id\":\"scope_244\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $125).\"},{\"source_id\":\"delivery_701\",\"detail\":\"ad_135 in scope_244 on 2026-07-30: spend $212.49, clicks 513, impressions 12441.\"},{\"source_id\":\"outcome-report_1458\",\"detail\":\"ad_135 (delivery_701) first_submitted_review_of_passing_agent_change=36 (reported 2026-08-03).\"},{\"source_id\":\"secondary-report_799\",\"detail\":\"ad_135 (delivery_701) first_exercise_test_failure_rate: 33/309 over 3d (reported 2026-08-09).\"},{\"source_id\":\"delivery_702\",\"detail\":\"ad_185 in scope_244 on 2026-07-30: spend $212.49, clicks 849, impressions 12441.\"},{\"source_id\":\"outcome-report_1460\",\"detail\":\"ad_185 (delivery_702) first_submitted_review_of_passing_agent_change=78 (reported 2026-08-03).\"},{\"source_id\":\"secondary-report_800\",\"detail\":\"ad_185 (delivery_702) first_exercise_test_failure_rate: 30/276 over 3d (reported 2026-08-09).\"},{\"source_id\":\"ab-test_427\",\"detail\":\"Completed A/B comparison ab-test_427 across deliveries ['delivery_701'].\"},{\"source_id\":\"ad_185\",\"detail\":\"Ad ad_185 (campaign): media=media/cursor/review-agent-work-faster-1594766782215046.mp4.\"}]",
+    "rationale": "Based on campaign_29, ad_135 spent 212.49 USD to generate 36 qualifying outcomes, resulting in a cost per outcome of 5.9 USD and a first_exercise_test_failure_rate of 10.68 percent (numerator: 33, denominator: 309). Ad_185 spent 212.49 USD to generate 78 qualifying outcomes, resulting in a cost per outcome of 2.72 USD and a first_exercise_test_failure_rate of 10.87 percent (numerator: 30, denominator: 276). Both variants met the secondary limit of <= 12.0 percent. The request specifies a budget_usd of 125.0 allocated to ad_185 with a deterministic_unallocated_budget_usd of 0. Historical spend_usd totals 212.49 USD per ad variant."
+  }
+}

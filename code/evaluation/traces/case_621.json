@@ -1,0 +1,81 @@
+{
+  "case_id": "case_621",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "spend_usd": 98.05,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 113
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_648"
+        },
+        "spend_usd": 98.05,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 73
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_621",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":113}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_648\"},\"spend_usd\":98.05,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":8.22,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":73}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_621\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-17.\"},{\"source_id\":\"scope_648\",\"detail\":\"Eligible scope Hyderabad (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_1302\",\"detail\":\"ad_85 in scope_648 on 2026-11-06: spend $98.05, clicks 685, impressions 22198.\"},{\"source_id\":\"outcome-report_2743\",\"detail\":\"ad_85 (delivery_1302) first_paid_delivered_eligible_app_order=22 (reported 2026-11-16).\"},{\"source_id\":\"secondary-report_1371\",\"detail\":\"ad_85 (delivery_1302) first_order_delivery_failure_rate: 8/113 over 3d (reported 2026-11-09).\"},{\"source_id\":\"delivery_1303\",\"detail\":\"ad_86 in scope_648 on 2026-11-06: spend $98.05, clicks 354, impressions 12269.\"},{\"source_id\":\"outcome-report_2741\",\"detail\":\"ad_86 (delivery_1303) first_paid_delivered_eligible_app_order=13 (reported 2026-11-11).\"},{\"source_id\":\"secondary-report_1372\",\"detail\":\"ad_86 (delivery_1303) first_order_delivery_failure_rate: 6/73 over 3d (reported 2026-11-12).\"},{\"source_id\":\"ad-limit_128\",\"detail\":\"Ad limit for ad_86 in scope_648: max_spend_usd=$60.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "For case case_621 with request budget_usd of 120.0, the deterministic allocation assigns the entire final $120 to ad variant ad_85 (scope scope_648). Historical spend_usd for ad_85 is 98.05 with 22 qualifying outcomes, a confirmed cost_per_outcome of 4.46 USD, and a first_order_delivery_failure_rate of 7.08 percent (numerator 8, denominator 113, limit 10.0, meets_limit: true). Variant ad_86 has historical spend_usd of 98.05 with 13 qualifying outcomes, a cost_per_outcome of 7.54 USD, and a first_order_delivery_failure_rate of 8.22 percent. Variant ad_85 meets the requirement of at least 11 confirmed outcomes (22 outcomes) and satisfies the secondary metric threshold (<10.0%). Therefore, committing the final $120 to ad_85 today before the booking deadline of 2026-11-20 is fully justified based on deterministic metrics."
+  }
+}

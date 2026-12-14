@@ -1,0 +1,84 @@
+{
+  "case_id": "case_521",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 68,
+          "denominator": 425
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_75",
+    "ad_76"
+  ],
+  "output_row": {
+    "case_id": "case_521",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_598\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_598\"},\"spend_usd\":484.15,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":90,\"denominator\":500}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_598\"},\"spend_usd\":484.15,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":68,\"denominator\":425}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_521\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-26.\"},{\"source_id\":\"scope_598\",\"detail\":\"Eligible scope Greater London (Google Ads/google_display, cap $155).\"},{\"source_id\":\"delivery_1224\",\"detail\":\"ad_75 in scope_598 on 2026-04-05: spend $484.15, clicks 1778, impressions 47252.\"},{\"source_id\":\"outcome-report_2562\",\"detail\":\"ad_75 (delivery_1224) attended_eligible_kangoo_e_tech_test_drive=110 (reported 2026-04-11).\"},{\"source_id\":\"secondary-report_1293\",\"detail\":\"ad_75 (delivery_1224) dealer_no_show_rate: 90/500 over 3d (reported 2026-04-09).\"},{\"source_id\":\"delivery_1225\",\"detail\":\"ad_76 in scope_598 on 2026-04-05: spend $484.15, clicks 1671, impressions 63376.\"},{\"source_id\":\"outcome-report_2564\",\"detail\":\"ad_76 (delivery_1225) attended_eligible_kangoo_e_tech_test_drive=85 (reported 2026-04-11).\"},{\"source_id\":\"secondary-report_1294\",\"detail\":\"ad_76 (delivery_1225) dealer_no_show_rate: 68/425 over 3d (reported 2026-04-10).\"}]",
+    "rationale": "Based on the deterministic allocations, ad_75 earns the next $155 under scope_598 with an allocation_usd of 155.0. Historical spend for ad_75 is $484.15 with 110 qualifying outcomes, achieving a cost per attended eligible test drive of $4.40. Its secondary metric, dealer no-show rate, is 18.0% (numerator 90, denominator 500), which successfully meets the required limit of <=18.0%. In comparison, ad_76 has a historical spend of $484.15, 85 qualifying outcomes, a cost per outcome of $5.70, and a dealer no-show rate of 16.0% (numerator 68, denominator 425)."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 714
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_147",
+    "ad_21"
+  ],
+  "output_row": {
+    "case_id": "case_41",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_140\"},\"spend_usd\":665.35,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.27,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":56,\"denominator\":770}},{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"spend_usd\":665.35,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.86,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":49,\"denominator\":714}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_147\",\"element\":\"ad_copy\",\"reference\":\"ad_21\",\"proposed_change\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"reason\":\"Adding the directional opening line to the ad copy improved performance, achieving 175 qualifying outcomes at a cost per confirmed free-gift claim of 3.80 USD compared to 77 outcomes and 8.64 USD for ad_21.\",\"source_id\":\"ad_147\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_41\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"start_ms\":5054,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Find a participating Secret Santa poster to start your gift claim.\\nWhat if you could send a free gift, in secret, to someone special? Look out for a poster near you…\",\"media_path\":\"media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4\",\"start_ms\":6468,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_147) achieved 175 qualifying outcomes with a primary cost per confirmed free-gift claim of 3.80 USD and a secondary rejected eligible area claim rate of 6.86 percent (numerator 49, denominator 714), whereas Arm A (ad_21) achieved 77 qualifying outcomes with a primary cost per outcome of 8.64 USD and a secondary rejected rate of 7.27 percent (numerator 56, denominator 770). Total spend for each arm was 665.35 USD.\",\"decision_rule\":\"Isolate the creative edit in ad_copy to measure its impact on the cost per confirmed free-gift claim and the rejected eligible area claim rate.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_41\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-12.\"},{\"source_id\":\"scope_140\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_543\",\"detail\":\"ad_21 in scope_140 on 2026-11-23: spend $665.35, clicks 3081, impressions 54681.\"},{\"source_id\":\"outcome-report_1142\",\"detail\":\"ad_21 (delivery_543) confirmed_eligible_gift_claim=77 (reported 2026-11-26).\"},{\"source_id\":\"secondary-report_633\",\"detail\":\"ad_21 (delivery_543) rejected_eligible_area_claim_rate: 56/770 over 3d (reported 2026-12-03).\"},{\"source_id\":\"delivery_544\",\"detail\":\"ad_147 in scope_140 on 2026-11-23: spend $665.35, clicks 3533, impressions 54681.\"},{\"source_id\":\"outcome-report_1144\",\"detail\":\"ad_147 (delivery_544) confirmed_eligible_gift_claim=175 (reported 2026-11-26).\"},{\"source_id\":\"secondary-report_634\",\"detail\":\"ad_147 (delivery_544) rejected_eligible_area_claim_rate: 49/714 over 3d (reported 2026-12-03).\"},{\"source_id\":\"ab-test_41\",\"detail\":\"Completed A/B comparison ab-test_41 across deliveries ['delivery_543'].\"},{\"source_id\":\"ad_147\",\"detail\":\"Ad ad_147 (campaign): media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4.\"}]",
+    "rationale": "Based on the analyzed comparison ab-test_41, adding the opening line 'Find a participating Secret Santa poster to start your gift claim.' to the ad copy successfully improved performance. Specifically, ad_21 (control) spent 665.35 USD to generate 77 qualifying outcomes, resulting in a cost per confirmed free-gift claim of 8.64 USD and a rejected eligible area claim rate of 7.27 percent (numerator 56, denominator 770). In contrast, ad_147 (treatment) spent 665.35 USD to generate 175 qualifying outcomes, lowering the cost per confirmed free-gift claim to 3.80 USD and achieving a rejected eligible area claim rate of 6.86 percent (numerator 49, denominator 714), which successfully meets the secondary limit of <= 8.0 percent. For the upcoming execution, the requested budget allocation for scope_140 is 135.0 USD (with an unallocated budget of 0.0 USD), which is distinct from the historical spend of 665.35 USD. We can claim that this single creative edit improved confirmed free-gift claims and repeat it across eligible deployments."
+  }
+}

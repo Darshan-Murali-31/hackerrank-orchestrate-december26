@@ -1,0 +1,84 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 824
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 696
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_153",
+    "ad_33"
+  ],
+  "output_row": {
+    "case_id": "case_471",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":824}},{\"ad_variant_id\":\"ad_153\",\"scope\":{\"scope_id\":\"scope_152\"},\"spend_usd\":981.6,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":9.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":696}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_153\",\"element\":\"ad_copy\",\"reference\":\"ad_153\",\"proposed_change\":\"Use the winning ad copy from ad_153 ('Check your iPhone model before choosing a Stack Leatherette color.\\\\nFind the Stack Leatherette case for your phone model and pick the colour that suits you.') for future flights in Mumbai.\",\"reason\":\"Ad ad_153 achieved a qualifying cost per retained eligible case order of 5.33 USD with 184 qualifying outcomes and an eligible case return rate of 9.2 percent, outperforming ad_33 which had a cost per outcome of 8.76 USD.\",\"source_id\":\"ad_153\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_471\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Ad ad_153 (treatment) with the opening line 'Check your iPhone model before choosing a Stack Leatherette color.' achieved 184 qualifying outcomes at 5.33 USD per retained eligible case order and a 9.2 percent eligible case return rate (numerator 64, denominator 696). Control ad_33 achieved 112 qualifying outcomes at 8.76 USD per outcome and an eligible case return rate of 8.74 percent (numerator 72, denominator 824). Therefore, the team can successfully apply the proposed creative edit in Mumbai before the next flight.\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per retained eligible case order while keeping the eligible case return rate at or below 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_471\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_case_return_rate <= 10.0%, cutoff 2026-05-16.\"},{\"source_id\":\"scope_152\",\"detail\":\"Eligible scope Mumbai (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"delivery_561\",\"detail\":\"ad_33 in scope_152 on 2025-12-14: spend $981.6, clicks 4902, impressions 127649.\"},{\"source_id\":\"outcome-report_1178\",\"detail\":\"ad_33 (delivery_561) retained_eligible_stack_case_order=112 (reported 2025-12-21).\"},{\"source_id\":\"secondary-report_651\",\"detail\":\"ad_33 (delivery_561) eligible_case_return_rate: 72/824 over 7d (reported 2025-12-24).\"},{\"source_id\":\"delivery_562\",\"detail\":\"ad_153 in scope_152 on 2025-12-14: spend $981.6, clicks 5611, impressions 127649.\"},{\"source_id\":\"outcome-report_1180\",\"detail\":\"ad_153 (delivery_562) retained_eligible_stack_case_order=184 (reported 2025-12-21).\"},{\"source_id\":\"secondary-report_652\",\"detail\":\"ad_153 (delivery_562) eligible_case_return_rate: 64/696 over 7d (reported 2025-12-24).\"},{\"source_id\":\"ab-test_471\",\"detail\":\"Completed A/B comparison ab-test_471 across deliveries ['delivery_561'].\"},{\"source_id\":\"ad_153\",\"detail\":\"Ad ad_153 (campaign): media=media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg.\"}]",
+    "rationale": "The team can apply the proposed creative edit in ad_153 in Mumbai before the next flight. In historical testing under campaign_07, ad_33 (control) spent 981.6 USD and achieved 112 qualifying outcomes at a cost per outcome of 8.76 USD with an eligible case return rate of 8.74 percent (numerator 72, denominator 824). Ad_153 (treatment) spent 981.6 USD and achieved 184 qualifying outcomes at a cost per outcome of 5.33 USD with an eligible case return rate of 9.2 percent (numerator 64, denominator 696), meeting the secondary metric limit of <= 10.0 percent. The requested budget for the upcoming allocation is 150.0 USD (with an allocation_usd of 150.0 USD for scope_152 and deterministic_unallocated_budget_usd of 0.0 USD), which is distinct from the historical spend figures. Eligible Stack Leatherette orders that were paid for, fulfilled, and kept after the return window total 184 qualifying outcomes for ad_153."
+  }
+}

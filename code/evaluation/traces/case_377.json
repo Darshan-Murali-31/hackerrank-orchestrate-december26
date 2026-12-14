@@ -1,0 +1,84 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 598
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 780
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_13",
+    "ad_17"
+  ],
+  "output_row": {
+    "case_id": "case_377",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":598}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":780}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"visuals and structural hook\",\"reference\":\"ad_17\",\"proposed_change\":\"Introduce a human-centric creator style opening featuring a customer holding the featured Starbucks iced beverage and breakfast sandwich near a storefront.\",\"reason\":\"Inspired by the peer ad ad_17 structure featuring a creator holding the brand product and meal items, borrowing the structural creative idea without copying any peer wording or promotional offers.\",\"source_id\":\"ad_17\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_377\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-06.\"},{\"source_id\":\"scope_1266\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2215\",\"detail\":\"ad_13 in scope_1266 on 2026-05-26: spend $1414.72, clicks 1888, impressions 127728.\"},{\"source_id\":\"outcome-report_4655\",\"detail\":\"ad_13 (delivery_2215) first_fulfilled_attributed_app_order=320 (reported 2026-05-30).\"},{\"source_id\":\"secondary-report_2245\",\"detail\":\"ad_13 (delivery_2215) seven_day_uninstall_rate: 39/598 over 7d (reported 2026-06-02).\"},{\"source_id\":\"delivery_2216\",\"detail\":\"ad_12 in scope_1266 on 2026-05-26: spend $1414.72, clicks 2694, impressions 100717.\"},{\"source_id\":\"outcome-report_4657\",\"detail\":\"ad_12 (delivery_2216) first_fulfilled_attributed_app_order=256 (reported 2026-05-30).\"},{\"source_id\":\"secondary-report_2246\",\"detail\":\"ad_12 (delivery_2216) seven_day_uninstall_rate: 60/780 over 7d (reported 2026-06-02).\"},{\"source_id\":\"ad_17\",\"detail\":\"Ad ad_17 (peer): media=media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg.\"}]",
+    "rationale": "Yes. Comparing the Dunkin peer ad goal (app orders and breakfast bundle promotion), audience (adult mobile users), and measurement window (standard attribution) field by field, Dunkin can be used for structural creative benchmarking. The target metric for client spend on first fulfilled app orders is cost_per_outcome of 4.42 USD for ad_13 (spend_usd: 1414.72, qualifying_outcomes: 320) and 5.53 USD for ad_12 (spend_usd: 1414.72, qualifying_outcomes: 256), with secondary seven_day_uninstall_rate meeting the limit at 6.52% (numerator: 39, denominator: 598) and 7.69% (numerator: 60, denominator: 780). For this request, the budget_usd is 130.0, the deterministic allocation for ad_13 is 130.0 USD, and deterministic_unallocated_budget_usd is 0.0 USD, which is distinct from historical spend_usd of 1414.72. Therefore, client spend on ad_13 makes sense for fulfilling first paid app orders."
+  }
+}

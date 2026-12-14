@@ -1,0 +1,84 @@
+{
+  "case_id": "case_126",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 53,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 558
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 612
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_198",
+    "ad_199"
+  ],
+  "output_row": {
+    "case_id": "case_126",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":558}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":612}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_199\",\"element\":\"video_start_ms\",\"reference\":\"delivery_2015\",\"proposed_change\":\"Start video playback at 1663ms instead of 0ms to cut initial prompt entry footage.\",\"reason\":\"Video segment analysis shows that segment 00:00-00:01 (0-1663ms) has a lower cta_rate_pct of 0.3% compared to later segments like 1663-3691ms which achieves 0.64% cta_rate_pct.\",\"source_id\":\"video-segment_546\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_126\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"video start timestamp (arm_01 started at 17299ms with video segments from 00:06 to 00:11; arm_02 started at 13099ms with video segments from 00:00 to 00:05)\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"ad copy\"],\"finding\":\"Arm_02 (using ad_199 with spend_usd 801.9, 53 outcomes) achieved a better cost_per_outcome of 15.13 USD compared to arm_01 (using ad_198 with spend_usd 801.9, 39 outcomes) which had a cost_per_outcome of 20.56 USD. Both met the secondary limit of post_publish_verification_failure_rate <= 10.0% (ad_199 at 6.45% and ad_198 at 7.35%).\",\"decision_rule\":\"Select ad_199 based on lower cost per outcome while maintaining verification failure rate below 10.0%.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\\\" media=media/lovable/tools-that-fit-15s-2671352843267916.mp4 [13099-Nonems] cta=\\\"Learn More\\\"\",\"Treatment: copy=\\\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\\\" media=media/lovable/tools-that-fit-15s-2671352843267916.mp4 [14762-Nonems] cta=\\\"Learn More\\\"\"],\"control\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":13099,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":14762,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"video start ms\"],\"held_fixed\":[\"ad_copy\",\"media_path\",\"cta\",\"audience\",\"placement\"],\"decision_rule\":\"If treatment achieves cost_per_outcome <= 15.13 USD and post_publish_verification_failure_rate <= 6.45%, rollout treatment while keeping post_publish_verification_failure_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_126\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff 2026-02-06.\"},{\"source_id\":\"scope_1120\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $145).\"},{\"source_id\":\"delivery_2015\",\"detail\":\"ad_199 in scope_1120 on 2025-10-07: spend $801.9, clicks 1323, impressions 56951.\"},{\"source_id\":\"outcome-report_5230\",\"detail\":\"ad_199 (delivery_2015) verified_first_published_working_project=53 (reported 2026-02-06).\"},{\"source_id\":\"secondary-report_2077\",\"detail\":\"ad_199 (delivery_2015) post_publish_verification_failure_rate: 36/558 over 3d (reported 2025-10-27).\"},{\"source_id\":\"ad-limit_807\",\"detail\":\"Ad limit for ad_199 in scope_1120: max_spend_usd=$145.0 (Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_2016\",\"detail\":\"ad_198 in scope_1120 on 2025-10-07: spend $801.9, clicks 2256, impressions 75214.\"},{\"source_id\":\"outcome-report_5231\",\"detail\":\"ad_198 (delivery_2016) verified_first_published_working_project=39 (reported 2026-02-06).\"},{\"source_id\":\"secondary-report_2078\",\"detail\":\"ad_198 (delivery_2016) post_publish_verification_failure_rate: 45/612 over 3d (reported 2025-10-30).\"},{\"source_id\":\"ad-limit_808\",\"detail\":\"Ad limit for ad_198 in scope_1120: max_spend_usd=$145.0 (Signed trafficking handoff for both trial variants in this placement. The awareness slot requires the original group-chat problem to be visible before introducing any build workflow. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_126\",\"detail\":\"Completed A/B comparison ab-test_126 across deliveries ['delivery_2016'].\"},{\"source_id\":\"video-segment_543\",\"detail\":\"Video segment 6300-7963ms (delivery_2016): 17299->13666 playbacks, 67 CTA clicks.\"},{\"source_id\":\"video-segment_544\",\"detail\":\"Video segment 7963-9991ms (delivery_2016): 13666->10725 playbacks, 112 CTA clicks.\"},{\"source_id\":\"video-segment_545\",\"detail\":\"Video segment 9991-11500ms (delivery_2016): 10725->9514 playbacks, 90 CTA clicks.\"},{\"source_id\":\"video-segment_546\",\"detail\":\"Video segment 0-1663ms (delivery_2015): 13099->10348 playbacks, 39 CTA clicks.\"},{\"source_id\":\"video-segment_547\",\"detail\":\"Video segment 1663-3691ms (delivery_2015): 10348->8121 playbacks, 66 CTA clicks.\"},{\"source_id\":\"video-segment_548\",\"detail\":\"Video segment 3691-5200ms (delivery_2015): 8121->7204 playbacks, 52 CTA clicks.\"}]",
+    "rationale": "For campaign_24 in scope_1120 (Northeast region, budget_usd 145.0 allocated via deterministic_allocations with deterministic_unallocated_budget_usd 0), historical performance shows ad_199 generated 53 qualifying outcomes with a spend_usd of 801.9, yielding a cost_per_outcome of 15.13 USD and a post_publish_verification_failure_rate of 6.45% (numerator 36, denominator 558). Ad_198 generated 39 qualifying outcomes with spend_usd of 801.9, yielding a cost_per_outcome of 20.56 USD and a verification failure rate of 7.35% (numerator 45, denominator 612). Both variants met the secondary limit of <= 10.0%. Video segment analysis indicates that starting playback at 1663ms (omitting the initial 0-1663ms segment which had a cta_rate_pct of 0.3%) improves engagement, as subsequent segments achieved cta_rate_pct values of 0.64% to 0.84%. Therefore, ad_199 is selected to run today with its allocated budget of 145.0 USD, and a follow-up test adjusting the video start timestamp is proposed."
+  }
+}

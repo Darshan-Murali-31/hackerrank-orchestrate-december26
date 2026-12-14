@@ -1,0 +1,84 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1100
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_50",
+    "ad_51"
+  ],
+  "output_row": {
+    "case_id": "case_180",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_411\"},\"spend_usd\":1048.08,\"qualifying_outcomes\":209,\"primary\":{\"name\":\"net_value\",\"value\":4385.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":52,\"denominator\":650}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_411\"},\"spend_usd\":1048.08,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"value\":2955.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":66,\"denominator\":1100}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"ad_copy\",\"reference\":\"ad_50\",\"proposed_change\":\"Update ad copy to emphasize the Cozy Cottage starter playset features and direct stock check for holiday shoppers.\",\"reason\":\"ad_50 achieved a net value of 4385.92 USD with a late gift delivery rate of 8.0 percent, meeting the 8.0 percent limit.\",\"source_id\":\"ad_50\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_180\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-20.\"},{\"source_id\":\"scope_411\",\"detail\":\"Eligible scope Northeast (Instagram/instagram_feed, cap $125).\"},{\"source_id\":\"delivery_940\",\"detail\":\"ad_50 in scope_411 on 2026-11-22: spend $1048.08, clicks 1517, impressions 55464.\"},{\"source_id\":\"outcome-report_1919\",\"detail\":\"ad_50 (delivery_940) retained_eligible_playset_order=209 (reported 2026-11-29).\"},{\"source_id\":\"secondary-report_1009\",\"detail\":\"ad_50 (delivery_940) late_gift_delivery_rate: 52/650 over 3d (reported 2026-11-28).\"},{\"source_id\":\"delivery_941\",\"detail\":\"ad_51 in scope_411 on 2026-11-22: spend $1048.08, clicks 2652, impressions 59680.\"},{\"source_id\":\"outcome-report_1921\",\"detail\":\"ad_51 (delivery_941) retained_eligible_playset_order=154 (reported 2026-11-29).\"},{\"source_id\":\"secondary-report_1010\",\"detail\":\"ad_51 (delivery_941) late_gift_delivery_rate: 66/1100 over 3d (reported 2026-11-25).\"},{\"source_id\":\"ad_50\",\"detail\":\"Ad ad_50 (campaign): media=media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4.\"}]",
+    "rationale": "Ad ad_50 is allocated the next $125 under scope_411 as determined by deterministic allocations, achieving a net value of 4385.92 USD from a spend of 1048.08 USD and 209 qualifying outcomes, while maintaining a late gift delivery rate of 8.0 percent (numerator 52, denominator 650), which satisfies the <= 8.0 percent secondary limit. In contrast, ad_51 generated a net value of 2955.92 USD with a late gift delivery rate of 6.0 percent (numerator 66, denominator 1100) from 1048.08 USD spend and 154 qualifying outcomes. Therefore, ad_50 delivers superior net value for the 125.0 USD budget while meeting the secondary constraint."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 384
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_629",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1078\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1077\"},\"spend_usd\":290.96,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":384}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1078\"},\"spend_usd\":290.96,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":292}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_629\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-23.\"},{\"source_id\":\"scope_1077\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_stories, cap $120).\"},{\"source_id\":\"scope_1078\",\"detail\":\"Eligible scope West Midlands (Instagram/instagram_stories, cap $130).\"},{\"source_id\":\"delivery_1955\",\"detail\":\"ad_75 in scope_1077 on 2026-04-09: spend $290.96, clicks 1063, impressions 39066.\"},{\"source_id\":\"outcome-report_4109\",\"detail\":\"ad_75 (delivery_1955) attended_eligible_kangoo_e_tech_test_drive=88 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_2024\",\"detail\":\"ad_75 (delivery_1955) dealer_no_show_rate: 60/384 over 3d (reported 2026-04-12).\"},{\"source_id\":\"ad-limit_484\",\"detail\":\"Ad limit for ad_75 in scope_1077: max_spend_usd=$0.0 (Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1956\",\"detail\":\"ad_76 in scope_1078 on 2026-04-09: spend $290.96, clicks 1027, impressions 29809.\"},{\"source_id\":\"outcome-report_4111\",\"detail\":\"ad_76 (delivery_1956) attended_eligible_kangoo_e_tech_test_drive=64 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_2025\",\"detail\":\"ad_76 (delivery_1956) dealer_no_show_rate: 44/292 over 3d (reported 2026-04-15).\"},{\"source_id\":\"ad-limit_486\",\"detail\":\"Ad limit for ad_76 in scope_1078: max_spend_usd=$77.0 (Approved local backup capacity.).\"}]",
+    "rationale": "For campaign_17 (case_629), the requested budget is 155.0 USD, while historical spend_usd stands at 290.96 USD for ad_75 under scope_1077 and 290.96 USD for ad_76 under scope_1078. According to the deterministic allocations, ad_76 has an allocation_usd of 77 USD under scope_1078, and the deterministic_unallocated_budget_usd is 78 USD. Under scope_1077, ad_limit_484 restricts max_spend_usd to 0.0 with 0 remaining capacity as of 2026-04-22 due to updated operations approval for eligible dealer appointments by trim and market. Under scope_1078, ad_limit_486 approves a local backup capacity of 77.0 USD. Therefore, the additional spend we can actually use for attended eligible Kangoo E-Tech test drives before the next operating cutoff is 77.0 USD (allocated to ad_76 under scope_1078), while scope_1077 has 0.0 USD available."
+  }
+}

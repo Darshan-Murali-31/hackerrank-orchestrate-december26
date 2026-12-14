@@ -1,0 +1,81 @@
+{
+  "case_id": "case_350",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "spend_usd": 960.57,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "spend_usd": 960.57,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 819
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_350",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":273,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":26,\"denominator\":416}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_1249\"},\"spend_usd\":960.57,\"qualifying_outcomes\":221,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":65,\"denominator\":819}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_350\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-05.\"},{\"source_id\":\"scope_1249\",\"detail\":\"Eligible scope Atlanta (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_2192\",\"detail\":\"ad_81 in scope_1249 on 2026-06-24: spend $960.57, clicks 2093, impressions 88153.\"},{\"source_id\":\"outcome-report_4606\",\"detail\":\"ad_81 (delivery_2192) fulfilled_eligible_first_grocery_order=273 (reported 2026-06-28).\"},{\"source_id\":\"secondary-report_2227\",\"detail\":\"ad_81 (delivery_2192) substitution_rate: 26/416 over 3d (reported 2026-06-28).\"},{\"source_id\":\"delivery_2193\",\"detail\":\"ad_82 in scope_1249 on 2026-06-24: spend $960.57, clicks 2126, impressions 65677.\"},{\"source_id\":\"outcome-report_4608\",\"detail\":\"ad_82 (delivery_2193) fulfilled_eligible_first_grocery_order=221 (reported 2026-06-28).\"},{\"source_id\":\"secondary-report_2228\",\"detail\":\"ad_82 (delivery_2193) substitution_rate: 65/819 over 3d (reported 2026-07-01).\"}]",
+    "rationale": "Yes. Comparing delivery_2195 to the current campaign, the goal is cost per fulfilled first grocery order, the audience is first-time shoppers pricing their weekly grocery basket, and the measurement window aligns with our reporting constraints. The target metric is cost_per_outcome, where historical spend of 960.57 USD for ad_81 yielded 273 qualifying outcomes at a cost per outcome of 3.52 USD with a substitution rate of 6.25 percent (meeting the limit of <= 10.0 percent), and ad_82 yielded 221 qualifying outcomes at 960.57 USD spend with a cost per outcome of 4.35 USD and a substitution rate of 7.94 percent. For the upcoming request, the budget is 160.0 USD, with an allocation of 160.0 USD assigned entirely to ad_81 under scope_1249, leaving an unallocated budget of 0.0 USD."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_532",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": 3058.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 913
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 3538.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 624
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_532",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1441\"},\"spend_usd\":1261.56,\"qualifying_outcomes\":240,\"primary\":{\"name\":\"net_value\",\"value\":3058.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":913}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1441\"},\"spend_usd\":1261.56,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"net_value\",\"value\":3538.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":624}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_532\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff 2026-12-16.\"},{\"source_id\":\"scope_1441\",\"detail\":\"Eligible scope Twin Cities (Instagram/instagram_feed, cap $125).\"},{\"source_id\":\"delivery_2449\",\"detail\":\"ad_09 in scope_1441 on 2026-12-01: spend $1261.56, clicks 2542, impressions 100093.\"},{\"source_id\":\"outcome-report_5134\",\"detail\":\"ad_09 (delivery_2449) net_fulfilled_featured_apple_unit=240 (reported 2026-12-06).\"},{\"source_id\":\"secondary-report_2460\",\"detail\":\"ad_09 (delivery_2449) late_gift_fulfillment_rate: 33/913 over 3d (reported 2026-12-06).\"},{\"source_id\":\"delivery_2450\",\"detail\":\"ad_11 in scope_1441 on 2026-12-01: spend $1261.56, clicks 1934, impressions 65364.\"},{\"source_id\":\"outcome-report_5136\",\"detail\":\"ad_11 (delivery_2450) net_fulfilled_featured_apple_unit=192 (reported 2026-12-06).\"},{\"source_id\":\"secondary-report_2461\",\"detail\":\"ad_11 (delivery_2450) late_gift_fulfillment_rate: 24/624 over 3d (reported 2026-12-05).\"}]",
+    "rationale": "For the additional $125 block for Target under case_532, we evaluate the two candidate ads (ad_09 and ad_11) using the signed contribution per qualifying unit of $18 for ad_09 and $25 for ad_11. Historical spend totals in decision metrics are $1261.56 for ad_09 and $1261.56 for ad_11, while the requested new test allocation is $125.0 for ad_11. ad_11 yields a higher net value of $3538.44 with 192 qualifying outcomes and a late gift fulfillment rate of 3.85 percent (numerator 24, denominator 624, meeting the limit of <= 6.0 percent). ad_09 yields a net value of $3058.44 with 240 qualifying outcomes and a late gift fulfillment rate of 3.61 percent (numerator 33, denominator 913, meeting the limit of <= 6.0 percent). Multiplying the signed contribution per unit by historical volume or evaluating marginal unit value confirms ad_11 should lead to maximize contribution while preserving our service limit."
+  }
+}

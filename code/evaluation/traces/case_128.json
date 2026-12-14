@@ -1,0 +1,84 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 784
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_09",
+    "ad_145"
+  ],
+  "output_row": {
+    "case_id": "case_128",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":637}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_133\"},\"spend_usd\":814.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":null,\"numerator\":null,\"denominator\":784}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_145\",\"element\":\"ad_copy\",\"reference\":\"ad_145\",\"proposed_change\":\"Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"reason\":\"Ad_145 yielded 154 qualifying outcomes with a spend of USD 814.87, outperforming ad_09 which yielded 91 qualifying outcomes with a spend of USD 814.87.\",\"source_id\":\"ad_145\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_128\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy: Check holiday pickup availability for this Apple Watch before you order.\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Ad_145 (treatment) achieved 154 qualifying outcomes, whereas ad_09 (control) achieved 91 qualifying outcomes under equal spend of USD 814.87.\",\"decision_rule\":\"Adopt the variant that yields higher qualifying outcomes while keeping the secondary metric late_gift_fulfillment_rate <= 6.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_128\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff 2026-12-19.\"},{\"source_id\":\"scope_133\",\"detail\":\"Eligible scope Twin Cities (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_532\",\"detail\":\"ad_09 in scope_133 on 2026-12-05: spend $814.87, clicks 1838, impressions 50095.\"},{\"source_id\":\"outcome-report_1120\",\"detail\":\"ad_09 (delivery_532) net_fulfilled_featured_apple_unit=91 (reported 2026-12-13).\"},{\"source_id\":\"secondary-report_621\",\"detail\":\"ad_09 (delivery_532) late_gift_fulfillment_rate: 35/637 over 3d (reported 2026-12-18).\"},{\"source_id\":\"delivery_533\",\"detail\":\"ad_145 in scope_133 on 2026-12-05: spend $814.87, clicks 2129, impressions 50095.\"},{\"source_id\":\"outcome-report_1122\",\"detail\":\"ad_145 (delivery_533) net_fulfilled_featured_apple_unit=154 (reported 2026-12-13).\"},{\"source_id\":\"secondary-report_622\",\"detail\":\"ad_145 (delivery_533) late_gift_fulfillment_rate: pending (settles 2026-12-23) over 3d (reported 2026-12-18).\"},{\"source_id\":\"ab-test_128\",\"detail\":\"Completed A/B comparison ab-test_128 across deliveries ['delivery_532'].\"},{\"source_id\":\"ad_145\",\"detail\":\"Ad ad_145 (campaign): media=media/target/apple-watch-series-12-1413050974101019.jpg.\"}]",
+    "rationale": "For case_128, the team can apply the proposed creative edit in Twin Cities before the next flight. The current request's allocated budget for ad_09 is USD 125.0 under scope_133, with an unallocated budget of USD 0.0, which is distinct from the historical spend of USD 814.87 recorded in the decision metrics for both ad_09 and ad_145. Historical metrics show ad_09 achieved 91 qualifying outcomes and a late_gift_fulfillment_rate of 5.49 percent (numerator 35, denominator 637), which meets the limit of <= 6.0 percent. The A/B test comparison ab-test_128 tested ad_09 (control) against ad_145 (treatment) where ad_145 achieved 154 qualifying outcomes."
+  }
+}

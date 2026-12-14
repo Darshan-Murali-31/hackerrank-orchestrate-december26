@@ -1,0 +1,84 @@
+{
+  "case_id": "case_391",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_220",
+    "ad_221"
+  ],
+  "output_row": {
+    "case_id": "case_391",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":376}},{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1275\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"video_segment_window\",\"reference\":\"video-segment_619\",\"proposed_change\":\"Trim the playback window to feature solely the solo kitchen-counter sequence from 00:06 to 00:08 (6700-8895ms) where cta_rate_pct achieved 0.96% with 83 cta_clicks out of 8612 playbacks_at_start.\",\"reason\":\"This segment delivered the highest efficiency and met the substitution rate requirement of 7.41% which is <= 10.0%, with a cost per outcome of 6.04 USD on spend of 664.08 USD.\",\"source_id\":\"video-segment_619\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_391\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"media_path\":\"media/amazon/grocery-feeding-a-household-1075967455322605.mp4\",\"start_ms\":4900,\"end_ms\":10500,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"start_ms\":4900,\"end_ms\":10500,\"cta\":\"Shop Now\"},\"varied\":[\"media_path and playback asset: Arm 01 delivered media/amazon/grocery-feeding-a-household-1075967455322605.mp4 with video segments spanning 4900-10500ms, while Arm 02 delivered media/amazon/grocery-fiber-staples-1651592216504856.mp4 with video segments spanning 4900-10500ms.\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"ad_copy\",\"cta\"],\"finding\":\"Arm 02 (ad_220) achieved 110 qualifying outcomes at a cost per outcome of 6.04 USD and a substitution rate of 7.41% (numerator 32, denominator 432) on total spend of 664.08 USD. Arm 01 (ad_221) achieved 82 qualifying outcomes at a cost per outcome of 8.10 USD and a substitution rate of 6.38% (numerator 24, denominator 376) on total spend of 664.08 USD.\",\"decision_rule\":\"Select the variant with the lower cost per outcome while maintaining substitution_rate <= 10.0%.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\\\" media=media/amazon/grocery-fiber-staples-1651592216504856.mp4 [4900-10500ms] cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\\\" media=media/amazon/grocery-fiber-staples-1651592216504856.mp4 [6700-8895ms] cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"start_ms\":4900,\"end_ms\":10500,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check delivery for your ZIP code before building your first Amazon Grocery basket.\",\"media_path\":\"media/amazon/grocery-fiber-staples-1651592216504856.mp4\",\"start_ms\":6700,\"end_ms\":8895,\"cta\":\"Shop Now\"},\"varied\":[\"video segment playback window\"],\"held_fixed\":[\"audience\",\"placement\",\"ad_copy\",\"cta\",\"offer\",\"destination\"],\"decision_rule\":\"If Treatment achieves a cost per outcome <= 6.04 USD and substitution_rate <= 10.0% with at least 50 qualifying outcomes, roll out the trimmed playback window.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_391\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-03.\"},{\"source_id\":\"scope_1275\",\"detail\":\"Eligible scope Atlanta (Instagram/instagram_feed, cap $160).\"},{\"source_id\":\"delivery_2229\",\"detail\":\"ad_221 in scope_1275 on 2026-04-08: spend $664.08, clicks 1415, impressions 48383.\"},{\"source_id\":\"outcome-report_5274\",\"detail\":\"ad_221 (delivery_2229) fulfilled_eligible_first_grocery_order=82 (reported 2026-07-03).\"},{\"source_id\":\"secondary-report_2257\",\"detail\":\"ad_221 (delivery_2229) substitution_rate: 24/376 over 3d (reported 2026-04-11).\"},{\"source_id\":\"ad-limit_939\",\"detail\":\"Ad limit for ad_221 in scope_1275: max_spend_usd=$160.0 (Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_2230\",\"detail\":\"ad_220 in scope_1275 on 2026-04-08: spend $664.08, clicks 1671, impressions 47400.\"},{\"source_id\":\"outcome-report_5275\",\"detail\":\"ad_220 (delivery_2230) fulfilled_eligible_first_grocery_order=110 (reported 2026-07-03).\"},{\"source_id\":\"secondary-report_2258\",\"detail\":\"ad_220 (delivery_2230) substitution_rate: 32/432 over 3d (reported 2026-04-14).\"},{\"source_id\":\"ad-limit_940\",\"detail\":\"Ad limit for ad_220 in scope_1275: max_spend_usd=$160.0 (Signed trafficking handoff for both trial variants in this placement. The meal-planning placement is cleared only for a playback window with the shared meal table visibly on screen. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_391\",\"detail\":\"Completed A/B comparison ab-test_391 across deliveries ['delivery_2229'].\"},{\"source_id\":\"video-segment_615\",\"detail\":\"Video segment 4900-6700ms (delivery_2229): 11128->8791 playbacks, 42 CTA clicks.\"},{\"source_id\":\"video-segment_616\",\"detail\":\"Video segment 6700-8895ms (delivery_2229): 8791->6899 playbacks, 70 CTA clicks.\"},{\"source_id\":\"video-segment_617\",\"detail\":\"Video segment 8895-10500ms (delivery_2229): 6899->6120 playbacks, 56 CTA clicks.\"},{\"source_id\":\"video-segment_618\",\"detail\":\"Video segment 4900-6700ms (delivery_2230): 10902->8612 playbacks, 50 CTA clicks.\"},{\"source_id\":\"video-segment_619\",\"detail\":\"Video segment 6700-8895ms (delivery_2230): 8612->6759 playbacks, 83 CTA clicks.\"},{\"source_id\":\"video-segment_620\",\"detail\":\"Video segment 8895-10500ms (delivery_2230): 6759->5996 playbacks, 66 CTA clicks.\"}]",
+    "rationale": "For campaign_18 in Atlanta (scope_1275), the historical historical test comprised two arms: Arm 01 using ad_221 delivered media/amazon/grocery-feeding-a-household-1075967455322605.mp4 and achieved 82 qualifying outcomes at a cost per outcome of 8.10 USD with a substitution_rate of 6.38% (24/376) on 664.08 USD spend. Arm 02 using ad_220 delivered media/amazon/grocery-fiber-staples-1651592216504856.mp4 and achieved 110 qualifying outcomes at a cost per outcome of 6.04 USD with a substitution_rate of 7.41% (32/432) on 664.08 USD spend. Both met the secondary limit of substitution_rate <= 10.0%. Ad_220 is approved to go live today with its deterministic allocation of USD 160.0 out of the total request budget of USD 160.0 (unallocated budget is USD 0.0), distinct from historical spend of 664.08 USD. Video segment analysis for ad_220 shows video-segment_619 (00:06-00:08, 6700-8895ms) achieved a cta_rate_pct of 0.96% (83 cta_clicks / 8612 playbacks_at_start), outperforming other segments. A follow-up A/B test is proposed isolating this segment playback window."
+  }
+}

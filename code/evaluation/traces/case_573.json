@@ -1,0 +1,81 @@
+{
+  "case_id": "case_573",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 492
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1340"
+        },
+        "spend_usd": 869.64,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 564
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_573",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1340\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1340\"},\"spend_usd\":869.64,\"qualifying_outcomes\":204,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":492}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1340\"},\"spend_usd\":869.64,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":564}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_573\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff 2026-02-08.\"},{\"source_id\":\"scope_1340\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $145).\"},{\"source_id\":\"delivery_2318\",\"detail\":\"ad_113 in scope_1340 on 2026-01-28: spend $869.64, clicks 1752, impressions 88584.\"},{\"source_id\":\"outcome-report_4869\",\"detail\":\"ad_113 (delivery_2318) verified_first_published_working_project=204 (reported 2026-02-01).\"},{\"source_id\":\"secondary-report_2335\",\"detail\":\"ad_113 (delivery_2318) post_publish_verification_failure_rate: 36/492 over 3d (reported 2026-02-01).\"},{\"source_id\":\"delivery_2319\",\"detail\":\"ad_114 in scope_1340 on 2026-01-28: spend $869.64, clicks 2263, impressions 84551.\"},{\"source_id\":\"outcome-report_4871\",\"detail\":\"ad_114 (delivery_2319) verified_first_published_working_project=156 (reported 2026-02-01).\"},{\"source_id\":\"secondary-report_2336\",\"detail\":\"ad_114 (delivery_2319) post_publish_verification_failure_rate: 36/564 over 3d (reported 2026-02-04).\"}]",
+    "rationale": "No. Comparing delivery_2321 (which serves as the reference extract for this review) against the current setup shows that while the goal of getting first-time builders to publish a working project aligns, the audience and measurement windows differ significantly across historical deliveries and scopes, preventing delivery_2321 from serving as a valid benchmark. The target metric is cost_per_outcome with a post_publish_verification_failure_rate <= 10.0 percent. Regarding the budget, the request budget is USD 145.0 with an allocation of USD 145.0 for scope_1340 and an unallocated budget of USD 0.0, which must be clearly distinguished from the historical spend_usd of USD 869.64 for ad_113 (which achieved 204 qualifying outcomes at a cost_per_outcome of USD 4.26 and a post_publish_verification_failure_rate of 7.32 percent with 36 numerators and 492 denominators) and USD 869.64 for ad_114 (which achieved 156 qualifying outcomes at a cost_per_outcome of USD 5.57 and a post_publish_verification_failure_rate of 6.38 percent with 36 numerators and 564 denominators)."
+  }
+}

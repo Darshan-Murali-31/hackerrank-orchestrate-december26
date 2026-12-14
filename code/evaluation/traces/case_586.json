@@ -1,0 +1,81 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 139
+      }
+    ],
+    "unallocated_budget_usd": 16,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 29,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 415
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 19,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 392
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_586",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"allocation_usd\":139}]",
+    "unallocated_budget_usd": 16,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":29,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":65,\"denominator\":415}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_638\"},\"spend_usd\":454.8,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":19,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":392}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_586\",\"detail\":\"Budget $155, objective max_confirmed_outcomes, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-24.\"},{\"source_id\":\"scope_638\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_stories, no scope cap).\"},{\"source_id\":\"delivery_1287\",\"detail\":\"ad_75 in scope_638 on 2025-10-01: spend $454.8, clicks 1922, impressions 41694.\"},{\"source_id\":\"outcome-report_2708\",\"detail\":\"ad_75 (delivery_1287) attended_eligible_kangoo_e_tech_test_drive=96 (reported 2025-10-11).\"},{\"source_id\":\"secondary-report_1356\",\"detail\":\"ad_75 (delivery_1287) dealer_no_show_rate: 65/415 over 3d (reported 2025-10-07).\"},{\"source_id\":\"ad-limit_728\",\"detail\":\"Ad limit for ad_75 in scope_638: max_spend_usd=$139.0 (Signed indivisible booking for the next flight: $139 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"},{\"source_id\":\"delivery_1288\",\"detail\":\"ad_76 in scope_638 on 2025-10-01: spend $454.8, clicks 1541, impressions 55548.\"},{\"source_id\":\"outcome-report_2707\",\"detail\":\"ad_76 (delivery_1288) attended_eligible_kangoo_e_tech_test_drive=120 (reported 2025-10-07).\"},{\"source_id\":\"secondary-report_1357\",\"detail\":\"ad_76 (delivery_1288) dealer_no_show_rate: 60/392 over 3d (reported 2025-10-06).\"},{\"source_id\":\"ad-limit_730\",\"detail\":\"Ad limit for ad_76 in scope_638: max_spend_usd=$73.0 (Signed indivisible booking for the next flight: $73 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"}]",
+    "rationale": "For campaign_17 in Greater London (scope_638), we evaluate the two fixed reservations from ad_limits to determine which yields the larger qualifying count while respecting the dealer no-show ceiling of 18.0%. For ad_75, the signed indivisible booking is USD 139 (ad-limit_728). Historical spend on ad_75 is USD 454.80 with 96 qualifying outcomes (deterministic_decision_metrics). The projected count is floor((139 / 454.80) * 96) = floor(29.33) = 29 outcomes. Its settled historical secondary no-show rate is 15.66% (numerator 65, denominator 415), which meets the <= 18.0% limit. For ad_76, the signed indivisible booking is USD 73 (ad-limit_730). Historical spend on ad_76 is USD 454.80 with 120 qualifying outcomes (deterministic_decision_metrics). The projected count is floor((73 / 454.80) * 120) = floor(19.26) = 19 outcomes. Its settled historical secondary no-show rate is 15.31% (numerator 60, denominator 392), which also meets the limit. Comparing the two reservations against the requested request budget of USD 155.0, ad_75's signed block of USD 139 is within the budget and yields 29 qualifying outcomes, whereas ad_76 yields 19 outcomes. Thus, ad_75 yields the larger qualifying count while respecting the no-show ceiling."
+  }
+}

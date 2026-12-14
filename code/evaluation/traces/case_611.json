@@ -1,0 +1,131 @@
+{
+  "case_id": "case_611",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 116
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1059"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 244
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1059"
+        },
+        "spend_usd": 297.16,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 340
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_611",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1058\"},\"spend_usd\":297.16,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.34,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":116}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1058\"},\"spend_usd\":297.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":336}},{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1059\"},\"spend_usd\":297.16,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":244}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1059\"},\"spend_usd\":297.16,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":340}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_611\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff 2026-10-09.\"},{\"source_id\":\"scope_1058\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"scope_1059\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $0).\"},{\"source_id\":\"delivery_1926\",\"detail\":\"ad_135 in scope_1058 on 2026-04-11: spend $297.16, clicks 416, impressions 18364.\"},{\"source_id\":\"outcome-report_4049\",\"detail\":\"ad_135 (delivery_1926) first_submitted_review_of_passing_agent_change=80 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_1995\",\"detail\":\"ad_135 (delivery_1926) first_exercise_test_failure_rate: 12/116 over 3d (reported 2026-04-16).\"},{\"source_id\":\"delivery_1927\",\"detail\":\"ad_136 in scope_1058 on 2026-04-11: spend $297.16, clicks 972, impressions 32625.\"},{\"source_id\":\"outcome-report_4051\",\"detail\":\"ad_136 (delivery_1927) first_submitted_review_of_passing_agent_change=48 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_1996\",\"detail\":\"ad_136 (delivery_1927) first_exercise_test_failure_rate: 32/336 over 3d (reported 2026-04-15).\"},{\"source_id\":\"delivery_1928\",\"detail\":\"ad_135 in scope_1059 on 2026-04-11: spend $297.16, clicks 1008, impressions 20192.\"},{\"source_id\":\"outcome-report_4053\",\"detail\":\"ad_135 (delivery_1928) first_submitted_review_of_passing_agent_change=44 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_1997\",\"detail\":\"ad_135 (delivery_1928) first_exercise_test_failure_rate: 24/244 over 3d (reported 2026-04-15).\"},{\"source_id\":\"delivery_1929\",\"detail\":\"ad_136 in scope_1059 on 2026-04-11: spend $297.16, clicks 1076, impressions 23999.\"},{\"source_id\":\"outcome-report_4055\",\"detail\":\"ad_136 (delivery_1929) first_submitted_review_of_passing_agent_change=96 (reported 2026-04-15).\"},{\"source_id\":\"secondary-report_1998\",\"detail\":\"ad_136 (delivery_1929) first_exercise_test_failure_rate: 32/340 over 3d (reported 2026-04-14).\"}]",
+    "rationale": "The requested budget for allocation is 125.0 USD (specifically allocated to ad_135 under scope_1058), which is distinct from historical spend figures such as 297.16 USD. The breakdown that matters for the next spend is by scope/audience breakdown: under scope_1058 (US Northeast, mobile, iOS, age 18-24), ad_135 achieved a confirmed cost per outcome of 3.71 USD with a first exercise test failure rate of 10.34 percent (numerator 12, denominator 116), meeting the limit of <= 12.0 percent. Meanwhile, ad_136 under scope_1058 had a cost per outcome of 6.19 USD with a failure rate of 9.52 percent (numerator 32, denominator 336). Under scope_1059 (desktop, web), ad_135 had a cost per outcome of 6.75 USD and ad_136 had a cost per outcome of 3.10 USD. Therefore, the next spend of 125.0 USD is backed by the most efficient qualified delivery for ad_135 under scope_1058."
+  }
+}

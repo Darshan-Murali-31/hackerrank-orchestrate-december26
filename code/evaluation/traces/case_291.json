@@ -1,0 +1,81 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": 49.3,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 975
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "net_value",
+          "value": 88.4,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 737
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_291",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_475\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":308,\"primary\":{\"name\":\"net_value\",\"value\":49.3,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":75,\"denominator\":975}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_475\"},\"spend_usd\":1059.52,\"qualifying_outcomes\":242,\"primary\":{\"name\":\"net_value\",\"value\":88.4,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":737}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_291\",\"detail\":\"Budget $160, objective net_value, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff 2026-05-07.\"},{\"source_id\":\"scope_475\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, cap $160).\"},{\"source_id\":\"delivery_1037\",\"detail\":\"ad_127 in scope_475 on 2026-04-23: spend $1059.52, clicks 2655, impressions 92760.\"},{\"source_id\":\"outcome-report_2143\",\"detail\":\"ad_127 (delivery_1037) retained_order_with_featured_creme_bar=308 (reported 2026-05-01).\"},{\"source_id\":\"secondary-report_1106\",\"detail\":\"ad_127 (delivery_1037) featured_bar_substitution_rate: 75/975 over 3d (reported 2026-04-29).\"},{\"source_id\":\"ad-limit_761\",\"detail\":\"Ad limit for ad_127 in scope_475: max_spend_usd=$160.0 (Signed account finance terms for this full $160 booking. Contribution is $5.20 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"},{\"source_id\":\"delivery_1038\",\"detail\":\"ad_128 in scope_475 on 2026-04-23: spend $1059.52, clicks 3257, impressions 76454.\"},{\"source_id\":\"outcome-report_2145\",\"detail\":\"ad_128 (delivery_1038) retained_order_with_featured_creme_bar=242 (reported 2026-05-01).\"},{\"source_id\":\"secondary-report_1107\",\"detail\":\"ad_128 (delivery_1038) featured_bar_substitution_rate: 55/737 over 3d (reported 2026-04-29).\"},{\"source_id\":\"ad-limit_763\",\"detail\":\"Ad limit for ad_128 in scope_475: max_spend_usd=$160.0 (Signed account finance terms for this full $160 booking. Contribution is $7.55 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"}]",
+    "rationale": "For case_291 with request budget_usd 160.0, allocation_usd is deterministically assigned to ad_128 with $160.0, and unallocated_budget_usd is 0.0, clearly distinguishing it from historical spend_usd of 1059.52 for ad_127 and ad_128. Both ad variants meet the secondary limit for featured_bar_substitution_rate (< 10.0%), with ad_127 at 7.69% and ad_128 at 7.46%. Comparing the two reservation alternatives based on the prompt's instructions: ad_127 has a historical outcome rate of 308 / 1059.52 = 0.290707 qualifying outcomes per historical ad dollar, yielding 160 * 0.290707 = 46 whole qualifying orders. With a contribution of $5.20 per order before incentives, an incentive of $0.65 per order, and a reservation price of $160.0, ad_127 net value is (46 * (5.20 - 0.65)) - 160.0 = (46 * 4.55) - 160.0 = 209.30 - 160.0 = $49.30. Ad_128 has a historical outcome rate of 242 / 1059.52 = 0.228395 qualifying outcomes per historical ad dollar, yielding 160 * 0.228395 = 36 whole qualifying orders. With a contribution of $7.55 per order before incentives, an incentive of $0.65 per order, and a reservation price of $160.0, ad_128 net value is (36 * (7.55 - 0.65)) - 160.0 = (36 * 6.90) - 160.0 = 248.40 - 160.0 = $88.40. Both offer positive net value, and ad_128 is chosen for the $160.0 budget as reflected in the deterministic allocation."
+  }
+}

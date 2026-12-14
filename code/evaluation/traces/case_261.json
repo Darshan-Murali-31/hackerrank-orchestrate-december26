@@ -1,0 +1,116 @@
+{
+  "case_id": "case_261",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 740
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_804"
+        },
+        "spend_usd": 328.35,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_805"
+        },
+        "spend_usd": 348.9,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 565
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_01",
+    "ad_05"
+  ],
+  "output_row": {
+    "case_id": "case_261",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_804\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_805\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_804\"},\"spend_usd\":328.35,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":70,\"denominator\":740}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_804\"},\"spend_usd\":328.35,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":480}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_805\"},\"spend_usd\":348.9,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":565}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_261\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff 2026-01-28.\"},{\"source_id\":\"scope_804\",\"detail\":\"Eligible scope New York City (Google Ads/google_display, cap $60).\"},{\"source_id\":\"scope_805\",\"detail\":\"Eligible scope Chicago (Google Ads/google_display, cap $35).\"},{\"source_id\":\"delivery_1551\",\"detail\":\"ad_01 in scope_804 on 2025-03-10: spend $328.35, clicks 2101, impressions 38509.\"},{\"source_id\":\"outcome-report_3262\",\"detail\":\"ad_01 (delivery_1551) confirmed_eligible_kit_request=75 (reported 2025-03-13).\"},{\"source_id\":\"secondary-report_1620\",\"detail\":\"ad_01 (delivery_1551) kit_eligibility_rejection_rate: 70/740 over 3d (reported 2025-03-13).\"},{\"source_id\":\"ad-limit_234\",\"detail\":\"Ad limit for ad_01 in scope_804: max_spend_usd=$60.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1552\",\"detail\":\"ad_05 in scope_804 on 2025-03-10: spend $328.35, clicks 1529, impressions 38315.\"},{\"source_id\":\"outcome-report_3264\",\"detail\":\"ad_05 (delivery_1552) confirmed_eligible_kit_request=105 (reported 2025-03-13).\"},{\"source_id\":\"secondary-report_1621\",\"detail\":\"ad_05 (delivery_1552) kit_eligibility_rejection_rate: 45/480 over 3d (reported 2025-03-14).\"},{\"source_id\":\"ad-limit_235\",\"detail\":\"Ad limit for ad_05 in scope_804: max_spend_usd=$60.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1553\",\"detail\":\"ad_05 in scope_805 on 2025-03-10: spend $348.9, clicks 1405, impressions 48112.\"},{\"source_id\":\"outcome-report_3266\",\"detail\":\"ad_05 (delivery_1553) confirmed_eligible_kit_request=60 (reported 2025-03-13).\"},{\"source_id\":\"secondary-report_1622\",\"detail\":\"ad_05 (delivery_1553) kit_eligibility_rejection_rate: 55/565 over 3d (reported 2025-03-14).\"}]",
+    "rationale": "The latest performance deck credits ad_05 for verified eligible kit requests. We should fund ad_05 in scope_804 (New York City) with USD 60.0 and in scope_805 (Chicago) with USD 35.0, matching the deterministic allocations exactly. The request budget is USD 120.0 with USD 25.0 unallocated, which is distinct from historical spend_usd values such as USD 328.35 for ad_05 in scope_804 and USD 348.9 for ad_05 in scope_805. Claim verification: \"The latest performance deck credits one creative for verified eligible kit requests. Which version should we fund, where, and how much? Account note: Use the available room in each approved market where the delivery-level results support it.\" This claim is confirmed based on the deterministic allocations and decision metrics showing ad_05 achieving a cost per outcome of USD 3.13 in scope_804 and USD 5.81 in scope_805, with kit_eligibility_rejection_rate values of 9.38% and 9.73% respectively, both satisfying the <=12.0% limit."
+  }
+}

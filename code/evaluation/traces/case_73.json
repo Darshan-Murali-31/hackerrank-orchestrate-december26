@@ -1,0 +1,81 @@
+{
+  "case_id": "case_73",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "spend_usd": 373.04,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 160
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "spend_usd": 373.04,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 204
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_73",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":76,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":160}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1100\"},\"spend_usd\":373.04,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":204}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_73\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff 2026-10-10.\"},{\"source_id\":\"scope_1100\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_1985\",\"detail\":\"ad_135 in scope_1100 on 2026-09-29: spend $373.04, clicks 744, impressions 36416.\"},{\"source_id\":\"outcome-report_4172\",\"detail\":\"ad_135 (delivery_1985) first_submitted_review_of_passing_agent_change=76 (reported 2026-10-03).\"},{\"source_id\":\"secondary-report_2050\",\"detail\":\"ad_135 (delivery_1985) first_exercise_test_failure_rate: 16/160 over 3d (reported 2026-10-03).\"},{\"source_id\":\"delivery_1986\",\"detail\":\"ad_136 in scope_1100 on 2026-09-29: spend $373.04, clicks 643, impressions 23618.\"},{\"source_id\":\"outcome-report_4174\",\"detail\":\"ad_136 (delivery_1986) first_submitted_review_of_passing_agent_change=60 (reported 2026-10-03).\"},{\"source_id\":\"secondary-report_2051\",\"detail\":\"ad_136 (delivery_1986) first_exercise_test_failure_rate: 20/204 over 3d (reported 2026-10-02).\"}]",
+    "rationale": "No. Comparing delivery_1988 with the current campaign parameters shows that the goal is cost_per_outcome, but the audience differs in regional targeting and scope eligibility (scope_1100 has 1 eligible entity with a max spend of USD 125.0, whereas the past delivery benchmark references different aggregate scopes). Furthermore, the measurement window differs. Therefore, delivery_1988 does not provide a usable peer benchmark for this client. For spending of the requested budget of USD 125.0 (allocation_usd: 125.0, deterministic_unallocated_budget_usd: 0), spend should be directed entirely to scope_1100 using ad_variant_id ad_135, which achieved historical spend_usd of 373.04, 76 qualifying outcomes, a primary cost_per_outcome of 4.91 USD, and a first_exercise_test_failure_rate of 10.0 percent (numerator 16, denominator 160), which meets the limit of <= 12.0 percent."
+  }
+}

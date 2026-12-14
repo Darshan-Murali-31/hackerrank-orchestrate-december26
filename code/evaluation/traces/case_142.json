@@ -1,0 +1,81 @@
+{
+  "case_id": "case_142",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 555
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1136"
+        },
+        "spend_usd": 1563.3,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 960
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_142",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":330,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":555}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1136\"},\"spend_usd\":1563.3,\"qualifying_outcomes\":270,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":75,\"denominator\":960}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_142\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff 2026-05-09.\"},{\"source_id\":\"scope_1136\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_2036\",\"detail\":\"ad_127 in scope_1136 on 2026-04-28: spend $1563.3, clicks 2385, impressions 117615.\"},{\"source_id\":\"outcome-report_4279\",\"detail\":\"ad_127 (delivery_2036) retained_order_with_featured_creme_bar=330 (reported 2026-05-03).\"},{\"source_id\":\"secondary-report_2095\",\"detail\":\"ad_127 (delivery_2036) featured_bar_substitution_rate: 45/555 over 3d (reported 2026-05-01).\"},{\"source_id\":\"delivery_2037\",\"detail\":\"ad_128 in scope_1136 on 2026-04-28: spend $1563.3, clicks 3578, impressions 128756.\"},{\"source_id\":\"outcome-report_4281\",\"detail\":\"ad_128 (delivery_2037) retained_order_with_featured_creme_bar=270 (reported 2026-05-03).\"},{\"source_id\":\"secondary-report_2096\",\"detail\":\"ad_128 (delivery_2037) featured_bar_substitution_rate: 75/960 over 3d (reported 2026-05-04).\"}]",
+    "rationale": "No. Comparing delivery_2039 with the current setup shows that while the goal is cost_per_outcome and audience matches Chocolate shoppers comparing Salted Caramel and Affogato on Facebook, delivery_2039 uses a measurement window that does not align with the current 2026-05-09 evaluation period. Therefore, delivery_2039 does not provide a usable peer benchmark. For retained orders containing a featured Creme Bar, spend should be allocated to ad_127 under scope_1136 with a historical spend_usd of 1563.30 USD, 330 qualifying outcomes, a primary cost per outcome of 4.74 USD, and a secondary substitution rate of 8.11 percent (45 out of 555), meeting the <= 10.0 percent limit. The requested budget for this review is 160.00 USD, which is fully allocated to ad_127, leaving an unallocated budget of 0 USD."
+  }
+}

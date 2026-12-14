@@ -1,0 +1,81 @@
+{
+  "case_id": "case_485",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-23",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "spend_usd": 383.76,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 147
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1315"
+        },
+        "spend_usd": 383.76,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 196
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_485",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1315\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1315\"},\"spend_usd\":383.76,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":147}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1315\"},\"spend_usd\":383.76,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":196}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_485\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-08-23.\"},{\"source_id\":\"scope_1315\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_2283\",\"detail\":\"ad_46 in scope_1315 on 2026-08-12: spend $383.76, clicks 444, impressions 32568.\"},{\"source_id\":\"outcome-report_4795\",\"detail\":\"ad_46 (delivery_2283) unique_confirmed_ai_factory_guide_download=80 (reported 2026-08-15).\"},{\"source_id\":\"secondary-report_2305\",\"detail\":\"ad_46 (delivery_2283) failed_guide_delivery_rate: 6/147 over 3d (reported 2026-08-17).\"},{\"source_id\":\"delivery_2284\",\"detail\":\"ad_47 in scope_1315 on 2026-08-12: spend $383.76, clicks 800, impressions 31386.\"},{\"source_id\":\"outcome-report_4797\",\"detail\":\"ad_47 (delivery_2284) unique_confirmed_ai_factory_guide_download=64 (reported 2026-08-15).\"},{\"source_id\":\"secondary-report_2306\",\"detail\":\"ad_47 (delivery_2284) failed_guide_delivery_rate: 12/196 over 3d (reported 2026-08-15).\"}]",
+    "rationale": "No. Comparing delivery_2286 to the current campaign review reveals the following: Goal for delivery_2286 is cost per outcome for unique confirmed AI factory guide downloads, whereas our current campaign goal is also cost per outcome for unique confirmed AI factory guide downloads. Audience for delivery_2286 is data center architects sizing DGX capacity in the Northeast region, which matches scope_1315. However, the measurement window for delivery_2286 differs from the current campaign timeline. Therefore, it does not provide a usable benchmark. For the current campaign, our requested budget is 120.00 USD, which has been allocated entirely to ad_46 under scope_1315, with 0.00 USD unallocated. This is distinct from the historical spend of 383.76 USD and 80 qualifying outcomes for ad_46 (achieving a confirmed cost per outcome of 4.80 USD and a failed guide delivery rate of 4.08 percent with 6 failures out of 147, meeting the limit of <= 8.0 percent), and ad_47 which had a spend of 383.76 USD and 64 qualifying outcomes (achieving a confirmed cost per outcome of 6.00 USD and a failed guide delivery rate of 6.12 percent with 12 failures out of 196, meeting the limit of <= 8.0 percent). Target metric for our spend is unique confirmed AI factory guide downloads via ad_46 under scope_1315."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 322
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_13"
+  ],
+  "output_row": {
+    "case_id": "case_570",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1335\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1335\"},\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":306}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1335\"},\"spend_usd\":732.08,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":322}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_12\",\"element\":\"ad_copy\",\"reference\":\"ad-limit_632\",\"proposed_change\":\"Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.\",\"reason\":\"Inventory confirmed a caption-only placement for scope_1335. Ad_12 meets this requirement by omitting media and providing the pickup-time promise in copy. Testing ad_146 copy aligns with ad-limit_632 while preserving the exact required offer.\",\"source_id\":\"ad-limit_632\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_570\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-04.\"},{\"source_id\":\"scope_1335\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2312\",\"detail\":\"ad_13 in scope_1335 on 2026-04-19: spend $732.08, clicks 1345, impressions 53830.\"},{\"source_id\":\"outcome-report_4857\",\"detail\":\"ad_13 (delivery_2312) first_fulfilled_attributed_app_order=104 (reported 2026-04-23).\"},{\"source_id\":\"secondary-report_2329\",\"detail\":\"ad_13 (delivery_2312) seven_day_uninstall_rate: 24/306 over 7d (reported 2026-04-27).\"},{\"source_id\":\"ad-limit_635\",\"detail\":\"Ad limit for ad_13 in scope_1335: max_spend_usd=$130.0 (Cross-check this unit against the same placement sign-off. Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.).\"},{\"source_id\":\"delivery_2313\",\"detail\":\"ad_12 in scope_1335 on 2026-04-19: spend $732.08, clicks 1266, impressions 56746.\"},{\"source_id\":\"outcome-report_4859\",\"detail\":\"ad_12 (delivery_2313) first_fulfilled_attributed_app_order=104 (reported 2026-04-23).\"},{\"source_id\":\"secondary-report_2330\",\"detail\":\"ad_12 (delivery_2313) seven_day_uninstall_rate: 21/322 over 7d (reported 2026-04-26).\"},{\"source_id\":\"ad-limit_632\",\"detail\":\"Ad limit for ad_12 in scope_1335: max_spend_usd=$130.0 (Inventory confirmed a caption-only placement. Show the pickup-time promise in copy with Install Now and send no attached image or video.).\"},{\"source_id\":\"video-segment_460\",\"detail\":\"Video segment 0-3000ms (delivery_2312): 12736->7911 playbacks, 54 CTA clicks.\"},{\"source_id\":\"video-segment_461\",\"detail\":\"Video segment 3000-4000ms (delivery_2312): 7911->7231 playbacks, 83 CTA clicks.\"},{\"source_id\":\"video-segment_462\",\"detail\":\"Video segment 4000-7800ms (delivery_2312): 7231->4583 playbacks, 149 CTA clicks.\"},{\"source_id\":\"video-segment_499\",\"detail\":\"Video segment 7800-10005ms (delivery_2312): 4583->3907 playbacks, 40 CTA clicks.\"}]",
+    "rationale": "For case_570 under campaign_03, the request's allocated budget is USD 130.0 for scope_1335 with USD 0 unallocated budget. Historical performance data for ad_12 shows a spend of USD 732.08, 104 qualifying outcomes, a primary cost per outcome of USD 7.04, and a 7-day uninstall rate of 6.52% (numerator 21, denominator 322). Historical performance data for ad_13 shows a spend of USD 732.08, 104 qualifying outcomes, a primary cost per outcome of USD 7.04, and a 7-day uninstall rate of 7.84% (numerator 24, denominator 306). Inventory sign-off notes in ad-limit_632 and ad-limit_635 confirm a caption-only placement for Seattle (scope_1335), meaning no attached image or video can be sent. Therefore, ad_12 is the current version that meets the signed placement note because it has no media_path and uses text-only copy."
+  }
+}

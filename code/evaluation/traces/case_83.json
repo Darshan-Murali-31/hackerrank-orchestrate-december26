@@ -1,0 +1,84 @@
+{
+  "case_id": "case_83",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 643.86,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 764.64,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 452
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_75",
+    "ad_76"
+  ],
+  "output_row": {
+    "case_id": "case_83",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_356\"},\"spend_usd\":643.86,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":19,\"denominator\":122}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_356\"},\"spend_usd\":764.64,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":15.93,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":452}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"ad_copy\",\"reference\":\"ad_75\",\"proposed_change\":\"Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.\",\"reason\":\"Account note specifies recommending a follow-up creative test for ad_75 only if the current cohort has a settled count of zero qualifying outcomes, matching ad_75's spend_usd of 643.86 with null qualifying outcomes.\",\"source_id\":\"ad_75\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_83\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-22.\"},{\"source_id\":\"scope_356\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_stories, cap $155).\"},{\"source_id\":\"delivery_855\",\"detail\":\"ad_75 in scope_356 on 2026-04-09: spend $643.86, clicks 816, impressions 42176.\"},{\"source_id\":\"outcome-report_1724\",\"detail\":\"ad_75 (delivery_855) attended_eligible_kangoo_e_tech_test_drive=None (reported 2026-04-19).\"},{\"source_id\":\"secondary-report_924\",\"detail\":\"ad_75 (delivery_855) dealer_no_show_rate: 19/122 over 3d (reported 2026-04-14).\"},{\"source_id\":\"delivery_856\",\"detail\":\"ad_76 in scope_356 on 2026-04-09: spend $764.64, clicks 1860, impressions 55160.\"},{\"source_id\":\"outcome-report_1723\",\"detail\":\"ad_76 (delivery_856) attended_eligible_kangoo_e_tech_test_drive=66 (reported 2026-04-17).\"},{\"source_id\":\"secondary-report_925\",\"detail\":\"ad_76 (delivery_856) dealer_no_show_rate: 72/452 over 3d (reported 2026-04-14).\"},{\"source_id\":\"ad-limit_76\",\"detail\":\"Ad limit for ad_76 in scope_356: max_spend_usd=$77.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_75\",\"detail\":\"Ad ad_75 (campaign): media=media/renault/discover-kangoo-28046608111677272.jpg.\"}]",
+    "rationale": "For case_83, ad_75 has a spend_usd of 643.86 with null qualifying outcomes and a confirmed dealer_no_show_rate of 15.57 percent (numerator 19, denominator 122), meeting the limit of 18.0 percent. Meanwhile, ad_76 has a spend_usd of 764.64, 66 qualifying outcomes, a cost_per_outcome of 11.59 USD, and a dealer_no_show_rate of 15.93 percent (numerator 72, denominator 452). The request budget for this decision is budget_usd of 155.0, with deterministic_allocations of 77 USD for ad_76 (allocation_usd) and deterministic_unallocated_budget_usd of 78 USD. Because ad_75 has a settled count of zero qualifying outcomes, a follow-up creative test for ad_75 is recommended."
+  }
+}

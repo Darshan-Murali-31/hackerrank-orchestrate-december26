@@ -1,0 +1,84 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 245
+        }
+      },
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 381
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_152",
+    "ad_28"
+  ],
+  "output_row": {
+    "case_id": "case_294",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":21,\"denominator\":245}},{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":33,\"denominator\":381}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_152\",\"element\":\"ad_copy\",\"reference\":\"ad_28\",\"proposed_change\":\"Maintain the headline addition 'Check all four devices before you start switching your household.' and CTA 'Learn More' as tested in ad_152, which achieved a cost per outcome of 3.84 USD compared to 7.97 USD for ad_28.\",\"reason\":\"Ad_152 yielded 162 qualifying outcomes with a spend of 621.54 USD resulting in a cost per outcome of 3.84 USD, outperforming ad_28 which had a cost per outcome of 7.97 USD with 78 qualifying outcomes.\",\"source_id\":\"ad_152\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_294\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"media_path\":\"media/att/bring-your-phone-still-1448495016928983.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check all four devices before you start switching your household.\\nBring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.\",\"media_path\":\"media/att/bring-your-phone-still-1448495016928983.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy opening line added and cta changed from Shop Now to Learn More\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Ad_152 (treatment) achieved 162 qualifying outcomes with a spend of 621.54 USD and a cost per outcome of 3.84 USD and number transfer failure rate of 8.66 percent (numerator 33, denominator 381), while ad_28 (control) achieved 78 qualifying outcomes with a spend of 621.54 USD and a cost per outcome of 7.97 USD and number transfer failure rate of 8.57 percent (numerator 21, denominator 245).\",\"decision_rule\":\"Select treatment when cost per outcome decreases and number transfer failure rate remains under 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_294\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit number_transfer_failure_rate <= 10.0%, cutoff 2026-03-14.\"},{\"source_id\":\"scope_150\",\"detail\":\"Eligible scope Dallas–Fort Worth (Instagram/instagram_feed, cap $145).\"},{\"source_id\":\"delivery_558\",\"detail\":\"ad_28 in scope_150 on 2026-03-01: spend $621.54, clicks 1366, impressions 46485.\"},{\"source_id\":\"outcome-report_1172\",\"detail\":\"ad_28 (delivery_558) four_distinct_lines_active_and_ports_complete=78 (reported 2026-03-09).\"},{\"source_id\":\"secondary-report_648\",\"detail\":\"ad_28 (delivery_558) number_transfer_failure_rate: 21/245 over 3d (reported 2026-03-12).\"},{\"source_id\":\"delivery_559\",\"detail\":\"ad_152 in scope_150 on 2026-03-01: spend $621.54, clicks 1779, impressions 46485.\"},{\"source_id\":\"outcome-report_1174\",\"detail\":\"ad_152 (delivery_559) four_distinct_lines_active_and_ports_complete=162 (reported 2026-03-09).\"},{\"source_id\":\"secondary-report_649\",\"detail\":\"ad_152 (delivery_559) number_transfer_failure_rate: 33/381 over 3d (reported 2026-03-12).\"},{\"source_id\":\"ab-test_294\",\"detail\":\"Completed A/B comparison ab-test_294 across deliveries ['delivery_558'].\"},{\"source_id\":\"ad_152\",\"detail\":\"Ad ad_152 (campaign): media=media/att/bring-your-phone-still-1448495016928983.jpg.\"}]",
+    "rationale": "For campaign_06 under case_294, the requested budget allocation is 145.0 USD for ad_152 with 0.0 USD unallocated budget. This is distinct from the historical spend of 621.54 USD for ad_152 and 621.54 USD for ad_28 reported in deterministic decision metrics. Ad_152 achieved 162 qualifying outcomes at a cost per outcome of 3.84 USD and a number transfer failure rate of 8.66 percent (numerator 33, denominator 381), meeting the secondary limit of <= 10.0 percent. Ad_28 achieved 78 qualifying outcomes at a cost per outcome of 7.97 USD and a number transfer failure rate of 8.57 percent (numerator 21, denominator 245). We can claim the improved performance of ad_152 over ad_28 in Dallas–Fort Worth for households checking whether four unlocked phones can switch."
+  }
+}

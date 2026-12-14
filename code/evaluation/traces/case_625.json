@@ -1,0 +1,81 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 250
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 203
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_625",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1375\"},\"spend_usd\":376.3,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":250}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1375\"},\"spend_usd\":376.3,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":29,\"denominator\":203}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_625\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-24.\"},{\"source_id\":\"scope_1375\",\"detail\":\"Eligible scope Greater London (Google Ads/google_display, cap $155).\"},{\"source_id\":\"delivery_2366\",\"detail\":\"ad_75 in scope_1375 on 2026-02-26: spend $376.3, clicks 1359, impressions 41323.\"},{\"source_id\":\"outcome-report_4968\",\"detail\":\"ad_75 (delivery_2366) attended_eligible_kangoo_e_tech_test_drive=60 (reported 2026-03-04).\"},{\"source_id\":\"secondary-report_2377\",\"detail\":\"ad_75 (delivery_2366) dealer_no_show_rate: 35/250 over 3d (reported 2026-03-04).\"},{\"source_id\":\"ad-limit_695\",\"detail\":\"Ad limit for ad_75 in scope_1375: max_spend_usd=$155.0 (Cross-check this unit against the same placement sign-off. This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.).\"},{\"source_id\":\"delivery_2367\",\"detail\":\"ad_76 in scope_1375 on 2026-02-26: spend $376.3, clicks 869, impressions 45207.\"},{\"source_id\":\"outcome-report_4970\",\"detail\":\"ad_76 (delivery_2367) attended_eligible_kangoo_e_tech_test_drive=60 (reported 2026-03-04).\"},{\"source_id\":\"secondary-report_2378\",\"detail\":\"ad_76 (delivery_2367) dealer_no_show_rate: 29/203 over 3d (reported 2026-03-01).\"},{\"source_id\":\"ad-limit_692\",\"detail\":\"Ad limit for ad_76 in scope_1375: max_spend_usd=$128.0 (This direct-booking flight uses Book Now and must show the exact E-Tech Electric trim in the artwork itself. A caption alone does not establish trim. Keep the participating-dealer invitation.).\"}]",
+    "rationale": "We are booking the Renault dealer-calendar placement in Greater London for scope_1375 with the requested budget of 155.0 USD, aligned with deterministic allocation of 155.0 USD for ad_75. Reviewing the eligible units ad_75 and ad_76 against the signed conditions in ad-limit_692 and ad-limit_695: ad_76 has a remaining limit cap of 128.0 USD due to direct-booking flight constraints, whereas ad_75 retains a max spend of 155.0 USD under ad-limit_695. Consequently, ad_75 can be fully reserved for the 155.0 USD budget. Historical metrics for ad_75 show a spend of 376.3 USD, 60 qualifying outcomes, a primary cost per outcome of 6.27 USD, and a secondary dealer no-show rate of 14.0 percent (numerator 35, denominator 250), meeting the limit of <= 18.0 percent."
+  }
+}

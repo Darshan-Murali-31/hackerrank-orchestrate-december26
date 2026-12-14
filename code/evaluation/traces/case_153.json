@@ -1,0 +1,120 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        }
+      }
+    ],
+    "test_feasibility": {
+      "per_arm_usd": 24,
+      "setup_fee_usd": 12,
+      "estimated_cost_usd": 60,
+      "available_for_test_usd": 43,
+      "fits_budget": false,
+      "fits_deadline": null
+    }
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_153",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"allocation_usd\":80},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"allocation_usd\":73}]",
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_309\"},\"spend_usd\":102.0,\"qualifying_outcomes\":25,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.31,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":52}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_310\"},\"spend_usd\":102.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":50}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_309\"},\"spend_usd\":102.0,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":23.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":false,\"numerator\":14,\"denominator\":60}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"ad_copy\",\"reference\":\"ad_54\",\"proposed_change\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them with clear ownership examples.\",\"reason\":\"Ad ad_54 currently achieves a cost per attended qualified demo of 4.08 USD with a secondary qualified demo no show rate of 17.31 percent, meeting the 20.0 percent limit. Adding a concrete cost-ownership example makes the offer clearer as requested.\",\"source_id\":\"ad_54\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\\\" media=media/ramp/ai-cost-ownership-2699190287187759.jpg cta=\\\"Learn More\\\"\",\"Treatment: copy=\\\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them with clear ownership examples.\\\" media=media/ramp/ai-cost-ownership-2699190287187759.jpg cta=\\\"Learn More\\\"\"],\"control\":{\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them with clear ownership examples.\",\"media_path\":\"media/ramp/ai-cost-ownership-2699190287187759.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\"],\"decision_rule\":\"Switch to treatment if primary cost per outcome is <= 4.00 USD and secondary qualified demo no show rate is <= 17.0 percent while keeping qualified_demo_no_show_rate <= 20.0%.\",\"comparison_id\":null,\"estimated_cost_usd\":60,\"available_for_test_usd\":43,\"fits_budget\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_153\",\"detail\":\"Budget $196, objective cost_per_outcome, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff 2026-01-13.\"},{\"source_id\":\"scope_309\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $98).\"},{\"source_id\":\"scope_310\",\"detail\":\"Eligible scope West Coast (Facebook/facebook_feed, cap $73).\"},{\"source_id\":\"delivery_783\",\"detail\":\"ad_54 in scope_309 on 2026-01-02: spend $102.0, clicks 218, impressions 7730.\"},{\"source_id\":\"outcome-report_1565\",\"detail\":\"ad_54 (delivery_783) attended_qualified_token_spend_demo=25 (reported 2026-01-07).\"},{\"source_id\":\"secondary-report_852\",\"detail\":\"ad_54 (delivery_783) qualified_demo_no_show_rate: 9/52 over 5d (reported 2026-01-07).\"},{\"source_id\":\"ad-limit_43\",\"detail\":\"Ad limit for ad_54 in scope_309: max_spend_usd=$80.0 (Signed placement clearance for the current rollout.).\"},{\"source_id\":\"delivery_784\",\"detail\":\"ad_55 in scope_310 on 2026-01-02: spend $102.0, clicks 257, impressions 8140.\"},{\"source_id\":\"outcome-report_1567\",\"detail\":\"ad_55 (delivery_784) attended_qualified_token_spend_demo=20 (reported 2026-01-07).\"},{\"source_id\":\"secondary-report_853\",\"detail\":\"ad_55 (delivery_784) qualified_demo_no_show_rate: 9/50 over 5d (reported 2026-01-07).\"},{\"source_id\":\"delivery_785\",\"detail\":\"ad_55 in scope_309 on 2026-01-02: spend $102.0, clicks 296, impressions 8550.\"},{\"source_id\":\"outcome-report_1569\",\"detail\":\"ad_55 (delivery_785) attended_qualified_token_spend_demo=32 (reported 2026-01-07).\"},{\"source_id\":\"secondary-report_854\",\"detail\":\"ad_55 (delivery_785) qualified_demo_no_show_rate: 14/60 over 5d (reported 2026-01-07).\"},{\"source_id\":\"ad_54\",\"detail\":\"Ad ad_54 (campaign): media=media/ramp/ai-cost-ownership-2699190287187759.jpg.\"}]",
+    "rationale": "For case_153 under campaign_12, deterministic allocations fund the rollout placements in Northeast (scope_309) with 80 USD and West Coast (scope_310) with 73 USD, bringing total deterministic allocations to 153 USD out of the total request budget_usd of 196.0 USD, leaving unallocated_budget_usd of 43 USD. Historical spend_usd values in decision metrics are 102.0 USD for ad_54 in scope_309 (achieving primary cost_per_outcome of 4.08 USD and secondary qualified_demo_no_show_rate of 17.31 percent with numerator 9 and denominator 52), 102.0 USD for ad_55 in scope_310 (primary cost_per_outcome of 5.10 USD and secondary qualified_demo_no_show_rate of 18.00 percent with numerator 9 and denominator 50), and 102.0 USD for ad_55 in scope_309 (primary cost_per_outcome of 3.19 USD and secondary qualified_demo_no_show_rate of 23.33 percent failing the limit with numerator 14 and denominator 60). The test feasibility requires 60 USD (24 USD per arm plus 12 USD setup fee), but available_for_test_usd is only 43 USD, so the test does not fit within the available unallocated budget."
+  }
+}

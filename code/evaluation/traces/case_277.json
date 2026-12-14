@@ -1,0 +1,81 @@
+{
+  "case_id": "case_277",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "spend_usd": 432.9,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 228
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1207"
+        },
+        "spend_usd": 432.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 384
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_277",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":228}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1207\"},\"spend_usd\":432.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":384}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_277\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit workflow_verification_failure_rate <= 12.0%, cutoff 2026-11-15.\"},{\"source_id\":\"scope_1207\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2136\",\"detail\":\"ad_139 in scope_1207 on 2026-11-04: spend $432.9, clicks 804, impressions 32076.\"},{\"source_id\":\"outcome-report_4486\",\"detail\":\"ad_139 (delivery_2136) first_verified_assigned_workflow_after_install=96 (reported 2026-11-08).\"},{\"source_id\":\"secondary-report_2182\",\"detail\":\"ad_139 (delivery_2136) workflow_verification_failure_rate: 24/228 over 3d (reported 2026-11-10).\"},{\"source_id\":\"delivery_2137\",\"detail\":\"ad_140 in scope_1207 on 2026-11-04: spend $432.9, clicks 1085, impressions 32898.\"},{\"source_id\":\"outcome-report_4488\",\"detail\":\"ad_140 (delivery_2137) first_verified_assigned_workflow_after_install=72 (reported 2026-11-08).\"},{\"source_id\":\"secondary-report_2183\",\"detail\":\"ad_140 (delivery_2137) workflow_verification_failure_rate: 36/384 over 3d (reported 2026-11-07).\"}]",
+    "rationale": "No. Comparing delivery_2139 (serving as the reference extract) against the current campaign reveals that the past report does not provide a usable benchmark because the goals, audience scopes, and measurement windows differ significantly in configuration. For the current campaign's request, the allocated budget for scope_1207 is USD 130.0 with an unallocated budget of USD 0.0, which should be spent entirely on ad_139 as it achieved a cost per outcome of USD 4.51 (96 qualifying outcomes with USD 432.9 historical spend) and a workflow verification failure rate of 10.53 percent (numerator 24, denominator 228), meeting the secondary limit of <= 12.0 percent. By contrast, ad_140 recorded a cost per outcome of USD 6.01 (72 qualifying outcomes with USD 432.9 historical spend) and a secondary failure rate of 9.38 percent (numerator 36, denominator 384)."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_571",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 444.6,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 670
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 528.0,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 495
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_21",
+    "ad_23"
+  ],
+  "output_row": {
+    "case_id": "case_571",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_628\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_628\"},\"spend_usd\":444.6,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.97,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":670}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_628\"},\"spend_usd\":528.0,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":495}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"ad_copy\",\"reference\":\"ad_21\",\"proposed_change\":\"Update ad copy to emphasize clear instructions on how to locate the postal booth and claim the free chocolate gift.\",\"reason\":\"ad_21 generated a spend of USD 444.6 with 0 qualifying outcomes, whereas ad_23 generated 60 qualifying outcomes with a cost per outcome of USD 8.8 based on a spend of USD 528.0. Since ad_21 has a settled count of zero qualifying outcomes, a follow-up creative test is recommended.\",\"source_id\":\"ad_21\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_571\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-09.\"},{\"source_id\":\"scope_628\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, no scope cap).\"},{\"source_id\":\"delivery_1272\",\"detail\":\"ad_21 in scope_628 on 2026-11-25: spend $444.6, clicks 1181, impressions 35403.\"},{\"source_id\":\"outcome-report_2674\",\"detail\":\"ad_21 (delivery_1272) confirmed_eligible_gift_claim=0 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_1341\",\"detail\":\"ad_21 (delivery_1272) rejected_eligible_area_claim_rate: 40/670 over 3d (reported 2026-12-01).\"},{\"source_id\":\"delivery_1273\",\"detail\":\"ad_23 in scope_628 on 2026-11-25: spend $528.0, clicks 783, impressions 29224.\"},{\"source_id\":\"outcome-report_2672\",\"detail\":\"ad_23 (delivery_1273) confirmed_eligible_gift_claim=60 (reported 2026-12-01).\"},{\"source_id\":\"secondary-report_1342\",\"detail\":\"ad_23 (delivery_1273) rejected_eligible_area_claim_rate: 30/495 over 3d (reported 2026-12-01).\"},{\"source_id\":\"ad-limit_123\",\"detail\":\"Ad limit for ad_23 in scope_628: max_spend_usd=$67.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_21\",\"detail\":\"Ad ad_21 (campaign): media=media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4.\"}]",
+    "rationale": "For case_571 and campaign_04, historical performance metrics show that ad_21 spent USD 444.6 with 0 qualifying outcomes and a secondary metric rejected_eligible_area_claim_rate of 5.97% (numerator 40, denominator 670). Meanwhile, ad_23 spent USD 528.0, generated 60 qualifying outcomes, achieved a cost per outcome of USD 8.8, and a secondary rejected_eligible_area_claim_rate of 6.06% (numerator 30, denominator 495). Given the current budget of USD 135.0 (with deterministic allocations of USD 67 for ad_23 and unallocated budget of USD 68), and since ad_21 has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for ad_21 only as per the account note."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_384",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 748
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_92",
+    "ad_93",
+    "ad_95"
+  ],
+  "output_row": {
+    "case_id": "case_384",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1271\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1271\"},\"spend_usd\":1061.7,\"qualifying_outcomes\":225,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":480}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1271\"},\"spend_usd\":1061.7,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":748}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"cta\",\"reference\":\"ad_95\",\"proposed_change\":\"Change the call to action from Shop Now to Learn More to emphasize discovery rather than direct purchase pressure.\",\"reason\":\"Inspired by the New Balance peer ad_95 shopping bag visual structure focusing on holiday shopping discovery, though we retain client branding and messaging without copying restricted text or offers.\",\"source_id\":\"ad_95\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_384\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff 2026-09-27.\"},{\"source_id\":\"scope_1271\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_2222\",\"detail\":\"ad_92 in scope_1271 on 2026-09-16: spend $1061.7, clicks 1425, impressions 76185.\"},{\"source_id\":\"outcome-report_4670\",\"detail\":\"ad_92 (delivery_2222) retained_eligible_air_monarch_iv_order=225 (reported 2026-09-24).\"},{\"source_id\":\"secondary-report_2251\",\"detail\":\"ad_92 (delivery_2222) eligible_air_monarch_iv_return_rate: 30/480 over 7d (reported 2026-09-25).\"},{\"source_id\":\"delivery_2223\",\"detail\":\"ad_93 in scope_1271 on 2026-09-16: spend $1061.7, clicks 1784, impressions 70473.\"},{\"source_id\":\"outcome-report_4672\",\"detail\":\"ad_93 (delivery_2223) retained_eligible_air_monarch_iv_order=165 (reported 2026-09-24).\"},{\"source_id\":\"secondary-report_2252\",\"detail\":\"ad_93 (delivery_2223) eligible_air_monarch_iv_return_rate: 55/748 over 7d (reported 2026-09-23).\"},{\"source_id\":\"ad_95\",\"detail\":\"Ad ad_95 (peer): media=media/new-balance/holiday-footwear-in-store-29554070647538336.jpg.\"}]",
+    "rationale": "Yes. Comparing the peer ad campaign to our Nike client campaign: goal is selling footwear (New Balance holiday footwear vs Nike Air Monarch IV trainers); audience is footwear shoppers checking availability or style; measurement window spans late 2026. The target metric for retained orders is cost per outcome. For retained eligible Air Monarch IV orders, client spend makes sense up to the deterministic allocation of 125.0 USD on scope_1271 (where ad_92 achieved 4.72 USD cost per outcome and a return rate of 6.25 percent, meeting the <= 10.0 percent limit across 225 qualifying outcomes and 1061.70 USD historical spend). Note that the current request budget is 125.0 USD with 0 USD unallocated, entirely distinct from historical spend."
+  }
+}

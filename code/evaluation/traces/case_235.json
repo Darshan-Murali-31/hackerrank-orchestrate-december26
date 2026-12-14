@@ -1,0 +1,84 @@
+{
+  "case_id": "case_235",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 415.25,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 170
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 493.1,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 288
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_54",
+    "ad_55"
+  ],
+  "output_row": {
+    "case_id": "case_235",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_442\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_442\"},\"spend_usd\":415.25,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.65,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":170}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_442\"},\"spend_usd\":493.1,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":52,\"denominator\":288}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"ad_copy\",\"reference\":\"ad_54\",\"proposed_change\":\"Update ad_copy from 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.' to focus on AI costs and clearer ownership as seen in the headline.\",\"reason\":\"Account note specifies recommending a follow-up creative test for ad_54 only if the current cohort has a settled count of zero. ad_54 has spend_usd of 415.25 and qualifying_outcomes of null, confirming a settled count of zero.\",\"source_id\":\"ad_54\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_235\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff 2026-01-13.\"},{\"source_id\":\"scope_442\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, no scope cap).\"},{\"source_id\":\"delivery_986\",\"detail\":\"ad_54 in scope_442 on 2025-12-30: spend $415.25, clicks 681, impressions 31153.\"},{\"source_id\":\"outcome-report_2026\",\"detail\":\"ad_54 (delivery_986) attended_qualified_token_spend_demo=None (reported 2026-01-10).\"},{\"source_id\":\"secondary-report_1055\",\"detail\":\"ad_54 (delivery_986) qualified_demo_no_show_rate: 30/170 over 3d (reported 2026-01-05).\"},{\"source_id\":\"delivery_987\",\"detail\":\"ad_55 in scope_442 on 2025-12-30: spend $493.1, clicks 1086, impressions 35158.\"},{\"source_id\":\"outcome-report_2025\",\"detail\":\"ad_55 (delivery_987) attended_qualified_token_spend_demo=50 (reported 2026-01-07).\"},{\"source_id\":\"secondary-report_1056\",\"detail\":\"ad_55 (delivery_987) qualified_demo_no_show_rate: 52/288 over 3d (reported 2026-01-05).\"},{\"source_id\":\"ad-limit_94\",\"detail\":\"Ad limit for ad_55 in scope_442: max_spend_usd=$65.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_54\",\"detail\":\"Ad ad_54 (campaign): media=media/ramp/ai-cost-ownership-2699190287187759.jpg.\"}]",
+    "rationale": "For campaign_12, ad_54 has a historical spend_usd of 415.25 with zero qualifying outcomes (qualifying_outcomes is null), meaning its settled count is zero. According to the account note, we recommend a follow-up creative test for ad_54 only if the current cohort has a settled count of zero. ad_55 has a spend_usd of 493.10 and achieved 50 qualifying outcomes with a cost per outcome of 9.86 USD and a secondary qualified_demo_no_show_rate of 18.06 percent (numerator 52, denominator 288, meeting the <= 20.0 percent limit). The requested request budget for the upcoming period is 130.0 USD, with an allocation_usd of 65.0 USD for ad_55 and a deterministic_unallocated_budget_usd of 65.0 USD, which are distinct from historical spend."
+  }
+}

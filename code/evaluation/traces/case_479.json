@@ -1,0 +1,84 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 472
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 618
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_117",
+    "ad_181"
+  ],
+  "output_row": {
+    "case_id": "case_479",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_227\"},\"spend_usd\":1109.88,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":9.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":472}},{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_227\"},\"spend_usd\":1109.88,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":618}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_181\",\"element\":\"ad_copy\",\"reference\":\"ad_181\",\"proposed_change\":\"See how the clip sits around your ear before choosing a pair.\\nCurious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.\",\"reason\":\"Ad variant ad_181 achieved a lower cost per outcome of 5.87 USD with 189 qualifying outcomes compared to ad_117 at 10.28 USD with 108 qualifying outcomes.\",\"source_id\":\"ad_181\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_479\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_181) achieved 189 qualifying outcomes at a cost per retained Soundgear Clips order of 5.87 USD and an eligible return rate of 8.74 percent (numerator 54, denominator 618), whereas Arm A (ad_117) achieved 108 qualifying outcomes at a cost per retained Soundgear Clips order of 10.28 USD and an eligible return rate of 9.32 percent (numerator 44, denominator 472).\",\"decision_rule\":\"Select ad_181 as it successfully met both the primary cost per outcome target and the secondary return rate limit of <= 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_479\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff 2026-07-17.\"},{\"source_id\":\"scope_227\",\"detail\":\"Eligible scope California (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"delivery_675\",\"detail\":\"ad_117 in scope_227 on 2026-05-10: spend $1109.88, clicks 2591, impressions 71878.\"},{\"source_id\":\"outcome-report_1406\",\"detail\":\"ad_117 (delivery_675) retained_eligible_soundgear_clips_order=108 (reported 2026-05-17).\"},{\"source_id\":\"secondary-report_770\",\"detail\":\"ad_117 (delivery_675) eligible_soundgear_clips_return_rate: 44/472 over 7d (reported 2026-05-20).\"},{\"source_id\":\"delivery_676\",\"detail\":\"ad_181 in scope_227 on 2026-05-10: spend $1109.88, clicks 2895, impressions 71878.\"},{\"source_id\":\"outcome-report_1408\",\"detail\":\"ad_181 (delivery_676) retained_eligible_soundgear_clips_order=189 (reported 2026-05-17).\"},{\"source_id\":\"secondary-report_771\",\"detail\":\"ad_181 (delivery_676) eligible_soundgear_clips_return_rate: 54/618 over 7d (reported 2026-05-20).\"},{\"source_id\":\"ab-test_479\",\"detail\":\"Completed A/B comparison ab-test_479 across deliveries ['delivery_675'].\"},{\"source_id\":\"ad_181\",\"detail\":\"Ad ad_181 (campaign): media=media/jbl/soundgear-sisters-getaway-1148597707925628.mp4.\"}]",
+    "rationale": "Reviewing the A/B report for retained Soundgear Clips orders in California (scope_227), the team can indeed apply the proposed creative edit (ad_181) before the next flight. The requested budget for this scope is 150.0 USD, while historical spend across the tested variants was 1109.88 USD each. Specifically, ad_117 spent 1109.88 USD to yield 108 qualifying outcomes at a cost per outcome of 10.28 USD, with an eligible return rate of 9.32 percent (44 out of 472). In contrast, ad_181 spent 1109.88 USD to yield 189 qualifying outcomes at a cost per outcome of 5.87 USD, with a return rate of 8.74 percent (54 out of 618). Both variants met the secondary metric limit of <= 10.0 percent, but ad_181 significantly outperformed ad_117 on cost per outcome."
+  }
+}

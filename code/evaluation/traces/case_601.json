@@ -1,0 +1,84 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 403
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_13",
+    "ad_17"
+  ],
+  "output_row": {
+    "case_id": "case_601",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":368}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1361\"},\"spend_usd\":732.72,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":31,\"denominator\":403}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"visuals\",\"reference\":\"ad_17\",\"proposed_change\":\"Introduce a close-up visual frame of a customer holding the featured Starbucks beverage and food item in an urban setting, inspired by Dunkin's creator-style framing in ad_17, while strictly retaining all Starbucks branding and offer details.\",\"reason\":\"Peer ad ad_17 uses a relatable creator-style close-up portrait holding the product. We borrow this structural framing idea while avoiding any Dunkin specific offers, pricing, or copied copy.\",\"source_id\":\"ad_17\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_601\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-06.\"},{\"source_id\":\"scope_1361\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2345\",\"detail\":\"ad_13 in scope_1361 on 2026-05-26: spend $732.72, clicks 944, impressions 57496.\"},{\"source_id\":\"outcome-report_4924\",\"detail\":\"ad_13 (delivery_2345) first_fulfilled_attributed_app_order=160 (reported 2026-05-30).\"},{\"source_id\":\"secondary-report_2359\",\"detail\":\"ad_13 (delivery_2345) seven_day_uninstall_rate: 24/368 over 7d (reported 2026-06-02).\"},{\"source_id\":\"delivery_2346\",\"detail\":\"ad_12 in scope_1361 on 2026-05-26: spend $732.72, clicks 1038, impressions 42928.\"},{\"source_id\":\"outcome-report_4926\",\"detail\":\"ad_12 (delivery_2346) first_fulfilled_attributed_app_order=128 (reported 2026-05-30).\"},{\"source_id\":\"secondary-report_2360\",\"detail\":\"ad_12 (delivery_2346) seven_day_uninstall_rate: 31/403 over 7d (reported 2026-06-04).\"},{\"source_id\":\"ad_17\",\"detail\":\"Ad ad_17 (peer): media=media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg.\"}]",
+    "rationale": "Yes. Comparing the goal, audience, and measurement window: the client's campaign goal is to drive first fulfilled in-app orders from new app installs under cost_per_outcome, matching Dunkin's objective of driving mobile app engagement and purchases; the audience consists of mobile users (New iPhone customers checking rewards offers in Seattle and Boston); and the measurement window uses attribution windows of 24 hours to install and 48 hours for the first paid in-app order. The target metric is cost_per_outcome. For first fulfilled orders, ad_13 continues to make sense with the allocated budget of USD 130.0 (historical spend_usd is 732.72 with 160 qualifying outcomes and a cost per outcome of 4.58 USD, compared to ad_12 which had historical spend_usd of 732.72 with 128 qualifying outcomes and a cost per outcome of 5.72 USD)."
+  }
+}

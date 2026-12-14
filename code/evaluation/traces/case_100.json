@@ -1,0 +1,117 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 815
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 840
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 78,
+          "denominator": 507
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_127",
+    "ad_128",
+    "ad_129"
+  ],
+  "output_row": {
+    "case_id": "case_100",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"allocation_usd\":95},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":65,\"denominator\":815}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1384\"},\"spend_usd\":661.71,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":840}},{\"ad_variant_id\":\"ad_129\",\"scope\":{\"scope_id\":\"scope_1383\"},\"spend_usd\":661.71,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":15.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":78,\"denominator\":507}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_100\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff 2026-05-05.\"},{\"source_id\":\"scope_1383\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"scope_1384\",\"detail\":\"Eligible scope Midwest (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_2378\",\"detail\":\"ad_127 in scope_1383 on 2026-04-24: spend $661.71, clicks 2068, impressions 38057.\"},{\"source_id\":\"outcome-report_4992\",\"detail\":\"ad_127 (delivery_2378) retained_order_with_featured_creme_bar=140 (reported 2026-04-29).\"},{\"source_id\":\"secondary-report_2389\",\"detail\":\"ad_127 (delivery_2378) featured_bar_substitution_rate: 65/815 over 3d (reported 2026-04-29).\"},{\"source_id\":\"ad-limit_494\",\"detail\":\"Ad limit for ad_127 in scope_1383: max_spend_usd=$95.0 (Current signed spend clearance for this placement.).\"},{\"source_id\":\"delivery_2379\",\"detail\":\"ad_128 in scope_1384 on 2026-04-24: spend $661.71, clicks 2422, impressions 52254.\"},{\"source_id\":\"outcome-report_4994\",\"detail\":\"ad_128 (delivery_2379) retained_order_with_featured_creme_bar=91 (reported 2026-04-29).\"},{\"source_id\":\"secondary-report_2390\",\"detail\":\"ad_128 (delivery_2379) featured_bar_substitution_rate: 64/840 over 3d (reported 2026-04-27).\"},{\"source_id\":\"ad-limit_495\",\"detail\":\"Ad limit for ad_128 in scope_1384: max_spend_usd=$90.0 (Current signed spend clearance for this placement.).\"},{\"source_id\":\"delivery_2380\",\"detail\":\"ad_129 in scope_1383 on 2026-04-24: spend $661.71, clicks 1532, impressions 47478.\"},{\"source_id\":\"outcome-report_4996\",\"detail\":\"ad_129 (delivery_2380) retained_order_with_featured_creme_bar=196 (reported 2026-04-29).\"},{\"source_id\":\"secondary-report_2391\",\"detail\":\"ad_129 (delivery_2380) featured_bar_substitution_rate: 78/507 over 3d (reported 2026-04-30).\"}]",
+    "rationale": "For campaign_27, the current rollout allocation distributes the $160.0 budget as $95.0 to ad_127 in scope_1383 (Northeast) and $65.0 to ad_128 in scope_1384 (Midwest), matching the deterministic allocations. Historical spend across past tests reached a total spend_usd of 661.71 for ad_127 resulting in a cost per retained order containing a Creme Bar of 4.73 USD and a secondary featured_bar_substitution_rate of 7.98 percent (meeting the <= 10.0 percent limit), while ad_128 incurred a spend_usd of 661.71 with a cost per outcome of 7.27 USD and a secondary substitution rate of 7.62 percent (meeting the <= 10.0 percent limit). Ad_129 achieved a cost per outcome of 3.38 USD with a spend_usd of 661.71, but failed the secondary limit with a featured_bar_substitution_rate of 15.38 percent (numerator 78, denominator 507). Because the test addressing whether an isolated first-flavor shot could improve qualified orders is awaiting approval and has not been approved yet, the proposed creative comparison should not affect today's spend."
+  }
+}

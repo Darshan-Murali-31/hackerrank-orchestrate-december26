@@ -1,0 +1,84 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 273
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_75",
+    "ad_76"
+  ],
+  "output_row": {
+    "case_id": "case_162",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":300}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_1146\"},\"spend_usd\":455.64,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":14.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":273}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_75\",\"element\":\"ad_copy\",\"reference\":\"ad-limit_686\",\"proposed_change\":\"Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"reason\":\"Ad ad_75 is selected for the Greater London consideration slot under scope_1146 with a budget of USD 155.0, retaining the Learn More CTA and caption asking how the electric trim fits a route.\",\"source_id\":\"ad-limit_686\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_162\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-24.\"},{\"source_id\":\"scope_1146\",\"detail\":\"Eligible scope Greater London (Google Ads/google_display, cap $155).\"},{\"source_id\":\"delivery_2051\",\"detail\":\"ad_75 in scope_1146 on 2026-02-25: spend $455.64, clicks 1353, impressions 62786.\"},{\"source_id\":\"outcome-report_4310\",\"detail\":\"ad_75 (delivery_2051) attended_eligible_kangoo_e_tech_test_drive=72 (reported 2026-03-03).\"},{\"source_id\":\"secondary-report_2107\",\"detail\":\"ad_75 (delivery_2051) dealer_no_show_rate: 42/300 over 3d (reported 2026-03-02).\"},{\"source_id\":\"ad-limit_686\",\"detail\":\"Ad limit for ad_75 in scope_1146: max_spend_usd=$155.0 (The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.).\"},{\"source_id\":\"delivery_2052\",\"detail\":\"ad_76 in scope_1146 on 2026-02-25: spend $455.64, clicks 1071, impressions 57433.\"},{\"source_id\":\"outcome-report_4312\",\"detail\":\"ad_76 (delivery_2052) attended_eligible_kangoo_e_tech_test_drive=72 (reported 2026-03-03).\"},{\"source_id\":\"secondary-report_2108\",\"detail\":\"ad_76 (delivery_2052) dealer_no_show_rate: 39/273 over 3d (reported 2026-03-01).\"},{\"source_id\":\"ad-limit_689\",\"detail\":\"Ad limit for ad_76 in scope_1146: max_spend_usd=$155.0 (Cross-check this unit against the same placement sign-off. The consideration page uses Learn More and needs the caption to ask how the exact electric trim fits a route. The picture may carry the generic Kangoo Van title. Direct dealer-calendar bookings are a separate placement.).\"}]",
+    "rationale": "For campaign_17, scope_1146 (Greater London) has a max_spend_usd and budget_usd of USD 155.0. Historical spend_usd for ad_75 is USD 455.64 yielding 72 qualifying outcomes, a primary cost_per_outcome of 6.33 USD, and a secondary dealer_no_show_rate of 14.0 percent (numerator 42, denominator 300), which meets the limit of <= 18.0 percent. Unit ad_75 is reserved as it matches the consideration page destination conditions, retaining the Learn More CTA and caption asking how the electric trim fits a route."
+  }
+}

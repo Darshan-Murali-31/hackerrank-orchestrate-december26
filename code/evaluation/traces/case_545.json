@@ -1,0 +1,81 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_545",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":69}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_608\"},\"spend_usd\":118.68,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.95,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":88}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_545\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-10-14.\"},{\"source_id\":\"scope_608\",\"detail\":\"Eligible scope Colorado (Google Ads/google_display, cap $130).\"},{\"source_id\":\"delivery_1240\",\"detail\":\"ad_97 in scope_608 on 2026-10-03: spend $118.68, clicks 207, impressions 9848.\"},{\"source_id\":\"outcome-report_2601\",\"detail\":\"ad_97 (delivery_1240) fulfilled_first_app_order_from_new_install=None (reported 2026-10-11).\"},{\"source_id\":\"secondary-report_1309\",\"detail\":\"ad_97 (delivery_1240) seven_day_uninstall_rate: 5/69 over 7d (reported 2026-10-13).\"},{\"source_id\":\"delivery_1241\",\"detail\":\"ad_98 in scope_608 on 2026-10-03: spend $118.68, clicks 419, impressions 12172.\"},{\"source_id\":\"outcome-report_2600\",\"detail\":\"ad_98 (delivery_1241) fulfilled_first_app_order_from_new_install=11 (reported 2026-10-07).\"},{\"source_id\":\"secondary-report_1310\",\"detail\":\"ad_98 (delivery_1241) seven_day_uninstall_rate: 7/88 over 7d (reported 2026-10-13).\"},{\"source_id\":\"ad-limit_119\",\"detail\":\"Ad limit for ad_98 in scope_608: max_spend_usd=$65.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "For campaign_21 under case_545, the request asks to commit the remaining unallocated budget of USD 65.00 today (with deterministic_unallocated_budget_usd at USD 65.00 and deterministic_allocations assigning USD 65.00 to ad_98). Historical spend_usd shows ad_97 spent USD 118.68 with null qualifying outcomes, and ad_98 spent USD 118.68 with 11 qualifying outcomes yielding a confirmed cost per outcome of USD 10.79. The secondary metric, seven_day_uninstall_rate, is 7.25% for ad_97 (numerator 5, denominator 69) and 7.95% for ad_98 (numerator 7, denominator 88), both meeting the <= 10.0% limit."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_273",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "net_value",
+          "value": 5450.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 720
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 3786.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 736
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_273",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"net_value\",\"value\":5450.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.44,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":720}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1199\"},\"spend_usd\":2037.12,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"net_value\",\"value\":3786.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":736}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_273\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-20.\"},{\"source_id\":\"scope_1199\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_2125\",\"detail\":\"ad_50 in scope_1199 on 2026-12-09: spend $2037.12, clicks 2080, impressions 119840.\"},{\"source_id\":\"outcome-report_4463\",\"detail\":\"ad_50 (delivery_2125) retained_eligible_playset_order=288 (reported 2026-12-16).\"},{\"source_id\":\"secondary-report_2173\",\"detail\":\"ad_50 (delivery_2125) late_gift_delivery_rate: 32/720 over 3d (reported 2026-12-14).\"},{\"source_id\":\"delivery_2126\",\"detail\":\"ad_51 in scope_1199 on 2026-12-09: spend $2037.12, clicks 3019, impressions 149672.\"},{\"source_id\":\"outcome-report_4465\",\"detail\":\"ad_51 (delivery_2126) retained_eligible_playset_order=224 (reported 2026-12-16).\"},{\"source_id\":\"secondary-report_2174\",\"detail\":\"ad_51 (delivery_2126) late_gift_delivery_rate: 48/736 over 3d (reported 2026-12-15).\"}]",
+    "rationale": "No. Comparing delivery_2128 to the current review, the goal is net contribution from retained eligible playset orders, the target audience is Playset shoppers checking delivery before the holiday in the US Northeast and Midwest across mobile devices on iOS, and the measurement window is through December 20, 2026. For the current request, ad_50 achieved 288 qualifying outcomes with a spend of USD 2037.12, generating a net_value of 5450.88 USD and a late_gift_delivery_rate of 4.44% (numerator 32, denominator 720, meeting the <= 8.0% limit). Meanwhile, ad_51 achieved 224 qualifying outcomes with a spend of USD 2037.12, generating a net_value of 3786.88 USD and a late_gift_delivery_rate of 6.52% (numerator 48, denominator 736, meeting the <= 8.0% limit). Based on the deterministic allocations for the current review, we should spend the requested budget of USD 125.0 entirely on ad_50 in scope_1199 (allocation_usd: 125, unallocated_budget_usd: 0), as ad_50 demonstrated superior net_value compared to ad_51."
+  }
+}

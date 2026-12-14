@@ -1,0 +1,73 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "deterministic": {
+    "allocations": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": -44.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": -35.25,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_470",
+    "allocations_json": "[]",
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"net_value\",\"value\":-44.0,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":595}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"net_value\",\"value\":-35.25,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":54,\"denominator\":873}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_470\",\"detail\":\"Budget $135, objective net_value, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-24.\"},{\"source_id\":\"scope_564\",\"detail\":\"Eligible scope Los Angeles (Instagram/instagram_feed, cap $135).\"},{\"source_id\":\"delivery_1172\",\"detail\":\"ad_102 in scope_564 on 2026-07-08: spend $988.47, clicks 1455, impressions 78006.\"},{\"source_id\":\"outcome-report_2452\",\"detail\":\"ad_102 (delivery_1172) fulfilled_paid_featured_tiramisu_drink_order=108 (reported 2026-07-18).\"},{\"source_id\":\"secondary-report_1241\",\"detail\":\"ad_102 (delivery_1172) paid_pickup_cancellation_rate: 35/595 over 3d (reported 2026-07-12).\"},{\"source_id\":\"ad-limit_742\",\"detail\":\"Ad limit for ad_102 in scope_564: max_spend_usd=$135.0 (Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"},{\"source_id\":\"delivery_1173\",\"detail\":\"ad_101 in scope_564 on 2026-07-08: spend $988.47, clicks 3138, impressions 84538.\"},{\"source_id\":\"outcome-report_2451\",\"detail\":\"ad_101 (delivery_1173) fulfilled_paid_featured_tiramisu_drink_order=144 (reported 2026-07-11).\"},{\"source_id\":\"secondary-report_1242\",\"detail\":\"ad_101 (delivery_1173) paid_pickup_cancellation_rate: 54/873 over 3d (reported 2026-07-12).\"},{\"source_id\":\"ad-limit_740\",\"detail\":\"Ad limit for ad_101 in scope_564: max_spend_usd=$135.0 (Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"}]",
+    "rationale": "The request asks to evaluate the signed whole-order contribution for each approved booking for the Los Angeles CHAGEE pickup campaign (campaign_22) with a requested budget of USD 135.0, unallocated budget USD 135.0, and maximum spend cap of USD 135.0 for scope_564. Historical decision metrics for ad_101 show a spend of USD 988.47 with 144 qualifying outcomes, and a settled secondary rate (paid_pickup_cancellation_rate) of 6.19 percent (numerator 54, denominator 873), which meets the limit of <= 8.0 percent. Historical decision metrics for ad_102 show a spend of USD 988.47 with 108 qualifying outcomes, and a settled secondary rate of 5.88 percent (numerator 35, denominator 595), which also meets the limit of <= 8.0 percent. According to ad-limit_740, ad_101 has finance terms where contribution is $5.85 per qualifying order before incentives, and reservation price is $135.0. Historical outcomes per historical ad dollar for ad_101 is 144 / 988.47 = 0.1456795 qualifying outcomes per dollar. Projecting whole qualifying outcomes for ad_101: floor(135.0 * (144 / 988.47)) = floor(19.6667) = 19 qualifying outcomes. Subtracting the per-order incentive of $0.6 from the contribution per order gives $5.85 - $0.6 = $5.25 net contribution per order. Total contribution for ad_101 = 19 * $5.25 = $99.75. Subtracting the reservation price of $135.0 gives $99.75 - $135.0 = -$35.25 net value. According to ad-limit_742, ad_102 has contribution of $7.10 per qualifying order before incentives, and reservation price is $135.0. Historical outcomes per historical ad dollar for ad_102 is 108 / 988.47 = 0.109260 qualifying outcomes per dollar. Projecting whole qualifying outcomes for ad_102: floor(135.0 * (108 / 988.47)) = floor(14.7501) = 14 qualifying outcomes. Subtracting the per-order incentive of $0.6 from the contribution per order gives $7.10 - $0.6 = $6.50 net contribution per order. Total contribution for ad_102 = 14 * $6.50 = $91.00. Subtracting the reservation price of $135.0 gives $91.00 - $135.0 = -$44.00 net value. Neither booking offers positive net value (-$35.25 for ad_101 and -$44.00 for ad_102). Therefore, both reservations should be rejected and the budget left unallocated."
+  }
+}

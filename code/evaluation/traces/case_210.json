@@ -1,0 +1,84 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 587.85,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 640
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 698.05,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 430
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_135",
+    "ad_136"
+  ],
+  "output_row": {
+    "case_id": "case_210",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"allocation_usd\":62}]",
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_427\"},\"spend_usd\":587.85,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":65,\"denominator\":640}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_427\"},\"spend_usd\":698.05,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":430}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_135\",\"element\":\"ad_copy\",\"proposed_change\":\"Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.\",\"reason\":\"Ad ad_135 has a settled count of zero qualifying outcomes with a spend of USD 587.85 and null primary metric value, whereas ad_136 achieved 55 qualifying outcomes and a cost per outcome of USD 12.69 under spend of USD 698.05. We recommend updating ad_135's copy to match the effective phrasing of ad_136.\",\"source_id\":\"ad_135\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_210\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff 2026-10-06.\"},{\"source_id\":\"scope_427\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, no scope cap).\"},{\"source_id\":\"delivery_964\",\"detail\":\"ad_135 in scope_427 on 2026-09-24: spend $587.85, clicks 1337, impressions 43184.\"},{\"source_id\":\"outcome-report_1975\",\"detail\":\"ad_135 (delivery_964) first_submitted_review_of_passing_agent_change=None (reported 2026-10-03).\"},{\"source_id\":\"secondary-report_1033\",\"detail\":\"ad_135 (delivery_964) first_exercise_test_failure_rate: 65/640 over 3d (reported 2026-09-28).\"},{\"source_id\":\"delivery_965\",\"detail\":\"ad_136 in scope_427 on 2026-09-24: spend $698.05, clicks 1361, impressions 41566.\"},{\"source_id\":\"outcome-report_1974\",\"detail\":\"ad_136 (delivery_965) first_submitted_review_of_passing_agent_change=55 (reported 2026-09-29).\"},{\"source_id\":\"secondary-report_1034\",\"detail\":\"ad_136 (delivery_965) first_exercise_test_failure_rate: 45/430 over 3d (reported 2026-09-28).\"},{\"source_id\":\"ad-limit_90\",\"detail\":\"Ad limit for ad_136 in scope_427: max_spend_usd=$62.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_135\",\"detail\":\"Ad ad_135 (campaign): media=media/cursor/review-agent-work-faster-1594766782215046.mp4.\"}]",
+    "rationale": "For case_210 and campaign_29, the request budget is USD 125.0 with an allocation of USD 62.0 for ad_136 and an unallocated budget of USD 63.0. In historical decision metrics, ad_135 incurred a spend of USD 587.85 with null qualifying outcomes and a secondary first_exercise_test_failure_rate of 10.16 percent (numerator 65, denominator 640, meeting the <= 12.0 limit). Ad_136 incurred a spend of USD 698.05 with 55 qualifying outcomes, a cost per outcome of USD 12.69, and a secondary first_exercise_test_failure_rate of 10.47 percent (numerator 45, denominator 430, meeting the <= 12.0 limit). Based on account notes, since ad_135 has a settled count of zero qualifying outcomes, we recommend a follow-up creative test for ad_135 only."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 200,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 370
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 160,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 500
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_09",
+    "ad_10",
+    "ad_11"
+  ],
+  "output_row": {
+    "case_id": "case_131",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":200,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":2.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":370}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_1125\"},\"spend_usd\":815.2,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":160,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":500}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_09\",\"element\":\"visual\",\"reference\":\"ad_10\",\"proposed_change\":\"Introduce a vibrant, festive holiday background with hanging decorative honeycomb ornament details to highlight seasonality, drawing structural inspiration from the peer creative while maintaining entirely unique copy and branding.\",\"reason\":\"Peer ad ad_10 successfully utilizes holiday visual elements and seasonal festive background patterns. Based on deterministic_decision_metrics for ad_09, historical spend was 815.2 USD with 200 qualifying outcomes, and the request budget allocated to ad_09 is 125.0 USD.\",\"source_id\":\"ad_10\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_131\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff 2026-12-20.\"},{\"source_id\":\"scope_1125\",\"detail\":\"Eligible scope Twin Cities (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_2021\",\"detail\":\"ad_09 in scope_1125 on 2026-12-09: spend $815.2, clicks 1870, impressions 63340.\"},{\"source_id\":\"outcome-report_4246\",\"detail\":\"ad_09 (delivery_2021) net_fulfilled_featured_apple_unit=200 (reported 2026-12-14).\"},{\"source_id\":\"secondary-report_2083\",\"detail\":\"ad_09 (delivery_2021) late_gift_fulfillment_rate: 10/370 over 3d (reported 2026-12-12).\"},{\"source_id\":\"delivery_2022\",\"detail\":\"ad_11 in scope_1125 on 2026-12-09: spend $815.2, clicks 1926, impressions 63107.\"},{\"source_id\":\"outcome-report_4248\",\"detail\":\"ad_11 (delivery_2022) net_fulfilled_featured_apple_unit=160 (reported 2026-12-14).\"},{\"source_id\":\"secondary-report_2084\",\"detail\":\"ad_11 (delivery_2022) late_gift_fulfillment_rate: 20/500 over 3d (reported 2026-12-16).\"},{\"source_id\":\"ad_10\",\"detail\":\"Ad ad_10 (peer): media=media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg.\"}]",
+    "rationale": "Yes. Comparing Best Buy (ad_10) to Target campaign_02: goal (sell holiday watches/smart devices), audience (gift buyers), and measurement window (December gifting window) match field by field; target metric for Best Buy is selling holiday smartwatches. For scope_1125, the requested budget_usd is 125.0, deterministic allocation_usd is 125.0, and unallocated_budget_usd is 0.0, which is distinct from historical spend_usd of 815.2 associated with ad_09 in deterministic_decision_metrics. Client spend that still makes sense for net fulfilled featured Apple units is the allocated budget of 125.0 USD on ad_09, which historically achieved 200 qualifying outcomes (spend_usd 815.2, primary value 200 count, secondary late_gift_fulfillment_rate 2.7 percent with numerator 10 and denominator 370, meeting the 6.0 percent limit)."
+  }
+}

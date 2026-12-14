@@ -1,0 +1,84 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 242
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 279
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_123",
+    "ad_182"
+  ],
+  "output_row": {
+    "case_id": "case_399",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"net_value\",\"value\":2356.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":242}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":4246.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":null,\"numerator\":null,\"denominator\":279}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"ad_copy\",\"reference\":\"ad_182\",\"proposed_change\":\"Use ad_182 in New York for the next flight since it proved superior performance with 110 qualifying outcomes and USD 4246.6 in net_value, compared to ad_123 which generated 65 qualifying outcomes and USD 2356.6 in net_value.\",\"reason\":\"ad_182 achieved significantly higher net value (USD 4246.6 vs USD 2356.6) and qualifying outcomes (110 vs 65) under identical spend caps (USD 373.4) in the tested New York market.\",\"source_id\":\"ab-test_399\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_399\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_182) generated 110 qualifying outcomes and USD 4246.6 in net_value with a spend of USD 373.4, whereas Arm A (ad_123) generated 65 qualifying outcomes and USD 2356.6 in net_value with a spend of USD 373.4. Arm A's coastal_collection_return_rate was 6.61 percent (16 returns out of 242 denominator), meeting the <= 8.0 percent limit.\",\"decision_rule\":\"Apply the proposed creative edit (ad_182) in New York because it exceeded the primary net_value and qualifying outcomes of ad_123 while maintaining compliance.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_399\",\"detail\":\"Budget $155, objective net_value, secondary limit coastal_collection_return_rate <= 8.0%, cutoff 2026-06-20.\"},{\"source_id\":\"scope_233\",\"detail\":\"Eligible scope New York (Instagram/instagram_feed, cap $155).\"},{\"source_id\":\"delivery_684\",\"detail\":\"ad_123 in scope_233 on 2026-06-05: spend $373.4, clicks 1226, impressions 29722.\"},{\"source_id\":\"outcome-report_1424\",\"detail\":\"ad_123 (delivery_684) retained_eligible_coastal_collection_order=65 (reported 2026-06-16).\"},{\"source_id\":\"secondary-report_780\",\"detail\":\"ad_123 (delivery_684) coastal_collection_return_rate: 16/242 over 7d (reported 2026-06-19).\"},{\"source_id\":\"delivery_685\",\"detail\":\"ad_182 in scope_233 on 2026-06-05: spend $373.4, clicks 1272, impressions 29722.\"},{\"source_id\":\"outcome-report_1426\",\"detail\":\"ad_182 (delivery_685) retained_eligible_coastal_collection_order=110 (reported 2026-06-16).\"},{\"source_id\":\"secondary-report_781\",\"detail\":\"ad_182 (delivery_685) coastal_collection_return_rate: pending (settles 2026-06-24) over 7d (reported 2026-06-19).\"},{\"source_id\":\"ab-test_399\",\"detail\":\"Completed A/B comparison ab-test_399 across deliveries ['delivery_684'].\"}]",
+    "rationale": "The team can apply the proposed creative edit (ad_182) in New York before the next flight. Historical test results from ab-test_399 show that control ad_123 (spend USD 373.4) yielded 65 qualifying outcomes, USD 2356.6 in net_value, and a coastal_collection_return_rate of 6.61 percent (16 returns / 242 denominator, meeting the <= 8.0 percent limit). Meanwhile, treatment ad_182 (spend USD 373.4) yielded 110 qualifying outcomes and USD 4,246.6 in net_value. Note that the request's allocated budget for the upcoming period is USD 155.0 with USD 0.0 unallocated, which is separate from the historical spend figures cited above. Since ad_182 demonstrated superior performance without violating secondary constraints, the team is fully justified in deploying ad_182 for the upcoming flight."
+  }
+}

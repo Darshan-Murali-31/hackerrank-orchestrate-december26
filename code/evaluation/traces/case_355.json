@@ -1,0 +1,84 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 525
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_139",
+    "ad_187"
+  ],
+  "output_row": {
+    "case_id": "case_355",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_248\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_248\"},\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":276}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_248\"},\"spend_usd\":425.85,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":525}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_187\",\"element\":\"ad_copy\",\"reference\":\"ad_139\",\"proposed_change\":\"Incorporate the opening line verification prompt tested in ad_187 into alternative media variants to further optimize conversion efficiency.\",\"reason\":\"Ad_187 achieved a lower cost per first verified completed workflow of 3.55 USD compared to ad_139 at 6.55 USD, successfully reducing verification failure rate to 10.48% (numerator 55, denominator 525) below the 12.0% limit.\",\"source_id\":\"ab-test_355\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_355\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"start_ms\":2675,\"end_ms\":null,\"cta\":\"Download\"},\"treatment\":{\"ad_copy\":\"Verify the assigned workflow result before finishing the exercise.\\nTry the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\",\"media_path\":\"media/github/automate-release-notes-1123269653856922.mp4\",\"start_ms\":1075,\"end_ms\":null,\"cta\":\"Download\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"market\",\"channel\",\"delivery dates\"],\"finding\":\"The opening-line experiment (ab-test_355) successfully improved performance. Arm 02 (ad_187) achieved 120 qualifying outcomes with a primary cost_per_outcome of 3.55 USD and a workflow_verification_failure_rate of 10.48% (numerator 55, denominator 525, meets_limit: true), whereas Arm 01 (ad_139) incurred 65 qualifying outcomes at 6.55 USD with a workflow_verification_failure_rate of 10.87% (numerator 30, denominator 276, meets_limit: true).\",\"decision_rule\":\"Select ad variants achieving a cost_per_outcome below 4.00 USD and maintaining a workflow_verification_failure_rate <= 12.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_355\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit workflow_verification_failure_rate <= 12.0%, cutoff 2026-11-14.\"},{\"source_id\":\"scope_248\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, cap $130).\"},{\"source_id\":\"delivery_707\",\"detail\":\"ad_139 in scope_248 on 2026-10-24: spend $425.85, clicks 1000, impressions 32123.\"},{\"source_id\":\"outcome-report_1470\",\"detail\":\"ad_139 (delivery_707) first_verified_assigned_workflow_after_install=65 (reported 2026-10-28).\"},{\"source_id\":\"secondary-report_805\",\"detail\":\"ad_139 (delivery_707) workflow_verification_failure_rate: 30/276 over 3d (reported 2026-11-03).\"},{\"source_id\":\"delivery_708\",\"detail\":\"ad_187 in scope_248 on 2026-10-24: spend $255.5, clicks 954, impressions 19271.\"},{\"source_id\":\"delivery_709\",\"detail\":\"ad_187 in scope_248 on 2026-10-24: spend $170.35, clicks 726, impressions 12852.\"},{\"source_id\":\"outcome-report_1472\",\"detail\":\"ad_187 (delivery_708) first_verified_assigned_workflow_after_install=30 (reported 2026-10-28).\"},{\"source_id\":\"outcome-report_1474\",\"detail\":\"ad_187 (delivery_709) first_verified_assigned_workflow_after_install=90 (reported 2026-10-28).\"},{\"source_id\":\"secondary-report_806\",\"detail\":\"ad_187 (delivery_708) workflow_verification_failure_rate: 30/270 over 3d (reported 2026-11-03).\"},{\"source_id\":\"secondary-report_807\",\"detail\":\"ad_187 (delivery_709) workflow_verification_failure_rate: 25/255 over 3d (reported 2026-11-03).\"},{\"source_id\":\"ab-test_355\",\"detail\":\"Completed A/B comparison ab-test_355 across deliveries ['delivery_707'].\"}]",
+    "rationale": "For the Northeast GitHub exercise (scope_248), the reconstruction of the opening-line experiment (ab-test_355) confirms that the new opening line in ad_187 improves verified completion for this cohort. Specifically, ad_187 delivered 120 qualifying outcomes at a cost per outcome of 3.55 USD with a workflow verification failure rate of 10.48% (55 failures out of 525, meeting the <= 12.0% limit), compared to ad_139 which had a cost per outcome of 6.55 USD across 65 outcomes and a verification failure rate of 10.87% (30 failures out of 276). For the upcoming allocation, the requested budget of 130.0 USD is fully allocated to ad_187 (allocation_usd: 130.0, unallocated_budget_usd: 0.0), contrasting with historical spend_usd of 425.85 USD reported for both ad_139 and ad_187 in the deterministic decision metrics."
+  }
+}

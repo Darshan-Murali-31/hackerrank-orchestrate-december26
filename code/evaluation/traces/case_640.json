@@ -1,0 +1,81 @@
+{
+  "case_id": "case_640",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_189",
+        "scope": {
+          "scope_id": "scope_1458"
+        },
+        "spend_usd": 706.79,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 847
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_640",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":660}},{\"ad_variant_id\":\"ad_189\",\"scope\":{\"scope_id\":\"scope_1458\"},\"spend_usd\":706.79,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":77,\"denominator\":847}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_640\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Primary ad copy language from English to Telugu.\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"destination\",\"CTA label\",\"total arm spend\"],\"finding\":\"The Telugu version (ad_189) achieved a cost per completed first app order of USD 3.61 with 196 qualifying outcomes across a spend of USD 706.79, and a first_order_delivery_failure_rate of 9.09% (77 numerator, 847 denominator). In comparison, the English control version (ad_85) achieved a cost per completed first app order of USD 7.21 with 98 qualifying outcomes across a spend of USD 706.79, and a first_order_delivery_failure_rate of 9.09% (60 numerator, 660 denominator).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_640\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-20.\"},{\"source_id\":\"scope_1458\",\"detail\":\"Eligible scope Hyderabad (Instagram/instagram_feed, cap $120).\"},{\"source_id\":\"delivery_2476\",\"detail\":\"ad_85 in scope_1458 on 2026-10-11: spend $706.79, clicks 3619, impressions 103647.\"},{\"source_id\":\"outcome-report_5188\",\"detail\":\"ad_85 (delivery_2476) first_paid_delivered_eligible_app_order=98 (reported 2026-10-16).\"},{\"source_id\":\"secondary-report_2487\",\"detail\":\"ad_85 (delivery_2476) first_order_delivery_failure_rate: 60/660 over 3d (reported 2026-10-21).\"},{\"source_id\":\"delivery_2477\",\"detail\":\"ad_189 in scope_1458 on 2026-10-11: spend $706.79, clicks 3734, impressions 103647.\"},{\"source_id\":\"outcome-report_5190\",\"detail\":\"ad_189 (delivery_2477) first_paid_delivered_eligible_app_order=196 (reported 2026-10-16).\"},{\"source_id\":\"secondary-report_2488\",\"detail\":\"ad_189 (delivery_2477) first_order_delivery_failure_rate: 77/847 over 3d (reported 2026-10-21).\"},{\"source_id\":\"ab-test_640\",\"detail\":\"Completed A/B comparison ab-test_640 across deliveries ['delivery_2476'].\"}]",
+    "rationale": "Flipkart wanted to know whether the Telugu version earned better first-order results in Hyderabad. Based on the analyzed A/B test ab-test_640, the Telugu ad variant (ad_189) earned 196 qualifying outcomes at a cost per outcome of USD 3.61, while the English control (ad_85) earned 98 qualifying outcomes at a cost per outcome of USD 7.21, both with a historical spend of USD 706.79. Both variants met the secondary metric requirement with a first_order_delivery_failure_rate of 9.09% (meeting the <= 10.0% limit). Therefore, the next budget of USD 120.0 (with deterministic allocation_usd: 120 for ad_189 and unallocated_budget_usd: 0) should go entirely to the Telugu ad variant (ad_189) in scope_1458 (Hyderabad). The team can credit the primary ad copy translation from English to Telugu for doubling the qualifying outcomes and halving the cost per outcome."
+  }
+}

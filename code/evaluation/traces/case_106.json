@@ -1,0 +1,85 @@
+{
+  "case_id": "case_106",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 348
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 252
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_117",
+    "ad_118",
+    "ad_122"
+  ],
+  "output_row": {
+    "case_id": "case_106",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":29,\"denominator\":348}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":252}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"visual\",\"reference\":\"ad_122\",\"proposed_change\":\"Introduce a close-up product focus shot highlighting the physical form factor and open-ear fit of the JBL Soundgear Clips, similar to the reviewer-style framing observed in the peer ad where the speaker holds up the product directly to the camera.\",\"reason\":\"Borrowing the structural idea of a dedicated close-up product showcase can help emphasize the physical design and open-ear fit referenced in ad_117.\",\"source_id\":\"ad_122\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_106\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff 2026-07-18.\"},{\"source_id\":\"scope_1118\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"delivery_2011\",\"detail\":\"ad_117 in scope_1118 on 2026-07-07: spend $1003.99, clicks 1872, impressions 82589.\"},{\"source_id\":\"outcome-report_4225\",\"detail\":\"ad_117 (delivery_2011) retained_eligible_soundgear_clips_order=195 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_2074\",\"detail\":\"ad_117 (delivery_2011) eligible_soundgear_clips_return_rate: 29/348 over 7d (reported 2026-07-15).\"},{\"source_id\":\"delivery_2012\",\"detail\":\"ad_118 in scope_1118 on 2026-07-07: spend $1003.99, clicks 1252, impressions 60189.\"},{\"source_id\":\"outcome-report_4227\",\"detail\":\"ad_118 (delivery_2012) retained_eligible_soundgear_clips_order=143 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_2075\",\"detail\":\"ad_118 (delivery_2012) eligible_soundgear_clips_return_rate: 18/252 over 7d (reported 2026-07-16).\"},{\"source_id\":\"ad_122\",\"detail\":\"Ad ad_122 (peer): media=media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg.\"}]",
+    "rationale": "Yes. Goal: Both campaigns target cost-per-outcome performance for open-ear audio products. Audience: Both target earbud shoppers looking at product fit and clarity. Measurement window: Both evaluate performance within standard digital advertising reporting windows. Target metric: Cost per retained order and return rate. Regarding the request's budget, the requested campaign budget is USD 150.0 with deterministic allocations of USD 150.0 for ad_117 under scope_1118, leaving USD 0.0 unallocated, which is distinct from historical spend figures such as ad_117 historical spend of USD 1003.99 generating 195 qualifying outcomes with a primary cost_per_outcome of 5.15 USD and an eligible_soundgear_clips_return_rate of 8.33 percent (numerator 29, denominator 348), and ad_118 historical spend of USD 1003.99 generating 143 qualifying outcomes with a primary cost_per_outcome of 7.02 USD and an eligible_soundgear_clips_return_rate of 7.14 percent (numerator 18, denominator 252)."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 380
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_576",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1032\"},\"allocation_usd\":67}]",
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1031\"},\"spend_usd\":465.85,\"qualifying_outcomes\":95,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":400}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1032\"},\"spend_usd\":465.85,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":380}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_576\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff 2026-04-08.\"},{\"source_id\":\"scope_1031\",\"detail\":\"Eligible scope US Eastern (Fanout/composer_setup_prompt, cap $135).\"},{\"source_id\":\"scope_1032\",\"detail\":\"Eligible scope US Pacific (Fanout/composer_setup_prompt, cap $135).\"},{\"source_id\":\"delivery_1880\",\"detail\":\"ad_58 in scope_1031 on 2025-08-09: spend $465.85, clicks 959, impressions 31398.\"},{\"source_id\":\"outcome-report_3953\",\"detail\":\"ad_58 (delivery_1880) first_confirmed_two_channel_cross_post=95 (reported 2025-08-12).\"},{\"source_id\":\"secondary-report_1949\",\"detail\":\"ad_58 (delivery_1880) two_channel_publication_failure_rate: 35/400 over 3d (reported 2025-08-13).\"},{\"source_id\":\"ad-limit_453\",\"detail\":\"Ad limit for ad_58 in scope_1031: max_spend_usd=$0.0 (Updated operations approval for workspaces that can connect both assigned test channels. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1881\",\"detail\":\"ad_61 in scope_1032 on 2025-08-09: spend $465.85, clicks 860, impressions 41480.\"},{\"source_id\":\"outcome-report_3955\",\"detail\":\"ad_61 (delivery_1881) first_confirmed_two_channel_cross_post=65 (reported 2025-08-12).\"},{\"source_id\":\"secondary-report_1950\",\"detail\":\"ad_61 (delivery_1881) two_channel_publication_failure_rate: 35/380 over 3d (reported 2025-08-13).\"},{\"source_id\":\"ad-limit_455\",\"detail\":\"Ad limit for ad_61 in scope_1032: max_spend_usd=$67.0 (Approved local backup capacity.).\"}]",
+    "rationale": "For the requested budget of USD 135.0, deterministic allocations assign USD 67.0 to ad_variant_id ad_61 in scope_1032, leaving USD 68.0 as deterministic unallocated budget. Historical spend_usd in decision metrics is USD 465.85 for ad_58 and USD 465.85 for ad_61. Under ad-limit_453, scope_1031 has a max_spend_usd of USD 0.0 with remaining_capacity 0, while scope_1032 has an approved local backup capacity of USD 67.0 under ad-limit_455. Therefore, the additional spend we can actually use before the next operating cutoff is USD 67.0 for ad_61, while ad_58 cannot take additional spend due to zero remaining capacity."
+  }
+}

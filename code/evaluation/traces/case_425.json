@@ -1,0 +1,81 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 612
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_425",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.51,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":564}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1287\"},\"spend_usd\":951.36,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":612}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_425\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-10-18.\"},{\"source_id\":\"scope_1287\",\"detail\":\"Eligible scope Colorado (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2245\",\"detail\":\"ad_97 in scope_1287 on 2026-10-07: spend $951.36, clicks 1860, impressions 83664.\"},{\"source_id\":\"outcome-report_4718\",\"detail\":\"ad_97 (delivery_2245) fulfilled_first_app_order_from_new_install=168 (reported 2026-10-11).\"},{\"source_id\":\"secondary-report_2272\",\"detail\":\"ad_97 (delivery_2245) seven_day_uninstall_rate: 48/564 over 7d (reported 2026-10-14).\"},{\"source_id\":\"delivery_2246\",\"detail\":\"ad_98 in scope_1287 on 2026-10-07: spend $951.36, clicks 1259, impressions 58466.\"},{\"source_id\":\"outcome-report_4720\",\"detail\":\"ad_98 (delivery_2246) fulfilled_first_app_order_from_new_install=120 (reported 2026-10-11).\"},{\"source_id\":\"secondary-report_2273\",\"detail\":\"ad_98 (delivery_2246) seven_day_uninstall_rate: 48/612 over 7d (reported 2026-10-16).\"}]",
+    "rationale": "No. Comparing delivery_2248 against the current campaign reveals fundamental differences in goal, audience, and measurement window. Specifically, delivery_2248 targeted a different region and audience setup, meaning it does not serve as a usable benchmark for this client. For fulfilled first app orders, we must spend our allocation based on the deterministic allocation of USD 130.0 to ad_97 within scope_1287, which achieved a historical spend of USD 951.36 and 168 qualifying outcomes with a cost per outcome of USD 5.66 and a seven_day_uninstall_rate of 8.51 percent (numerator 48, denominator 564, meeting the <= 10.0 percent limit). By contrast, ad_98 achieved a spend of USD 951.36, 120 qualifying outcomes, a cost per outcome of USD 7.93, and a seven_day_uninstall_rate of 7.84 percent (numerator 48, denominator 612). Therefore, the USD 130.0 budget should be allocated entirely to ad_97."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 75.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 80
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 72.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75.0,
+          "meets_limit": false,
+          "numerator": 72,
+          "denominator": 100
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_389",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":75.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":80}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":72.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75.0,\"meets_limit\":false,\"numerator\":72,\"denominator\":100}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_389\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit target_company_share_of_booked_demos >= 75.0%, cutoff 2026-01-15.\"},{\"source_id\":\"scope_527\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $130).\"},{\"source_id\":\"delivery_1116\",\"detail\":\"ad_54 in scope_527 on 2026-01-01: spend $187.77, clicks 381, impressions 13352.\"},{\"source_id\":\"outcome-report_2327\",\"detail\":\"ad_54 (delivery_1116) attended_qualified_token_spend_demo=45 (reported 2026-01-11).\"},{\"source_id\":\"secondary-report_2509\",\"detail\":\"ad_54 (delivery_1116) target_company_share_of_booked_demos: 60/80 over 7d (reported 2026-01-14).\"},{\"source_id\":\"delivery_1117\",\"detail\":\"ad_55 in scope_527 on 2026-01-01: spend $187.77, clicks 402, impressions 15121.\"},{\"source_id\":\"outcome-report_2326\",\"detail\":\"ad_55 (delivery_1117) attended_qualified_token_spend_demo=57 (reported 2026-01-06).\"},{\"source_id\":\"secondary-report_2510\",\"detail\":\"ad_55 (delivery_1117) target_company_share_of_booked_demos: 72/100 over 7d (reported 2026-01-14).\"}]",
+    "rationale": "For the requested budget of 130.0 USD under scope_527 (Northeast Ramp), we examine the historical spend and performance metrics. Ad ad_54 achieved a cost per outcome of 4.17 USD across 45 qualifying outcomes with a spend of 187.77 USD, and its secondary metric target_company_share_of_booked_demos was exactly 75.0 percent (numerator 60, denominator 80), meeting the required limit of at least 75.0 percent. Ad ad_55 achieved a cost per outcome of 3.29 USD across 57 qualifying outcomes with a spend of 187.77 USD, but its secondary metric reached only 72.0 percent (numerator 72, denominator 100), failing to meet the required 75.0 percent threshold. Therefore, ad_54 is the only variant that satisfies the sales sign-off requirement of at least a 75 percent target company share in the booking sample. Consequently, ad_54 should receive the next budget allocation of 130.0 USD."
+  }
+}

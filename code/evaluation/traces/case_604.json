@@ -1,0 +1,81 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_604",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_643\"},\"spend_usd\":165.21,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":200}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"spend_usd\":165.21,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":225}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_604\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff 2026-05-21.\"},{\"source_id\":\"scope_643\",\"detail\":\"Eligible scope Parbhani (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"scope_644\",\"detail\":\"Eligible scope Nashik (Instagram/instagram_feed, no scope cap).\"},{\"source_id\":\"delivery_1295\",\"detail\":\"ad_72 in scope_643 on 2026-01-14: spend $165.21, clicks 625, impressions 32633.\"},{\"source_id\":\"outcome-report_2726\",\"detail\":\"ad_72 (delivery_1295) verified_eligible_in_store_purchase=30 (reported 2026-01-24).\"},{\"source_id\":\"secondary-report_1364\",\"detail\":\"ad_72 (delivery_1295) invalid_campaign_code_rate: 16/200 over 3d (reported 2026-01-18).\"},{\"source_id\":\"delivery_1296\",\"detail\":\"ad_71 in scope_644 on 2026-01-14: spend $165.21, clicks 976, impressions 28737.\"},{\"source_id\":\"outcome-report_2725\",\"detail\":\"ad_71 (delivery_1296) verified_eligible_in_store_purchase=42 (reported 2026-01-17).\"},{\"source_id\":\"secondary-report_1365\",\"detail\":\"ad_71 (delivery_1296) invalid_campaign_code_rate: 15/225 over 3d (reported 2026-01-19).\"}]",
+    "rationale": "The client asks why parlour directions taps and the final result disagree. The discrepancy arises because search interest and map directions taps reflect initial intent in a region (such as Parbhani under scope_643 with ad_72), whereas the final result is measured by verified in-store purchases confirmed via store receipts and campaign codes. For ad_72 in scope_643, spend was $165.21 with 30 qualifying outcomes, yielding a primary cost per outcome of $5.51 and an invalid campaign code rate of 8.0% (numerator 16, denominator 200), which meets the limit of <= 10.0%. For ad_71 in scope_644 (Nashik), spend was $165.21 with 42 qualifying outcomes, yielding a primary cost per outcome of $3.93 and an invalid campaign code rate of 6.67% (numerator 15, denominator 225), which also meets the limit of <= 10.0%. Where should the next $150 go? Based on the deterministic allocation for campaign_16, the next $150 of budget_usd should be allocated to ad_71 in scope_644, which achieved a superior cost per outcome of $3.93 compared to ad_72's $5.51. Note that the requested budget of $150.0 matches the deterministic allocation for ad_71, which is distinct from the historical spend_usd of $165.21."
+  }
+}

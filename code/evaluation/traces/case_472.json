@@ -1,0 +1,116 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 510
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "spend_usd": 588.16,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 903
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_50",
+    "ad_51"
+  ],
+  "output_row": {
+    "case_id": "case_472",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"allocation_usd\":35}]",
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_949\"},\"spend_usd\":553.6,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"net_value\",\"value\":2982.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":510}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_949\"},\"spend_usd\":553.6,\"qualifying_outcomes\":184,\"primary\":{\"name\":\"net_value\",\"value\":4230.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":660}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_950\"},\"spend_usd\":588.16,\"qualifying_outcomes\":112,\"primary\":{\"name\":\"net_value\",\"value\":2323.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":49,\"denominator\":903}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_472\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-17.\"},{\"source_id\":\"scope_949\",\"detail\":\"Eligible scope Northeast (Instagram/instagram_feed, cap $62).\"},{\"source_id\":\"scope_950\",\"detail\":\"Eligible scope Midwest (Instagram/instagram_feed, cap $35).\"},{\"source_id\":\"delivery_1766\",\"detail\":\"ad_50 in scope_949 on 2026-12-01: spend $553.6, clicks 1227, impressions 50573.\"},{\"source_id\":\"outcome-report_3711\",\"detail\":\"ad_50 (delivery_1766) retained_eligible_playset_order=136 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_1835\",\"detail\":\"ad_50 (delivery_1766) late_gift_delivery_rate: 30/510 over 3d (reported 2026-12-05).\"},{\"source_id\":\"ad-limit_368\",\"detail\":\"Ad limit for ad_50 in scope_949: max_spend_usd=$62.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1767\",\"detail\":\"ad_51 in scope_949 on 2026-12-01: spend $553.6, clicks 1605, impressions 45246.\"},{\"source_id\":\"outcome-report_3713\",\"detail\":\"ad_51 (delivery_1767) retained_eligible_playset_order=184 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_1836\",\"detail\":\"ad_51 (delivery_1767) late_gift_delivery_rate: 36/660 over 3d (reported 2026-12-04).\"},{\"source_id\":\"ad-limit_369\",\"detail\":\"Ad limit for ad_51 in scope_949: max_spend_usd=$62.0 (Placement approval for this variant and segment.).\"},{\"source_id\":\"delivery_1768\",\"detail\":\"ad_51 in scope_950 on 2026-12-01: spend $588.16, clicks 1953, impressions 45088.\"},{\"source_id\":\"outcome-report_3715\",\"detail\":\"ad_51 (delivery_1768) retained_eligible_playset_order=112 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_1837\",\"detail\":\"ad_51 (delivery_1768) late_gift_delivery_rate: 49/903 over 3d (reported 2026-12-05).\"}]",
+    "rationale": "The latest performance deck credits ad_51 for net contribution from retained eligible playsets. Specifically, ad_51 in scope_949 generated 184 qualifying outcomes with a primary net value of 4,230.40 USD and a late gift delivery rate of 5.45 percent (numerator 36, denominator 660, meeting the <= 8.0 percent limit), backed by a spend of 553.60 USD. In scope_950, ad_51 generated 112 qualifying outcomes with a primary net value of 2,323.84 USD and a late gift delivery rate of 5.43 percent (numerator 49, denominator 903, meeting the <= 8.0 percent limit), backed by a spend of 588.16 USD. By comparison, ad_50 in scope_949 generated 136 qualifying outcomes with a net value of 2,982.40 USD and a late gift delivery rate of 5.88 percent (numerator 30, denominator 510, meeting the <= 8.0 percent limit) with a spend of 553.60 USD. Therefore, the claim crediting ad_51 is confirmed. We should fund ad_51 using the available deterministic allocations: 62.00 USD in scope_949 and 35.00 USD in scope_950, totaling 97.00 USD out of the total request budget of 125.00 USD (leaving 28.00 USD unallocated budget)."
+  }
+}

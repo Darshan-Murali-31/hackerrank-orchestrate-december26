@@ -1,0 +1,81 @@
+{
+  "case_id": "case_569",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 260,
+        "primary": {
+          "name": "net_value",
+          "value": 3758.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 840
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 4278.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 806
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_569",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":260,\"primary\":{\"name\":\"net_value\",\"value\":3758.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.29,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":840}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1444\"},\"spend_usd\":921.05,\"qualifying_outcomes\":208,\"primary\":{\"name\":\"net_value\",\"value\":4278.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":806}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_569\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-16.\"},{\"source_id\":\"scope_1444\",\"detail\":\"Eligible scope Northeast (Instagram/instagram_feed, cap $125).\"},{\"source_id\":\"delivery_2454\",\"detail\":\"ad_50 in scope_1444 on 2026-12-03: spend $921.05, clicks 2457, impressions 81841.\"},{\"source_id\":\"outcome-report_5144\",\"detail\":\"ad_50 (delivery_2454) retained_eligible_playset_order=260 (reported 2026-12-10).\"},{\"source_id\":\"secondary-report_2465\",\"detail\":\"ad_50 (delivery_2454) late_gift_delivery_rate: 36/840 over 3d (reported 2026-12-07).\"},{\"source_id\":\"delivery_2455\",\"detail\":\"ad_51 in scope_1444 on 2026-12-03: spend $921.05, clicks 2496, impressions 80201.\"},{\"source_id\":\"outcome-report_5146\",\"detail\":\"ad_51 (delivery_2455) retained_eligible_playset_order=208 (reported 2026-12-10).\"},{\"source_id\":\"secondary-report_2466\",\"detail\":\"ad_51 (delivery_2455) late_gift_delivery_rate: 39/806 over 3d (reported 2026-12-06).\"}]",
+    "rationale": "For the additional $125 block for Barnes & Noble under campaign_11 and scope_1444, ad_51 should lead the allocation. Based on historical decision metrics, ad_50 generated $3,758.95 in net_value across 260 qualifying outcomes with a spend_usd of $921.05 and a late_gift_delivery_rate of 4.29 percent (36 numerator, 840 denominator, meeting the <= 8.0 percent limit). Meanwhile, ad_51 generated $4,278.95 in net_value across 208 qualifying outcomes with a spend_usd of $921.05 and a late_gift_delivery_rate of 4.84 percent (39 numerator, 806 denominator, also meeting the <= 8.0 percent limit). Using the signed contribution per qualifying unit as published on 2026-12-15 ($18 per unit for ad_50 and $25 for ad_51), ad_51 yields a higher per-unit contribution and superior net value ($4,278.95 vs $3,758.95), making it the optimal choice to maximize retained eligible units for the requested $125 budget allocation."
+  }
+}

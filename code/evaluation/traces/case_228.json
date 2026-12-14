@@ -1,0 +1,84 @@
+{
+  "case_id": "case_228",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 53,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 558
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 612
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_198",
+    "ad_199"
+  ],
+  "output_row": {
+    "case_id": "case_228",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":558}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1174\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":612}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_199\",\"element\":\"video_segment\",\"reference\":\"video-segment_551\",\"proposed_change\":\"In the rollout-ready creative ad_199, feature the populated weekly shift schedule view and interactive time-off approval widget (corresponding to timestamps 00:06-00:09, 7963-9991ms) earlier in the video sequence to leverage higher engagement rates.\",\"reason\":\"Video segment analysis demonstrates that segment 00:07-00:09 (7963-9991ms) achieved a cta_rate_pct of 0.82% with 112 cta_clicks, and segment 00:09-00:11 (9991-11500ms) achieved 0.84% cta_rate_pct with 90 cta_clicks, significantly outperforming initial prompt-only segments such as 00:00-00:01 (0-1663ms) which had a cta_rate_pct of only 0.30% with 39 cta_clicks.\",\"source_id\":\"video-segment_550\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_228\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":17299,\"end_ms\":null,\"cta\":\"Sign up\"},\"treatment\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":13099,\"end_ms\":null,\"cta\":\"Sign up\"},\"varied\":[\"video playback start timestamp and initial segment focus\"],\"held_fixed\":[\"eligible randomized audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer and destination\",\"ad copy\"],\"finding\":\"Arm_02 (ad_199) achieved a superior confirmed cost_per_outcome of 15.13 USD (spend_usd 801.90 with 53 qualifying outcomes) and a post_publish_verification_failure_rate of 6.45% (36 failures out of 558 denominator, meeting the <= 10.0% limit), compared to arm_01 (ad_198) which recorded a cost_per_outcome of 20.56 USD (spend_usd 801.90 with 39 qualifying outcomes) and a failure rate of 7.35% (45 failures out of 612 denominator).\",\"decision_rule\":\"Select ad_199 for live deployment as it meets all verification limits and delivers a lower cost per outcome.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\\\" media=media/lovable/tools-that-fit-15s-2671352843267916.mp4 [13099-Nonems] cta=\\\"Sign up\\\"\",\"Treatment: copy=\\\"Build the assigned starter workflow, check that it works, and verify the URL after you publish immediately.\\\" media=media/lovable/tools-that-fit-15s-2671352843267916.mp4 [13099-Nonems] cta=\\\"Sign up\\\"\"],\"control\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":13099,\"end_ms\":null,\"cta\":\"Sign up\"},\"treatment\":{\"ad_copy\":\"Build the assigned starter workflow, check that it works, and verify the URL after you publish immediately.\",\"media_path\":\"media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"start_ms\":13099,\"end_ms\":null,\"cta\":\"Sign up\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"placement\",\"audience\",\"destination\",\"CTA\"],\"decision_rule\":\"Deploy treatment if cost_per_outcome is <= 15.00 USD and post_publish_verification_failure_rate is <= 6.00% while keeping post_publish_verification_failure_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_228\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff 2026-02-06.\"},{\"source_id\":\"scope_1174\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $145).\"},{\"source_id\":\"delivery_2090\",\"detail\":\"ad_199 in scope_1174 on 2025-10-07: spend $801.9, clicks 1323, impressions 56951.\"},{\"source_id\":\"outcome-report_5232\",\"detail\":\"ad_199 (delivery_2090) verified_first_published_working_project=53 (reported 2026-02-06).\"},{\"source_id\":\"secondary-report_2140\",\"detail\":\"ad_199 (delivery_2090) post_publish_verification_failure_rate: 36/558 over 3d (reported 2025-10-10).\"},{\"source_id\":\"ad-limit_813\",\"detail\":\"Ad limit for ad_199 in scope_1174: max_spend_usd=$145.0 (Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_2091\",\"detail\":\"ad_198 in scope_1174 on 2025-10-07: spend $801.9, clicks 2256, impressions 75214.\"},{\"source_id\":\"outcome-report_5233\",\"detail\":\"ad_198 (delivery_2091) verified_first_published_working_project=39 (reported 2026-02-06).\"},{\"source_id\":\"secondary-report_2141\",\"detail\":\"ad_198 (delivery_2091) post_publish_verification_failure_rate: 45/612 over 3d (reported 2025-10-13).\"},{\"source_id\":\"ad-limit_814\",\"detail\":\"Ad limit for ad_198 in scope_1174: max_spend_usd=$145.0 (Signed trafficking handoff for both trial variants in this placement. For the workflow-results slot, viewers must see the populated weekly shift schedule. A window that shows only the prompt is insufficient. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_228\",\"detail\":\"Completed A/B comparison ab-test_228 across deliveries ['delivery_2091'].\"},{\"source_id\":\"video-segment_549\",\"detail\":\"Video segment 6300-7963ms (delivery_2091): 17299->13666 playbacks, 67 CTA clicks.\"},{\"source_id\":\"video-segment_550\",\"detail\":\"Video segment 7963-9991ms (delivery_2091): 13666->10725 playbacks, 112 CTA clicks.\"},{\"source_id\":\"video-segment_551\",\"detail\":\"Video segment 9991-11500ms (delivery_2091): 10725->9514 playbacks, 90 CTA clicks.\"},{\"source_id\":\"video-segment_552\",\"detail\":\"Video segment 0-1663ms (delivery_2090): 13099->10348 playbacks, 39 CTA clicks.\"},{\"source_id\":\"video-segment_553\",\"detail\":\"Video segment 1663-3691ms (delivery_2090): 10348->8121 playbacks, 66 CTA clicks.\"},{\"source_id\":\"video-segment_554\",\"detail\":\"Video segment 3691-5200ms (delivery_2090): 8121->7204 playbacks, 52 CTA clicks.\"}]",
+    "rationale": "For campaign_24, the request allocates a trial/campaign budget of 145.0 USD (deterministic_allocations of 145.0 USD for ad_199 under scope_1174, with deterministic_unallocated_budget_usd at 0.0 USD). This is distinct from historical spend_usd of 801.90 USD reported in deterministic_decision_metrics for ad_199. Based on the analyzed A/B test ab-test_228, ad_199 delivered 53 qualifying outcomes at a cost_per_outcome of 15.13 USD and a post_publish_verification_failure_rate of 6.45% (36 numerator, 558 denominator), which successfully meets the limit of <= 10.0%. In contrast, ad_198 incurred 801.90 USD in spend with 39 qualifying outcomes, resulting in a higher cost_per_outcome of 20.56 USD and a failure rate of 7.35% (45 numerator, 612 denominator). Therefore, ad_199 can go live today for the Northeast Lovable workspace allocation. Furthermore, video segment metrics indicate that later interactive schedule segments achieve higher cta_rate_pct (e.g., 0.82% for 7963-9991ms and 0.84% for 9991-11500ms) compared to initial prompt segments (0.30% for 0-1663ms), supporting the proposed creative edit to optimize initial engagement."
+  }
+}

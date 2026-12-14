@@ -1,0 +1,84 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 420
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_168",
+    "ad_75"
+  ],
+  "output_row": {
+    "case_id": "case_632",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":63,\"denominator\":378}},{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":420}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_168\",\"element\":\"ad_copy\",\"reference\":\"ad_168\",\"proposed_change\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive and see how it fits your workday.\\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.\",\"reason\":\"Building upon ad_168 which achieved a lower cost per attended eligible test drive of 4.44 USD compared to 9.61 USD for ad_75, adding specific workday utility wording can further increase engagement.\",\"source_id\":\"ad_168\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Adding the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.' in ad_168 improved performance, generating 104 qualifying outcomes at a cost per outcome of 4.44 USD compared to 48 qualifying outcomes and 9.61 USD per outcome for control ad_75.\",\"decision_rule\":\"Adopt the ad variant that achieves a lower cost per attended eligible test drive while meeting the dealer no-show rate limit of <= 18.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-25.\"},{\"source_id\":\"scope_194\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_feed, cap $155).\"},{\"source_id\":\"delivery_625\",\"detail\":\"ad_75 in scope_194 on 2025-08-01: spend $461.32, clicks 1313, impressions 32951.\"},{\"source_id\":\"outcome-report_1306\",\"detail\":\"ad_75 (delivery_625) attended_eligible_kangoo_e_tech_test_drive=48 (reported 2025-08-07).\"},{\"source_id\":\"secondary-report_718\",\"detail\":\"ad_75 (delivery_625) dealer_no_show_rate: 63/378 over 3d (reported 2025-08-11).\"},{\"source_id\":\"delivery_626\",\"detail\":\"ad_168 in scope_194 on 2025-08-01: spend $461.32, clicks 1411, impressions 32951.\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"ad_168 (delivery_626) attended_eligible_kangoo_e_tech_test_drive=104 (reported 2025-08-07).\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"ad_168 (delivery_626) dealer_no_show_rate: 72/420 over 3d (reported 2025-08-11).\"},{\"source_id\":\"ab-test_632\",\"detail\":\"Completed A/B comparison ab-test_632 across deliveries ['delivery_625'].\"},{\"source_id\":\"ad_168\",\"detail\":\"Ad ad_168 (campaign): media=media/renault/discover-kangoo-28046608111677272.jpg.\"}]",
+    "rationale": "Based on historical test findings from ab-test_632, control ad_75 achieved 48 qualifying outcomes with a spend of 461.32 USD, resulting in a cost per outcome of 9.61 USD and a dealer no-show rate of 16.67% (numerator 63, denominator 378). Treatment ad_168 achieved 104 qualifying outcomes with a spend of 461.32 USD, resulting in a lower cost per outcome of 4.44 USD and a dealer no-show rate of 17.14% (numerator 72, denominator 420), both meeting the <= 18.0% limit. For the current request, the allocated budget is 155.0 USD (with 0.0 USD unallocated) for ad_168."
+  }
+}

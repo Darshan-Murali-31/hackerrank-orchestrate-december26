@@ -1,0 +1,120 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        }
+      }
+    ],
+    "test_feasibility": {
+      "per_arm_usd": 24,
+      "setup_fee_usd": 0,
+      "estimated_cost_usd": 48,
+      "available_for_test_usd": 27,
+      "fits_budget": false,
+      "fits_deadline": null
+    }
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_91",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"allocation_usd\":83},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"allocation_usd\":64}]",
+    "unallocated_budget_usd": 27,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.43,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":53}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_314\"},\"spend_usd\":109.0,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":50}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_313\"},\"spend_usd\":109.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":14.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":false,\"numerator\":9,\"denominator\":61}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"ad_copy\",\"reference\":\"ad_61\",\"proposed_change\":\"Schedule a test post\\nOpen on the calendar\\nWorkspace review checklist\",\"reason\":\"ad_58 has a strong historical cost_per_outcome of 4.19 USD with a compliant failure rate of 9.43 percent, but expanding the text prompt slightly based on ad_61 components can improve clarity for new workspaces publishing across two channels.\",\"source_id\":\"ad_58\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Schedule a test post\\nOpen on the calendar\\\" media= cta=\\\"Schedule a test post\\\"\",\"Treatment: copy=\\\"Schedule a test post\\nOpen on the calendar\\nWorkspace review checklist\\\" media= cta=\\\"Schedule a test post\\\"\"],\"control\":{\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\",\"media_path\":\"\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Schedule a test post\"},\"treatment\":{\"ad_copy\":\"Schedule a test post\\nOpen on the calendar\\nWorkspace review checklist\",\"media_path\":\"\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Schedule a test post\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"platform\"],\"decision_rule\":\"Switch to Treatment if cost_per_outcome is <= 4.00 USD and two_channel_publication_failure_rate is <= 12.0 percent.\",\"comparison_id\":null,\"estimated_cost_usd\":48,\"available_for_test_usd\":27,\"fits_budget\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_91\",\"detail\":\"Budget $174, objective cost_per_outcome, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff 2026-04-07.\"},{\"source_id\":\"scope_313\",\"detail\":\"Eligible scope US Eastern (Fanout/workspace_prompt, cap $101).\"},{\"source_id\":\"scope_314\",\"detail\":\"Eligible scope US Pacific (Fanout/workspace_prompt, cap $64).\"},{\"source_id\":\"delivery_789\",\"detail\":\"ad_58 in scope_313 on 2026-03-27: spend $109.0, clicks 222, impressions 7945.\"},{\"source_id\":\"outcome-report_1577\",\"detail\":\"ad_58 (delivery_789) first_confirmed_two_channel_cross_post=26 (reported 2026-03-30).\"},{\"source_id\":\"secondary-report_858\",\"detail\":\"ad_58 (delivery_789) two_channel_publication_failure_rate: 5/53 over 3d (reported 2026-03-30).\"},{\"source_id\":\"ad-limit_49\",\"detail\":\"Ad limit for ad_58 in scope_313: max_spend_usd=$83.0 (Signed placement clearance for the current rollout.).\"},{\"source_id\":\"delivery_790\",\"detail\":\"ad_61 in scope_314 on 2026-03-27: spend $109.0, clicks 261, impressions 8355.\"},{\"source_id\":\"outcome-report_1579\",\"detail\":\"ad_61 (delivery_790) first_confirmed_two_channel_cross_post=20 (reported 2026-03-30).\"},{\"source_id\":\"secondary-report_859\",\"detail\":\"ad_61 (delivery_790) two_channel_publication_failure_rate: 5/50 over 3d (reported 2026-03-30).\"},{\"source_id\":\"delivery_791\",\"detail\":\"ad_61 in scope_313 on 2026-03-27: spend $109.0, clicks 300, impressions 8765.\"},{\"source_id\":\"outcome-report_1581\",\"detail\":\"ad_61 (delivery_791) first_confirmed_two_channel_cross_post=33 (reported 2026-03-30).\"},{\"source_id\":\"secondary-report_860\",\"detail\":\"ad_61 (delivery_791) two_channel_publication_failure_rate: 9/61 over 3d (reported 2026-03-30).\"},{\"source_id\":\"ad_58\",\"detail\":\"Ad ad_58 (campaign): media=.\"}]",
+    "rationale": "For case_91 under campaign_13, the requested request budget is 174.0 USD, consisting of deterministic allocations of 83.0 USD for ad_58 in scope_313 and 64.0 USD for ad_61 in scope_314, leaving a deterministic unallocated budget of 27.0 USD. Historical performance shows ad_58 achieved 26 qualifying outcomes at a spend of 109.0 USD with a cost per outcome of 4.19 USD and a failure rate of 9.43 percent (5 failures out of 53, meeting the limit of <= 12.0 percent). ad_61 achieved 20 qualifying outcomes at 109.0 USD spend with a cost per outcome of 5.45 USD and a failure rate of 10.0 percent in scope_314, and 33 qualifying outcomes at 109.0 USD spend with a cost per outcome of 3.30 USD but a non-compliant failure rate of 14.75 percent in scope_313. The estimated cost for a test arm is 48.0 USD (24.0 USD per arm), which exceeds the available unallocated budget of 27.0 USD, so the test cannot be fully funded under the current unallocated pool without reallocation. The review deadline is 2026-04-10, as of 2026-04-07."
+  }
+}

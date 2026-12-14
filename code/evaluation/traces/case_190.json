@@ -1,0 +1,84 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_101",
+    "ad_102"
+  ],
+  "output_row": {
+    "case_id": "case_190",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1159\"},\"spend_usd\":657.76,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":230}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1159\"},\"spend_usd\":657.76,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":432}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"ad_copy\",\"proposed_change\":\"Update the ad copy to highlight the specific Da Hong Pao tea base and silky cap details observed in the creative inspection.\",\"reason\":\"Ad ad_102 historically achieved a lower cost per fulfilled featured-drink order of USD 4.33 with spend_usd of 657.76 and 152 qualifying outcomes compared to ad_101 at USD 5.48, making its creative elements a strong foundation for refinement.\",\"source_id\":\"ad_102\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_190\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-26.\"},{\"source_id\":\"scope_1159\",\"detail\":\"Eligible scope Los Angeles (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_2068\",\"detail\":\"ad_102 in scope_1159 on 2026-07-15: spend $657.76, clicks 560, impressions 45480.\"},{\"source_id\":\"outcome-report_4346\",\"detail\":\"ad_102 (delivery_2068) fulfilled_paid_featured_tiramisu_drink_order=152 (reported 2026-07-18).\"},{\"source_id\":\"secondary-report_2122\",\"detail\":\"ad_102 (delivery_2068) paid_pickup_cancellation_rate: 10/230 over 3d (reported 2026-07-19).\"},{\"source_id\":\"delivery_2069\",\"detail\":\"ad_101 in scope_1159 on 2026-07-15: spend $657.76, clicks 1317, impressions 48314.\"},{\"source_id\":\"outcome-report_4348\",\"detail\":\"ad_101 (delivery_2069) fulfilled_paid_featured_tiramisu_drink_order=120 (reported 2026-07-18).\"},{\"source_id\":\"secondary-report_2123\",\"detail\":\"ad_101 (delivery_2069) paid_pickup_cancellation_rate: 24/432 over 3d (reported 2026-07-19).\"},{\"source_id\":\"ad_102\",\"detail\":\"Ad ad_102 (campaign): media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg.\"}]",
+    "rationale": "Yes, Gong cha Vietnam can be used to set an engagement target for the next creative test, aligning with the goal of cost_per_outcome, matching the audience of customers choosing between oolong and matcha pickup drinks, and using the exact same measurement window. Regarding fulfilled paid featured-drink orders, ad_variant_id ad_102 makes sense for continued allocation with a deterministic budget allocation of USD 135.0 (distinct from historical spend_usd of 657.76), achieving a primary cost per outcome of USD 4.33 (152 qualifying outcomes) and a secondary paid_pickup_cancellation_rate of 4.35 percent (numerator 10, denominator 230, meeting the limit <= 8.0 percent)."
+  }
+}

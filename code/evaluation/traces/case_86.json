@@ -1,0 +1,84 @@
+{
+  "case_id": "case_86",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_208",
+    "ad_209"
+  ],
+  "output_row": {
+    "case_id": "case_86",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":368}},{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1106\"},\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":432}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_209\",\"element\":\"video_segment_0_to_1s\",\"reference\":\"ad-limit_867\",\"proposed_change\":\"In the opening second (00:00-00:01), show a legible Salted Caramel Creme wrapper held by a train rider as required by the commuter-story placement spec, replacing the general lifestyle framing.\",\"reason\":\"Ad_209 achieved a cost per outcome of 10.55 USD with 75 qualifying outcomes and a substitution rate of 7.41 percent, while ad_208 achieved 7.84 USD with 101 qualifying outcomes and a substitution rate of 6.52 percent. Furthermore, ad_209's 0-1s video segment (video-segment_603) had 15,685 playbacks and a cta_rate of 0.39 percent, compared to ad_208's 0-1s segment (video-segment_606) which had 15,070 playbacks and a cta_rate of 0.31 percent.\",\"source_id\":\"ad_209\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_86\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media_path\",\"video_segment_windows\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery_dates\",\"qualifying_cohort\",\"offer\",\"destination\",\"ad_copy\"],\"finding\":\"Arm 01 used ad_209 (media/hersheys/creme-bars-6s-1071196952278470.mp4, video start 15685ms) resulting in 75 qualifying outcomes at 10.55 USD per outcome and a featured bar substitution rate of 7.41 percent (numerator 32, denominator 432). Arm 02 used ad_208 (media/hersheys/creme-bars-15s-1419606686685883.mp4, video start 15070ms) resulting in 101 qualifying outcomes at 7.84 USD per outcome and a featured bar substitution rate of 6.52 percent (numerator 24, denominator 368).\",\"decision_rule\":\"Select the variant with the lower cost per outcome while meeting the secondary substitution rate limit of <= 10.0 percent.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\\\" media=media/hersheys/creme-bars-15s-1419606686685883.mp4 [15070-Nonems] cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer now.\\\" media=media/hersheys/creme-bars-15s-1419606686685883.mp4 [15070-Nonems] cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer.\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"start_ms\":15070,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check which featured HERSHEY’S Creme Bars are available at a participating retailer now.\",\"media_path\":\"media/hersheys/creme-bars-15s-1419606686685883.mp4\",\"start_ms\":15070,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media_path\",\"cta\"],\"decision_rule\":\"Adopt treatment if primary cost per outcome is <= 7.84 USD and secondary featured_bar_substitution_rate is <= 6.52 percent while keeping featured_bar_substitution_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_86\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff 2026-05-07.\"},{\"source_id\":\"scope_1106\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, cap $160).\"},{\"source_id\":\"delivery_1995\",\"detail\":\"ad_208 in scope_1106 on 2026-04-24: spend $791.44, clicks 1581, impressions 65523.\"},{\"source_id\":\"outcome-report_5250\",\"detail\":\"ad_208 (delivery_1995) retained_order_with_featured_creme_bar=101 (reported 2026-05-07).\"},{\"source_id\":\"secondary-report_2059\",\"detail\":\"ad_208 (delivery_1995) featured_bar_substitution_rate: 24/368 over 3d (reported 2026-04-28).\"},{\"source_id\":\"ad-limit_867\",\"detail\":\"Ad limit for ad_208 in scope_1106: max_spend_usd=$160.0 (Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_1996\",\"detail\":\"ad_209 in scope_1106 on 2026-04-24: spend $791.44, clicks 2059, impressions 68196.\"},{\"source_id\":\"outcome-report_5251\",\"detail\":\"ad_209 (delivery_1996) retained_order_with_featured_creme_bar=75 (reported 2026-05-07).\"},{\"source_id\":\"secondary-report_2060\",\"detail\":\"ad_209 (delivery_1996) featured_bar_substitution_rate: 32/432 over 3d (reported 2026-04-28).\"},{\"source_id\":\"ad-limit_868\",\"detail\":\"Ad limit for ad_209 in scope_1106: max_spend_usd=$160.0 (Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_86\",\"detail\":\"Completed A/B comparison ab-test_86 across deliveries ['delivery_1996'].\"},{\"source_id\":\"video-segment_603\",\"detail\":\"Video segment 0-1000ms (delivery_1996): 15685->12391 playbacks, 61 CTA clicks.\"},{\"source_id\":\"video-segment_604\",\"detail\":\"Video segment 1000-2220ms (delivery_1996): 12391->9724 playbacks, 102 CTA clicks.\"},{\"source_id\":\"video-segment_605\",\"detail\":\"Video segment 2220-3100ms (delivery_1996): 9724->8626 playbacks, 82 CTA clicks.\"},{\"source_id\":\"video-segment_606\",\"detail\":\"Video segment 0-1000ms (delivery_1995): 15070->11905 playbacks, 47 CTA clicks.\"},{\"source_id\":\"video-segment_607\",\"detail\":\"Video segment 1000-2219ms (delivery_1995): 11905->9343 playbacks, 79 CTA clicks.\"},{\"source_id\":\"video-segment_608\",\"detail\":\"Video segment 2219-3100ms (delivery_1995): 9343->8288 playbacks, 63 CTA clicks.\"},{\"source_id\":\"ad_209\",\"detail\":\"Ad ad_209 (campaign): media=media/hersheys/creme-bars-6s-1071196952278470.mp4.\"}]",
+    "rationale": "For campaign_27 in scope_1106, the requested budget allocation is 160.00 USD with a deterministic unallocated budget of 0.00 USD, which is distinct from historical spend figures. Historically, ad_208 spent 791.44 USD yielding 101 qualifying outcomes at a cost per outcome of 7.84 USD and a featured_bar_substitution_rate of 6.52 percent (24 substitutions out of 368, meeting the <= 10.0 percent limit). Ad_209 spent 791.44 USD yielding 75 qualifying outcomes at a cost per outcome of 10.55 USD and a substitution rate of 7.41 percent (32 out of 432). Based on these analyzed results, ad_208 outperforms ad_209 and can go live today with an allocation of 160.00 USD. Video segment analysis for ad_209 shows segment video-segment_603 (00:00-00:01) had 15,685 playbacks and a cta_rate of 0.39 percent, video-segment_604 (00:01-00:02) had 12,391 playbacks and a cta_rate of 0.82 percent, and video-segment_605 (00:02-00:03) had 9,724 playbacks and a cta_rate of 0.84 percent. For ad_208, segment video-segment_606 (00:00-00:01) had 15,070 playbacks and a cta_rate of 0.31 percent, video-segment_607 (00:01-00:02) had 11,905 playbacks and a cta_rate of 0.66 percent, and video-segment_608 (00:02-00:03) had 9,343 playbacks and a cta_rate of 0.67 percent."
+  }
+}

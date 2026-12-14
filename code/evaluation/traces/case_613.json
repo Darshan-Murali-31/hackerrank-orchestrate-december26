@@ -1,0 +1,84 @@
+{
+  "case_id": "case_613",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 77,
+          "denominator": 875
+        }
+      },
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 896
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_113",
+    "ad_180"
+  ],
+  "output_row": {
+    "case_id": "case_613",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":77,\"denominator\":875}},{\"ad_variant_id\":\"ad_180\",\"scope\":{\"scope_id\":\"scope_225\"},\"spend_usd\":783.37,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":84,\"denominator\":896}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_180\",\"element\":\"ad_copy\",\"reference\":\"ad_180\",\"proposed_change\":\"Run the required workflow before publishing your first project.\\nReady to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.\",\"reason\":\"Ad_180 achieved a lower cost per verified first published project of 4.48 USD compared to ad_113's 10.17 USD, while maintaining a post publish verification failure rate of 9.38 percent which is within the 10.0 percent limit.\",\"source_id\":\"ad_180\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_613\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\",\"cta\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Arm B (ad_180) achieved 175 qualifying outcomes at a cost per outcome of 4.48 USD and a post_publish_verification_failure_rate of 9.38 percent (84 numerators out of 896 denominators). Arm A (ad_113) achieved 77 qualifying outcomes at a cost per outcome of 10.17 USD and a post_publish_verification_failure_rate of 8.80 percent (77 numerators out of 875 denominators).\",\"decision_rule\":\"Select the ad variant that achieves the lowest cost per verified first published project while keeping the post_publish_verification_failure_rate at or below 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_613\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff 2026-02-07.\"},{\"source_id\":\"scope_225\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, cap $145).\"},{\"source_id\":\"delivery_672\",\"detail\":\"ad_113 in scope_225 on 2025-12-11: spend $783.37, clicks 2918, impressions 86718.\"},{\"source_id\":\"outcome-report_1400\",\"detail\":\"ad_113 (delivery_672) verified_first_published_working_project=77 (reported 2025-12-15).\"},{\"source_id\":\"secondary-report_767\",\"detail\":\"ad_113 (delivery_672) post_publish_verification_failure_rate: 77/875 over 3d (reported 2025-12-21).\"},{\"source_id\":\"delivery_673\",\"detail\":\"ad_180 in scope_225 on 2025-12-11: spend $783.37, clicks 3817, impressions 86718.\"},{\"source_id\":\"outcome-report_1402\",\"detail\":\"ad_180 (delivery_673) verified_first_published_working_project=175 (reported 2025-12-15).\"},{\"source_id\":\"secondary-report_768\",\"detail\":\"ad_180 (delivery_673) post_publish_verification_failure_rate: 84/896 over 3d (reported 2025-12-21).\"},{\"source_id\":\"ab-test_613\",\"detail\":\"Completed A/B comparison ab-test_613 across deliveries ['delivery_672'].\"},{\"source_id\":\"ad_180\",\"detail\":\"Ad ad_180 (campaign): media=media/lovable/tools-that-fit-15s-2671352843267916.mp4.\"}]",
+    "rationale": "For campaign_24 under case_613, the requested budget allocation for ad_180 is 145.0 USD (with deterministic_unallocated_budget_usd at 0 USD), which is distinct from its historical spend_usd of 783.37 USD. Historical performance shows ad_180 generated 175 qualifying outcomes at a cost of 4.48 USD per outcome with a 9.38 percent post_publish_verification_failure_rate (numerator 84, denominator 896), meeting the <=10.0 percent limit. In comparison, ad_113 generated 77 qualifying outcomes at a cost of 10.17 USD per outcome with an 8.80 percent failure rate (numerator 77, denominator 875). A/B test ab-test_613 confirms that adding the opening copy line and setting the CTA to 'Learn More' in ad_180 successfully improved performance."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_311",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 151
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_486"
+        },
+        "spend_usd": 104.7,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 86
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_311",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"allocation_usd\":60}]",
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.28,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":11,\"denominator\":151}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":86}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_311\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff 2026-08-25.\"},{\"source_id\":\"scope_486\",\"detail\":\"Eligible scope Texas (LinkedIn/linkedin_feed, cap $120).\"},{\"source_id\":\"delivery_1054\",\"detail\":\"ad_131 in scope_486 on 2026-08-14: spend $104.7, clicks 187, impressions 6677.\"},{\"source_id\":\"outcome-report_2183\",\"detail\":\"ad_131 (delivery_1054) verified_first_sandbox_campaign_published=None (reported 2026-08-22).\"},{\"source_id\":\"secondary-report_1123\",\"detail\":\"ad_131 (delivery_1054) first_sandbox_publish_failure_rate: 11/151 over 3d (reported 2026-08-19).\"},{\"source_id\":\"delivery_1055\",\"detail\":\"ad_132 in scope_486 on 2026-08-14: spend $104.7, clicks 293, impressions 8023.\"},{\"source_id\":\"outcome-report_2182\",\"detail\":\"ad_132 (delivery_1055) verified_first_sandbox_campaign_published=10 (reported 2026-08-18).\"},{\"source_id\":\"secondary-report_1124\",\"detail\":\"ad_132 (delivery_1055) first_sandbox_publish_failure_rate: 7/86 over 3d (reported 2026-08-21).\"},{\"source_id\":\"ad-limit_102\",\"detail\":\"Ad limit for ad_132 in scope_486: max_spend_usd=$60.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "We cannot commit the requested $120.00 budget today. The request asks for $120.00, but the deterministic allocation for today's remaining budget is $60.00 for ad_132 under scope_486, with deterministic_unallocated_budget_usd at $60.00. Historical spend for ad_131 is $104.70 with a pending qualifying outcome and a confirmed first_sandbox_publish_failure_rate of 7.28% (numerator 11, denominator 151). Historical spend for ad_132 is $104.70 with 10 qualifying outcomes, a confirmed cost_per_outcome of $10.47 USD, and a confirmed first_sandbox_publish_failure_rate of 8.14% (numerator 7, denominator 86), which meets the <= 10.0% secondary limit. Ad ad_132 has reached its max_spend_usd limit of $60.00 on scope_486 according to ad-limit_102."
+  }
+}

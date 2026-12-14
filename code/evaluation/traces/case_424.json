@@ -1,0 +1,84 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 396
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_157",
+    "ad_46"
+  ],
+  "output_row": {
+    "case_id": "case_424",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_157\",\"scope\":{\"scope_id\":\"scope_165\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_165\"},\"spend_usd\":544.24,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":336}},{\"ad_variant_id\":\"ad_157\",\"scope\":{\"scope_id\":\"scope_165\"},\"spend_usd\":544.24,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.07,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":396}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_157\",\"element\":\"ad_copy\",\"reference\":\"ad_46\",\"proposed_change\":\"Incorporate the opening line \\\"Start here if you are planning AI factory infrastructure.\\\\n\\\" to the existing ad copy across eligible audience segments to drive higher unique confirmed AI factory guide downloads.\",\"reason\":\"Ad ad_157 achieved 108 qualifying outcomes at a cost per outcome of USD 5.04 and a failed guide delivery rate of 7.07% (numerator 28, denominator 396), outperforming control ad_46 which generated 52 qualifying outcomes at a cost per outcome of USD 10.47 and a failed guide delivery rate of 7.14% (numerator 24, denominator 336). Both ads share a spend of USD 544.24.\",\"source_id\":\"ad_157\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_424\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn more\"},\"treatment\":{\"ad_copy\":\"Start here if you are planning AI factory infrastructure.\\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.\",\"media_path\":\"media/nvidia/ai-factory-build-1713723466935127.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn more\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_157) with the opening line added produced 108 qualifying outcomes with a cost per outcome of USD 5.04 and failed guide delivery rate of 7.07% (numerator 28, denominator 396) on USD 544.24 spend, compared to Arm A (ad_46) which produced 52 qualifying outcomes with a cost per outcome of USD 10.47 and failed guide delivery rate of 7.14% (numerator 24, denominator 336) on USD 544.24 spend.\",\"decision_rule\":\"Isolate the added opening line in ad copy as the single element driving the improvement in unique confirmed AI factory guide downloads.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_424\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-08-22.\"},{\"source_id\":\"scope_165\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_581\",\"detail\":\"ad_46 in scope_165 on 2026-03-28: spend $544.24, clicks 1739, impressions 40478.\"},{\"source_id\":\"outcome-report_1218\",\"detail\":\"ad_46 (delivery_581) unique_confirmed_ai_factory_guide_download=52 (reported 2026-03-31).\"},{\"source_id\":\"secondary-report_672\",\"detail\":\"ad_46 (delivery_581) failed_guide_delivery_rate: 24/336 over 3d (reported 2026-04-07).\"},{\"source_id\":\"delivery_582\",\"detail\":\"ad_157 in scope_165 on 2026-03-28: spend $544.24, clicks 1853, impressions 40478.\"},{\"source_id\":\"outcome-report_1220\",\"detail\":\"ad_157 (delivery_582) unique_confirmed_ai_factory_guide_download=108 (reported 2026-03-31).\"},{\"source_id\":\"secondary-report_673\",\"detail\":\"ad_157 (delivery_582) failed_guide_delivery_rate: 28/396 over 3d (reported 2026-04-07).\"},{\"source_id\":\"ab-test_424\",\"detail\":\"Completed A/B comparison ab-test_424 across deliveries ['delivery_581'].\"},{\"source_id\":\"ad_157\",\"detail\":\"Ad ad_157 (campaign): media=media/nvidia/ai-factory-build-1713723466935127.jpg.\"}]",
+    "rationale": "For campaign_10 under case_424, the request's budget allocation for scope_165 is USD 120.0 with USD 0.0 unallocated budget out of a total testing allowance of USD 400 and total budget of USD 800. Historical decision metrics show ad_46 (control) had a spend of USD 544.24, 52 qualifying outcomes, a cost per outcome of USD 10.47, and a failed guide delivery rate of 7.14% (numerator 24, denominator 336). Treatment ad_157 had a spend of USD 544.24, 108 qualifying outcomes, a cost per outcome of USD 5.04, and a failed guide delivery rate of 7.07% (numerator 28, denominator 396). Both ads met the secondary metric requirement of a failed guide delivery rate <= 8.0%."
+  }
+}

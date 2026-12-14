@@ -1,0 +1,84 @@
+{
+  "case_id": "case_302",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 590
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 721
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_117",
+    "ad_181"
+  ],
+  "output_row": {
+    "case_id": "case_302",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_229\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_229\"},\"spend_usd\":896.07,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":9.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":590}},{\"ad_variant_id\":\"ad_181\",\"scope\":{\"scope_id\":\"scope_229\"},\"spend_usd\":896.07,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":null,\"numerator\":null,\"denominator\":721}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_181\",\"element\":\"ad_copy\",\"reference\":\"ad_181\",\"proposed_change\":\"Update ad copy to test a new hook while retaining the core messaging of ad_181.\",\"reason\":\"Ad_181 achieved 147 qualifying outcomes at a cost per outcome of 6.10 USD compared to ad_117 which achieved 84 qualifying outcomes at 10.67 USD.\",\"source_id\":\"ad_181\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_302\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Ad_117 (control) spent 896.07 USD, generating 84 qualifying outcomes at a cost per outcome of 10.67 USD, with an eligible Soundgear Clips return rate of 9.32 percent across 55 returns out of 590 orders. Ad_181 (treatment) spent 896.07 USD, generating 147 qualifying outcomes at a cost per outcome of 6.10 USD, with an eligible Soundgear Clips return rate pending.\",\"decision_rule\":\"Apply the proposed creative edit in California as ad_181 demonstrated a lower cost per outcome of 6.10 USD versus 10.67 USD for ad_117.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_302\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff 2026-07-17.\"},{\"source_id\":\"scope_229\",\"detail\":\"Eligible scope California (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"delivery_678\",\"detail\":\"ad_117 in scope_229 on 2026-07-03: spend $896.07, clicks 2058, impressions 45805.\"},{\"source_id\":\"outcome-report_1412\",\"detail\":\"ad_117 (delivery_678) retained_eligible_soundgear_clips_order=84 (reported 2026-07-13).\"},{\"source_id\":\"secondary-report_773\",\"detail\":\"ad_117 (delivery_678) eligible_soundgear_clips_return_rate: 55/590 over 7d (reported 2026-07-16).\"},{\"source_id\":\"delivery_679\",\"detail\":\"ad_181 in scope_229 on 2026-07-03: spend $896.07, clicks 2503, impressions 45805.\"},{\"source_id\":\"outcome-report_1414\",\"detail\":\"ad_181 (delivery_679) retained_eligible_soundgear_clips_order=147 (reported 2026-07-13).\"},{\"source_id\":\"secondary-report_774\",\"detail\":\"ad_181 (delivery_679) eligible_soundgear_clips_return_rate: pending (settles 2026-07-21) over 7d (reported 2026-07-16).\"},{\"source_id\":\"ab-test_302\",\"detail\":\"Completed A/B comparison ab-test_302 across deliveries ['delivery_678'].\"},{\"source_id\":\"ad_181\",\"detail\":\"Ad ad_181 (campaign): media=media/jbl/soundgear-sisters-getaway-1148597707925628.mp4.\"}]",
+    "rationale": "Reviewing the A/B report for retained Soundgear Clips orders, the team can apply the proposed creative edit in California before the next flight. The request budget is 150.00 USD allocation (with an unallocated budget of 0.00 USD), which is distinct from historical spend of 896.07 USD for ad_117 and 896.07 USD for ad_181. Ad_117 yielded 84 qualifying outcomes at 10.67 USD per outcome with a 9.32 percent return rate (55 returns out of 590 orders), meeting the <=10.0 percent limit. Ad_181 yielded 147 qualifying outcomes at 6.10 USD per outcome. Therefore, the team can use the creative edit."
+  }
+}

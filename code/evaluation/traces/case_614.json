@@ -1,0 +1,88 @@
+{
+  "case_id": "case_614",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "allocation_usd": 116
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "allocation_usd": 19
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 352
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_614",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":116},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":19}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":480}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":352}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"video_length\",\"reference\":\"video-segment_465\",\"proposed_change\":\"Trim ad_21 to focus on the highest-performing segment from 3300 ms to 4800 ms which achieved a cta_rate_pct of 1.47 percent.\",\"reason\":\"Segment video-segment_465 delivered a superior cta_rate_pct of 1.47 percent compared to earlier segments, ensuring efficient delivery under the 135.0 USD budget.\",\"source_id\":\"video-segment_465\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_614\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-11.\"},{\"source_id\":\"scope_1373\",\"detail\":\"Eligible scope Greater London (Instagram/instagram_reels, cap $135).\"},{\"source_id\":\"delivery_2363\",\"detail\":\"ad_21 in scope_1373 on 2026-11-23: spend $770.24, clicks 1673, impressions 63289.\"},{\"source_id\":\"outcome-report_4962\",\"detail\":\"ad_21 (delivery_2363) confirmed_eligible_gift_claim=144 (reported 2026-11-26).\"},{\"source_id\":\"secondary-report_2374\",\"detail\":\"ad_21 (delivery_2363) rejected_eligible_area_claim_rate: 24/480 over 3d (reported 2026-11-28).\"},{\"source_id\":\"ad-limit_680\",\"detail\":\"Ad limit for ad_21 in scope_1373: max_spend_usd=$116.0 (Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.).\"},{\"source_id\":\"delivery_2364\",\"detail\":\"ad_23 in scope_1373 on 2026-11-23: spend $770.24, clicks 1883, impressions 67849.\"},{\"source_id\":\"outcome-report_4964\",\"detail\":\"ad_23 (delivery_2364) confirmed_eligible_gift_claim=144 (reported 2026-11-26).\"},{\"source_id\":\"secondary-report_2375\",\"detail\":\"ad_23 (delivery_2364) rejected_eligible_area_claim_rate: 16/352 over 3d (reported 2026-11-29).\"},{\"source_id\":\"ad-limit_683\",\"detail\":\"Ad limit for ad_23 in scope_1373: max_spend_usd=$135.0 (Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking.).\"},{\"source_id\":\"video-segment_463\",\"detail\":\"Video segment 0-1500ms (delivery_2363): 18648->16305 playbacks, 91 CTA clicks.\"},{\"source_id\":\"video-segment_464\",\"detail\":\"Video segment 1500-3300ms (delivery_2363): 16305->14948 playbacks, 69 CTA clicks.\"},{\"source_id\":\"video-segment_465\",\"detail\":\"Video segment 3300-4800ms (delivery_2363): 14948->13698 playbacks, 220 CTA clicks.\"},{\"source_id\":\"video-segment_466\",\"detail\":\"Video segment 0-1200ms (delivery_2364): 12248->10404 playbacks, 128 CTA clicks.\"},{\"source_id\":\"video-segment_467\",\"detail\":\"Video segment 1200-4000ms (delivery_2364): 10404->8477 playbacks, 152 CTA clicks.\"},{\"source_id\":\"video-segment_500\",\"detail\":\"Video segment 4800-6059ms (delivery_2363): 13698->12508 playbacks, 121 CTA clicks.\"},{\"source_id\":\"video-segment_501\",\"detail\":\"Video segment 4000-10005ms (delivery_2364): 8477->5341 playbacks, 288 CTA clicks.\"}]",
+    "rationale": "For case_614 and campaign_04 in scope_1373 (Greater London), the requested budget_usd is 135.0 USD, with deterministic allocations of 116 USD for ad_21 and 19 USD for ad_23. This is distinct from historical spend_usd of 770.24 USD for ad_21 and 770.24 USD for ad_23 reported in deterministic_decision_metrics. Both ad variants achieved an identical primary cost_per_outcome of 5.35 USD with 144 qualifying outcomes. However, ad_21 recorded a secondary rejected_eligible_area_claim_rate of 5.0 percent (numerator 24, denominator 480, meeting the <= 8.0 percent limit), while ad_23 recorded 4.55 percent (numerator 16, denominator 352, meeting the <= 8.0 percent limit). Ad limits such as ad-limit_680 confirm talent window and postal service sign visibility requirements for ad_21."
+  }
+}

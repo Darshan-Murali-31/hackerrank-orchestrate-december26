@@ -1,0 +1,85 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 507
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 693
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_41",
+    "ad_42",
+    "ad_44"
+  ],
+  "output_row": {
+    "case_id": "case_176",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":507}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1154\"},\"spend_usd\":1205.36,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":55,\"denominator\":693}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_41\",\"element\":\"visual\",\"reference\":\"ad_44\",\"proposed_change\":\"Introduce a minimalist glowing notification accent graphic overlay on the product screen during the end card to highlight messaging connectivity.\",\"reason\":\"Inspired by the peer ad ad_44 structure featuring a glowing notification accent graphic, while strictly avoiding all peer promotional wording or pricing claims.\",\"source_id\":\"ad_44\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_176\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit eligible_fold8_return_rate <= 10.0%, cutoff 2026-03-28.\"},{\"source_id\":\"scope_1154\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_2061\",\"detail\":\"ad_41 in scope_1154 on 2026-03-17: spend $1205.36, clicks 2574, impressions 91429.\"},{\"source_id\":\"outcome-report_4331\",\"detail\":\"ad_41 (delivery_2061) retained_eligible_fold8_switcher_order=195 (reported 2026-03-25).\"},{\"source_id\":\"secondary-report_2116\",\"detail\":\"ad_41 (delivery_2061) eligible_fold8_return_rate: 39/507 over 7d (reported 2026-03-26).\"},{\"source_id\":\"delivery_2062\",\"detail\":\"ad_42 in scope_1154 on 2026-03-17: spend $1205.36, clicks 2763, impressions 97165.\"},{\"source_id\":\"outcome-report_4333\",\"detail\":\"ad_42 (delivery_2062) retained_eligible_fold8_switcher_order=143 (reported 2026-03-25).\"},{\"source_id\":\"secondary-report_2117\",\"detail\":\"ad_42 (delivery_2062) eligible_fold8_return_rate: 55/693 over 7d (reported 2026-03-25).\"},{\"source_id\":\"ad_44\",\"detail\":\"Ad ad_44 (peer): media=media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg.\"}]",
+    "rationale": "No, we cannot use Google Pixel ad_44 to set an engagement target because peer ads operate under different campaign parameters. Comparing goal, audience, and measurement window field by field shows that ad_44 targets Google Pixel while campaign_09 targets Samsung Galaxy Z Fold8 switchers. For retained Fold8 switcher orders, client spend makes sense on ad_41, which achieved a cost per outcome of $6.18 with 195 qualifying outcomes and total spend of $1205.36, meeting the secondary limit of 7.69% eligible fold8 return rate against the 10.0% limit (numerator 39, denominator 507). In contrast, ad_42 had a higher cost per outcome of $8.43 with 143 qualifying outcomes and total spend of $1205.36 with a 7.94% return rate (numerator 55, denominator 693). This request's budget allocation is $160.0 for scope_1154 with $0.0 unallocated budget and a total budget of $160.0, which is distinct from historical spend_usd of $1205.36 per variant."
+  }
+}

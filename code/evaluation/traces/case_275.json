@@ -1,0 +1,84 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 22
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_75",
+    "ad_76"
+  ],
+  "output_row": {
+    "case_id": "case_275",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_257\"},\"spend_usd\":120.0,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":33.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":false,\"numerator\":6,\"denominator\":18}},{\"ad_variant_id\":\"ad_76\",\"scope\":{\"scope_id\":\"scope_257\"},\"spend_usd\":120.0,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.32,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":13.64,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":22}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_76\",\"element\":\"media_path\",\"reference\":\"ad_76\",\"proposed_change\":\"Update the still image to feature the white Renault Kangoo E-Tech electric van parked in a clear urban delivery setting with visible rear loading access.\",\"reason\":\"ad_76 achieved a lower cost per attended eligible test drive of 6.32 USD and met the secondary dealer no-show rate limit at 13.64 percent, compared to ad_75 at 10.00 USD and 33.33 percent respectively, demonstrating the effectiveness of the current ad_76 visual and messaging framework.\",\"source_id\":\"ad_76\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_275\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit dealer_no_show_rate <= 18.0%, cutoff 2026-04-26.\"},{\"source_id\":\"scope_257\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_719\",\"detail\":\"ad_75 in scope_257 on 2026-04-20: spend $120.0, clicks 270, impressions 9000.\"},{\"source_id\":\"outcome-report_1494\",\"detail\":\"ad_75 (delivery_719) attended_eligible_kangoo_e_tech_test_drive=12 (reported 2026-04-24).\"},{\"source_id\":\"secondary-report_816\",\"detail\":\"ad_75 (delivery_719) dealer_no_show_rate: 6/18 over 4d (reported 2026-04-24).\"},{\"source_id\":\"delivery_720\",\"detail\":\"ad_76 in scope_257 on 2026-04-20: spend $120.0, clicks 168, impressions 8400.\"},{\"source_id\":\"outcome-report_1496\",\"detail\":\"ad_76 (delivery_720) attended_eligible_kangoo_e_tech_test_drive=19 (reported 2026-04-24).\"},{\"source_id\":\"secondary-report_817\",\"detail\":\"ad_76 (delivery_720) dealer_no_show_rate: 3/22 over 4d (reported 2026-04-24).\"},{\"source_id\":\"ad_76\",\"detail\":\"Ad ad_76 (campaign): media=media/renault/kangoo-electric-test-drive-958576530566999.jpg.\"}]",
+    "rationale": "For the requested budget of 155.0 USD for Greater London under scope_257, the deterministic allocation assigns 130.0 USD to ad_76, leaving an unallocated budget of 25.0 USD. Historically, ad_75 incurred 120.0 USD spend with 12 qualifying outcomes, a cost per outcome of 10.0 USD, and a dealer no-show rate of 33.33 percent (6 out of 18), failing the 18.0 percent limit. Meanwhile, ad_76 incurred 120.0 USD spend with 19 qualifying outcomes, a cost per outcome of 6.32 USD, and a dealer no-show rate of 13.64 percent (3 out of 22), successfully meeting the secondary limit of <= 18.0 percent."
+  }
+}

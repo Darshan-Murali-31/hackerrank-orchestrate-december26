@@ -1,0 +1,90 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 105
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 25
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 408
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_13"
+  ],
+  "output_row": {
+    "case_id": "case_236",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":105},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1179\"},\"allocation_usd\":25}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1179\"},\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":408}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1179\"},\"spend_usd\":666.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":368}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening_segment\",\"reference\":\"video-segment_451\",\"proposed_change\":\"Shift the high-performing segment featuring the pickup time selection (4000ms to 7800ms with a 3.6% CTA rate) to the opening of a later test variant to improve initial engagement compared to the current 00:00-03:00 segment which yielded a 0.9% CTA rate across 12,736 playbacks at start.\",\"reason\":\"Video segment report shows that segment_start_ms 4000 to segment_end_ms 7800 achieved a 3.6% cta_rate_pct with 244 cta_clicks, significantly outperforming the opening 0-3000ms segment which had a 0.9% cta_rate_pct.\",\"source_id\":\"video-segment_451\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_236\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-04.\"},{\"source_id\":\"scope_1179\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_2097\",\"detail\":\"ad_13 in scope_1179 on 2026-04-21: spend $666.32, clicks 1683, impressions 54207.\"},{\"source_id\":\"outcome-report_4406\",\"detail\":\"ad_13 (delivery_2097) first_fulfilled_attributed_app_order=104 (reported 2026-04-25).\"},{\"source_id\":\"secondary-report_2146\",\"detail\":\"ad_13 (delivery_2097) seven_day_uninstall_rate: 32/408 over 7d (reported 2026-04-28).\"},{\"source_id\":\"ad-limit_626\",\"detail\":\"Ad limit for ad_13 in scope_1179: max_spend_usd=$105.0 (Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.).\"},{\"source_id\":\"delivery_2098\",\"detail\":\"ad_12 in scope_1179 on 2026-04-21: spend $666.32, clicks 1136, impressions 38848.\"},{\"source_id\":\"outcome-report_4408\",\"detail\":\"ad_12 (delivery_2098) first_fulfilled_attributed_app_order=104 (reported 2026-04-25).\"},{\"source_id\":\"secondary-report_2147\",\"detail\":\"ad_12 (delivery_2098) seven_day_uninstall_rate: 24/368 over 7d (reported 2026-04-28).\"},{\"source_id\":\"ad-limit_629\",\"detail\":\"Ad limit for ad_12 in scope_1179: max_spend_usd=$130.0 (Cross-check this unit against the same placement sign-off. Seattle mobile video clearance. Keep the app order-ahead message and show a working pickup-time choice in the video itself. The caption and destination must stay unchanged.).\"},{\"source_id\":\"video-segment_449\",\"detail\":\"Video segment 0-3000ms (delivery_2097): 12736->7739 playbacks, 114 CTA clicks.\"},{\"source_id\":\"video-segment_450\",\"detail\":\"Video segment 3000-4000ms (delivery_2097): 7739->6772 playbacks, 70 CTA clicks.\"},{\"source_id\":\"video-segment_451\",\"detail\":\"Video segment 4000-7800ms (delivery_2097): 6772->4990 playbacks, 244 CTA clicks.\"},{\"source_id\":\"video-segment_475\",\"detail\":\"Video segment 7800-10005ms (delivery_2097): 4990->3769 playbacks, 47 CTA clicks.\"}]",
+    "rationale": "For scope_1179 in Seattle, we evaluate existing ad versions under the latest placement approval and budget constraints. Ad variant ad_13 has an allocation of USD 105 and ad_12 has USD 25, totaling USD 130.0 budget for this request, distinct from historical spend where ad_13 and ad_12 each recorded USD 666.32 spend and 104 qualifying outcomes with a primary cost_per_outcome of USD 6.41. The secondary metric seven_day_uninstall_rate was 7.84% (numerator 32, denominator 408) for ad_13 and 6.52% (numerator 24, denominator 368) for ad_12, both meeting the <= 10.0% limit. Based on video segment performance, video-segment_451 (4000ms-7800ms) achieved the highest cta_rate_pct of 3.6% with 244 cta_clicks, whereas the initial 0-3000ms segment (video-segment_449) only achieved a 0.9% cta_rate_pct (114 cta_clicks out of 12,736 playbacks at start). Therefore, ad_13 is recommended as the version to book under the latest placement approval, and its high-performing middle segment should be brought into the opening of a later test."
+  }
+}

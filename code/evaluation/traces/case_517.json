@@ -1,0 +1,81 @@
+{
+  "case_id": "case_517",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 297
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 396
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_517",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1328\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1328\"},\"spend_usd\":658.62,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":297}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1328\"},\"spend_usd\":658.62,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":396}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_517\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_case_return_rate <= 10.0%, cutoff 2026-05-17.\"},{\"source_id\":\"scope_1328\",\"detail\":\"Eligible scope Mumbai (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"delivery_2301\",\"detail\":\"ad_33 in scope_1328 on 2026-05-06: spend $658.62, clicks 2088, impressions 137574.\"},{\"source_id\":\"outcome-report_4833\",\"detail\":\"ad_33 (delivery_2301) retained_eligible_stack_case_order=180 (reported 2026-05-13).\"},{\"source_id\":\"secondary-report_2320\",\"detail\":\"ad_33 (delivery_2301) eligible_case_return_rate: 18/297 over 7d (reported 2026-05-15).\"},{\"source_id\":\"delivery_2302\",\"detail\":\"ad_34 in scope_1328 on 2026-05-06: spend $658.62, clicks 2996, impressions 116596.\"},{\"source_id\":\"outcome-report_4835\",\"detail\":\"ad_34 (delivery_2302) retained_eligible_stack_case_order=144 (reported 2026-05-13).\"},{\"source_id\":\"secondary-report_2321\",\"detail\":\"ad_34 (delivery_2302) eligible_case_return_rate: 27/396 over 7d (reported 2026-05-13).\"}]",
+    "rationale": "Yes, delivery_2304 provides a usable benchmark for this client. Comparing goals: both focus on the primary metric cost_per_outcome with the success event defined as retained eligible case orders. Audience comparison: both target compatible iPhone owners checking delivery by PIN code in Mumbai (scope_1328). Measurement window comparison: both align under the same campaign reporting rules. The target metric is cost_per_outcome, which achieved a confirmed 3.66 USD for ad_33 and 4.57 USD for ad_34, with return rates of 6.06 percent and 6.82 percent respectively (meeting the <= 10.0 percent limit). For retained eligible case orders, we should spend the requested budget of 150.00 USD on ad_33 within scope_1328 as determined by deterministic_allocations (allocation_usd: 150.00, unallocated_budget_usd: 0.00), noting that historical spend_usd was 658.62 USD."
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_50",
+    "ad_51"
+  ],
+  "output_row": {
+    "case_id": "case_451",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":416}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":488}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_451\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-18.\"},{\"source_id\":\"scope_1294\",\"detail\":\"Eligible scope Northeast (Instagram/instagram_feed, cap $125).\"},{\"source_id\":\"delivery_2256\",\"detail\":\"ad_50 in scope_1294 on 2026-12-01: spend $719.12, clicks 1398, impressions 49197.\"},{\"source_id\":\"outcome-report_4741\",\"detail\":\"ad_50 (delivery_2256) retained_eligible_playset_order=88 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_2281\",\"detail\":\"ad_50 (delivery_2256) late_gift_delivery_rate: 24/416 over 3d (reported 2026-12-07).\"},{\"source_id\":\"delivery_2257\",\"detail\":\"ad_51 in scope_1294 on 2026-12-01: spend $719.12, clicks 1647, impressions 63851.\"},{\"source_id\":\"outcome-report_4743\",\"detail\":\"ad_51 (delivery_2257) retained_eligible_playset_order=88 (reported 2026-12-08).\"},{\"source_id\":\"secondary-report_2282\",\"detail\":\"ad_51 (delivery_2257) late_gift_delivery_rate: 24/488 over 3d (reported 2026-12-04).\"}]",
+    "rationale": "Under the placement review for campaign_11, ad_50 is funded with the allocation of USD 125.0 under scope_1294 (targeting adults in the US Northeast, max spend USD 125.0). Historical metrics for ad_50 show a spend of USD 719.12, 88 qualifying outcomes, a primary net_value of USD 1568.88, and a secondary late_gift_delivery_rate of 5.77% (numerator 24, denominator 416), which successfully meets the limit of <= 8.0%. Ad_51 achieved a spend of USD 719.12 with a net_value of USD 1568.88 and a late_gift_delivery_rate of 4.92% (numerator 24, denominator 488). The total campaign budget is USD 440 with a testing allowance of USD 220, completely separate from the historical spend figures."
+  }
+}

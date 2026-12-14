@@ -1,0 +1,120 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 62,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      }
+    ],
+    "test_feasibility": {
+      "per_arm_usd": 27,
+      "setup_fee_usd": 6,
+      "estimated_cost_usd": 60,
+      "available_for_test_usd": 62,
+      "fits_budget": true,
+      "fits_deadline": null
+    }
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_121",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"allocation_usd\":52},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"allocation_usd\":70}]",
+    "unallocated_budget_usd": 62,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":53}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_320\"},\"spend_usd\":92.0,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":8.16,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":49}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_319\"},\"spend_usd\":92.0,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":13.11,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":false,\"numerator\":8,\"denominator\":61}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"ad_copy\",\"proposed_change\":\"A trainer for days on and off the field. Sizes 7 through 14 available now for the Nike Air Monarch IV.\",\"reason\":\"Incorporates a size cue earlier into the ad copy for ad_92 to improve first purchases staying sold through the return window.\",\"source_id\":\"ad_92\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\\\" media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"A trainer for days on and off the field. Sizes 7 through 14 available now for the Nike Air Monarch IV.\\\" media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"A trainer for days on and off the field. Sizes 7 through 14 available now for the Nike Air Monarch IV.\",\"media_path\":\"media/nike/air-monarch-on-and-off-field-1362780035846833.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\"],\"decision_rule\":\"Switch to treatment if cost per retained Air Monarch IV order is <= 3.54 USD and eligible Air Monarch IV return rate is <= 7.55 percent while keeping eligible_air_monarch_iv_return_rate <= 10.0%.\",\"comparison_id\":null,\"estimated_cost_usd\":60,\"available_for_test_usd\":62,\"fits_budget\":true}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_121\",\"detail\":\"Budget $184, objective cost_per_outcome, secondary limit eligible_air_monarch_iv_return_rate <= 10.0%, cutoff 2026-09-23.\"},{\"source_id\":\"scope_319\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $91).\"},{\"source_id\":\"scope_320\",\"detail\":\"Eligible scope New York (Facebook/facebook_feed, cap $70).\"},{\"source_id\":\"delivery_798\",\"detail\":\"ad_92 in scope_319 on 2026-09-11: spend $92.0, clicks 250, impressions 9450.\"},{\"source_id\":\"outcome-report_1595\",\"detail\":\"ad_92 (delivery_798) retained_eligible_air_monarch_iv_order=26 (reported 2026-09-19).\"},{\"source_id\":\"secondary-report_867\",\"detail\":\"ad_92 (delivery_798) eligible_air_monarch_iv_return_rate: 4/53 over 7d (reported 2026-09-18).\"},{\"source_id\":\"ad-limit_58\",\"detail\":\"Ad limit for ad_92 in scope_319: max_spend_usd=$52.0 (Signed placement clearance for the current rollout.).\"},{\"source_id\":\"delivery_799\",\"detail\":\"ad_93 in scope_320 on 2026-09-11: spend $92.0, clicks 289, impressions 9860.\"},{\"source_id\":\"outcome-report_1597\",\"detail\":\"ad_93 (delivery_799) retained_eligible_air_monarch_iv_order=19 (reported 2026-09-19).\"},{\"source_id\":\"secondary-report_868\",\"detail\":\"ad_93 (delivery_799) eligible_air_monarch_iv_return_rate: 4/49 over 7d (reported 2026-09-18).\"},{\"source_id\":\"delivery_800\",\"detail\":\"ad_93 in scope_319 on 2026-09-11: spend $92.0, clicks 328, impressions 10270.\"},{\"source_id\":\"outcome-report_1599\",\"detail\":\"ad_93 (delivery_800) retained_eligible_air_monarch_iv_order=33 (reported 2026-09-19).\"},{\"source_id\":\"secondary-report_869\",\"detail\":\"ad_93 (delivery_800) eligible_air_monarch_iv_return_rate: 8/61 over 7d (reported 2026-09-18).\"},{\"source_id\":\"ad_92\",\"detail\":\"Ad ad_92 (campaign): media=media/nike/air-monarch-on-and-off-field-1362780035846833.jpg.\"}]",
+    "rationale": "The requested budget for this campaign test and rollout is 184.0 USD total, consisting of deterministic rollout allocations of 52.0 USD for ad_92 in California (scope_319) and 70.0 USD for ad_93 in New York (scope_320), leaving a deterministic unallocated budget of 62.0 USD. This balance of 62.0 USD fully funds the proposed test slot in California, which requires 60.0 USD (27.0 USD per arm across 2 arms plus a 6.0 USD setup fee), fitting within the available test budget and feasibility metrics. Historical spend across past deployments reached 92.0 USD per variant (ad_92 generated 26 outcomes at a cost of 3.54 USD per outcome with a 7.55 percent return rate based on 4 returns out of 53; ad_93 in New York generated 19 outcomes at 4.84 USD per outcome with an 8.16 percent return rate based on 4 returns out of 49; ad_93 in California generated 33 outcomes at 2.79 USD per outcome but failed the return rate limit with 13.11 percent based on 8 returns out of 61). Therefore, ad_92 is selected for the rollout in California under its cap of 52.0 USD (ad-limit_58), ad_93 is used in New York under its cap of 70.0 USD, and the remaining 62.0 USD funds the size-cue test in California."
+  }
+}

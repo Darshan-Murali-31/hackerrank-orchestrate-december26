@@ -1,0 +1,81 @@
+{
+  "case_id": "case_502",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 176
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 195
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_502",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":176}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1321\"},\"spend_usd\":341.72,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":195}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_502\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff 2026-01-31.\"},{\"source_id\":\"scope_1321\",\"detail\":\"Eligible scope New York City (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_2291\",\"detail\":\"ad_01 in scope_1321 on 2026-01-20: spend $341.72, clicks 516, impressions 22836.\"},{\"source_id\":\"outcome-report_4812\",\"detail\":\"ad_01 (delivery_2291) confirmed_eligible_kit_request=64 (reported 2026-01-23).\"},{\"source_id\":\"secondary-report_2311\",\"detail\":\"ad_01 (delivery_2291) kit_eligibility_rejection_rate: 16/176 over 3d (reported 2026-01-25).\"},{\"source_id\":\"delivery_2292\",\"detail\":\"ad_05 in scope_1321 on 2026-01-20: spend $341.72, clicks 608, impressions 24427.\"},{\"source_id\":\"outcome-report_4814\",\"detail\":\"ad_05 (delivery_2292) confirmed_eligible_kit_request=48 (reported 2026-01-23).\"},{\"source_id\":\"secondary-report_2312\",\"detail\":\"ad_05 (delivery_2292) kit_eligibility_rejection_rate: 18/195 over 3d (reported 2026-01-24).\"}]",
+    "rationale": "No. Comparing delivery_2294 with the current campaign scope reveals differences in goal, audience, and measurement window. Specifically, the past report delivery_2294 targets a different audience and timeframe compared to scope_1321, which has a campaign allocation_usd of 120.0 out of a budget_usd of 120.0, with unallocated_budget_usd at 0. In historical decision metrics for ad_01 under scope_1321, spend_usd is 341.72 with 64 qualifying_outcomes, a cost_per_outcome of 5.34 USD, and a secondary kit_eligibility_rejection_rate of 9.09 percent (numerator 16, denominator 176), meeting the <= 12.0 limit. For ad_05 under scope_1321, historical spend_usd is 341.72 with 48 qualifying_outcomes, a cost_per_outcome of 7.12 USD, and a secondary kit_eligibility_rejection_rate of 9.23 percent (numerator 18, denominator 195), also meeting the <= 12.0 limit. Based on these verified eligible kit requests, spend should be allocated to ad_01 under scope_1321 with its deterministic allocation of 120.0 USD."
+  }
+}

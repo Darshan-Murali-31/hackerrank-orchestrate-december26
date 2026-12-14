@@ -1,0 +1,81 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 131
+      }
+    ],
+    "unallocated_budget_usd": 14,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 15,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 9,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 268
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_63",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131}]",
+    "unallocated_budget_usd": 14,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":15,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":468}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":9,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":268}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_63\",\"detail\":\"Budget $145, objective max_confirmed_outcomes, secondary limit number_transfer_failure_rate <= 10.0%, cutoff 2026-03-13.\"},{\"source_id\":\"scope_345\",\"detail\":\"Eligible scope Dallas–Fort Worth (Instagram/instagram_feed, no scope cap).\"},{\"source_id\":\"delivery_837\",\"detail\":\"ad_28 in scope_345 on 2026-02-13: spend $414.16, clicks 1242, impressions 31024.\"},{\"source_id\":\"outcome-report_1682\",\"detail\":\"ad_28 (delivery_837) four_distinct_lines_active_and_ports_complete=48 (reported 2026-02-23).\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"ad_28 (delivery_837) number_transfer_failure_rate: 36/468 over 3d (reported 2026-02-19).\"},{\"source_id\":\"ad-limit_707\",\"detail\":\"Ad limit for ad_28 in scope_345: max_spend_usd=$131.0 (Signed indivisible booking for the next flight: $131 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"},{\"source_id\":\"delivery_838\",\"detail\":\"ad_29 in scope_345 on 2026-02-13: spend $414.16, clicks 958, impressions 28937.\"},{\"source_id\":\"outcome-report_1681\",\"detail\":\"ad_29 (delivery_838) four_distinct_lines_active_and_ports_complete=64 (reported 2026-02-21).\"},{\"source_id\":\"secondary-report_907\",\"detail\":\"ad_29 (delivery_838) number_transfer_failure_rate: 20/268 over 3d (reported 2026-02-18).\"},{\"source_id\":\"ad-limit_709\",\"detail\":\"Ad limit for ad_29 in scope_345: max_spend_usd=$62.0 (Signed indivisible booking for the next flight: $62 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"}]",
+    "rationale": "For ad_28, the signed block quote is USD 131.0, historical spend is USD 414.16, and qualifying outcomes are 48, which projects to floor((131.0 / 414.16) * 48) = floor(15.17) = 15 completed four-line households, with a confirmed transfer failure rate of 7.69 percent which meets the limit of <= 10.0 percent. For ad_29, the signed block quote is USD 62.0, historical spend is USD 414.16, and qualifying outcomes are 64, which projects to floor((62.0 / 414.16) * 64) = floor(9.58) = 9 completed four-line households, with a confirmed transfer failure rate of 7.46 percent which meets the limit of <= 10.0 percent. The requested budget is USD 145.0 with an allocation of USD 131.0 for ad_28 and an unallocated budget of USD 14.0, which is distinct from historical spend of USD 414.16. Therefore, AT&T should book the activation block for ad_28 as it produces 15 completed four-line households, which is more than ad_29's projection of 9."
+  }
+}

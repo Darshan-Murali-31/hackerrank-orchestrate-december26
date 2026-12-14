@@ -1,0 +1,84 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 528.08,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_13",
+    "ad_146"
+  ],
+  "output_row": {
+    "case_id": "case_219",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":880.16,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.73,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":88,\"denominator\":1008}},{\"ad_variant_id\":\"ad_146\",\"scope\":{\"scope_id\":\"scope_137\"},\"spend_usd\":528.08,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.0,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":400}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_219\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"The caption adds ‘Choose a pickup time in the Starbucks app before you leave.’ before the original first sentence.\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.\"],\"finding\":\"In test ab-test_219, arm_01 (ad_13) achieved a spend of 880.16 USD with 104 qualifying outcomes, resulting in a cost per outcome of 8.46 USD and a seven_day_uninstall_rate of 8.73 percent (numerator 88, denominator 1008). Arm_02 (ad_146) achieved a spend of 528.08 USD with 48 qualifying outcomes, resulting in a cost per outcome of 11.00 USD and a seven_day_uninstall_rate of 8.00 percent (numerator 32, denominator 400).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_219\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-05.\"},{\"source_id\":\"scope_137\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_539\",\"detail\":\"ad_13 in scope_137 on 2025-12-04: spend $880.16, clicks 3190, impressions 65041.\"},{\"source_id\":\"outcome-report_1134\",\"detail\":\"ad_13 (delivery_539) first_fulfilled_attributed_app_order=104 (reported 2025-12-08).\"},{\"source_id\":\"secondary-report_629\",\"detail\":\"ad_13 (delivery_539) seven_day_uninstall_rate: 88/1008 over 7d (reported 2025-12-14).\"},{\"source_id\":\"delivery_540\",\"detail\":\"ad_146 in scope_137 on 2025-12-04: spend $528.08, clicks 2222, impressions 39023.\"},{\"source_id\":\"outcome-report_1136\",\"detail\":\"ad_146 (delivery_540) first_fulfilled_attributed_app_order=48 (reported 2025-12-08).\"},{\"source_id\":\"secondary-report_630\",\"detail\":\"ad_146 (delivery_540) seven_day_uninstall_rate: 32/400 over 7d (reported 2025-12-14).\"},{\"source_id\":\"ab-test_219\",\"detail\":\"Completed A/B comparison ab-test_219 across deliveries ['delivery_539'].\"}]",
+    "rationale": "For campaign_03 in Seattle (scope_137), the requested budget allocation is 130.00 USD, which is fully allocated to ad_13 (spend_usd of 880.16, 104 qualifying outcomes, cost_per_outcome of 8.46 USD, and seven_day_uninstall_rate of 8.73 percent with 88 uninstalls out of 1008). Comparing historical performance in test ab-test_219, the incumbent ad_13 outperformed the modified caption ad_146, which recorded a higher cost per outcome of 11.00 USD (528.08 USD spend for 48 qualifying outcomes, with an 8.00 percent seven-day uninstall rate based on 32 uninstalls out of 400). Therefore, we cannot credit the new opening caption of ad_146 as an improvement for the primary metric cost_per_outcome. The next booking should retain the incumbent ad_13."
+  }
+}

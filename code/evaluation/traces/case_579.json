@@ -1,0 +1,84 @@
+{
+  "case_id": "case_579",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_210",
+    "ad_211"
+  ],
+  "output_row": {
+    "case_id": "case_579",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":360}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":17,\"denominator\":289}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_210\",\"element\":\"ad_copy\",\"reference\":\"ad_26\",\"proposed_change\":\"Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\",\"reason\":\"Ad_210 achieved a cost per outcome of 6.07 USD with 92 qualifying outcomes and a spend of 558.46 USD, outperforming ad_211 which had a cost per outcome of 8.21 USD with 68 qualifying outcomes and a spend of 558.46 USD. We borrow the structural copywriting idea from ad_26 to test against the winning ad_210 copy.\",\"source_id\":\"ad_26\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_579\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"media_path and advertised PDF edition\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"ad_copy\"],\"finding\":\"Ad_210 (using media/postman/api-platform-finserv-guide-4126846444292440.jpg) achieved 92 qualifying outcomes with a spend of 558.46 USD and a cost per outcome of 6.07 USD, with a failed guide delivery rate of 5.88 percent (17 numerators / 289 denominators). Ad_211 (using media/postman/api-platform-guide-908447204974668.jpg) achieved 68 qualifying outcomes with a spend of 558.46 USD and a cost per outcome of 8.21 USD, with a failed guide delivery rate of 5.56 percent (20 numerators / 360 denominators).\",\"decision_rule\":\"Select the arm with the lower cost per outcome while maintaining a failed guide delivery rate <= 8.0 percent.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Download the assigned Postman guide to managing API sprawl.\\\" media=media/postman/api-platform-finserv-guide-4126846444292440.jpg cta=\\\"Download\\\"\",\"Treatment: copy=\\\"Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\\\" media=media/postman/api-platform-finserv-guide-4126846444292440.jpg cta=\\\"Download\\\"\"],\"control\":{\"ad_copy\":\"Download the assigned Postman guide to managing API sprawl.\",\"media_path\":\"media/postman/api-platform-finserv-guide-4126846444292440.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Download\"},\"treatment\":{\"ad_copy\":\"Short-term efficiency leads to long-term API debt. Learn how to avoid API sprawl, broken governance, and breaking changes that surprise everyone.\",\"media_path\":\"media/postman/api-platform-finserv-guide-4126846444292440.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Download\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"media_path\",\"cta\",\"audience\"],\"decision_rule\":\"Promote treatment if cost per outcome drops below 6.07 USD and failed guide delivery rate remains <= 8.0 percent.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_579\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-02-20.\"},{\"source_id\":\"scope_1342\",\"detail\":\"Eligible scope United States (LinkedIn/linkedin_feed, cap $140).\"},{\"source_id\":\"delivery_2322\",\"detail\":\"ad_211 in scope_1342 on 2025-11-21: spend $558.46, clicks 821, impressions 31402.\"},{\"source_id\":\"outcome-report_5256\",\"detail\":\"ad_211 (delivery_2322) unique_confirmed_intended_guide_download=68 (reported 2026-02-20).\"},{\"source_id\":\"secondary-report_2338\",\"detail\":\"ad_211 (delivery_2322) failed_guide_delivery_rate: 20/360 over 3d (reported 2025-11-25).\"},{\"source_id\":\"ad-limit_885\",\"detail\":\"Ad limit for ad_211 in scope_1342: max_spend_usd=$140.0 (Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"delivery_2323\",\"detail\":\"ad_210 in scope_1342 on 2025-11-21: spend $558.46, clicks 638, impressions 25901.\"},{\"source_id\":\"outcome-report_5257\",\"detail\":\"ad_210 (delivery_2323) unique_confirmed_intended_guide_download=92 (reported 2026-02-20).\"},{\"source_id\":\"secondary-report_2339\",\"detail\":\"ad_210 (delivery_2323) failed_guide_delivery_rate: 17/289 over 3d (reported 2025-11-25).\"},{\"source_id\":\"ad-limit_886\",\"detail\":\"Ad limit for ad_210 in scope_1342: max_spend_usd=$140.0 (Signed trafficking handoff for both trial variants in this placement. The sponsor has cleared only the financial-services PDF and its matching cover. Keep the edition name visible in the delivered artwork. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"ab-test_579\",\"detail\":\"Completed A/B comparison ab-test_579 across deliveries ['delivery_2322'].\"},{\"source_id\":\"ad_26\",\"detail\":\"Ad ad_26 (campaign): media=media/postman/api-platform-finserv-guide-4126846444292440.jpg.\"}]",
+    "rationale": "For campaign_05 in scope_1342, the requested budget is 140.0 USD, while historical spend for ad_210 is 558.46 USD with 92 qualifying outcomes, a cost per outcome of 6.07 USD, and a failed guide delivery rate of 5.88 percent (17 numerators / 289 denominators). Ad_211 historical spend is 558.46 USD with 68 qualifying outcomes, a cost per outcome of 8.21 USD, and a failed guide delivery rate of 5.56 percent (20 numerators / 360 denominators). Ad_210 is approved to go live today with its budget allocation of 140.0 USD. A follow-up test is proposed using ad_210's winning media asset combined with the structural copy idea from ad_26."
+  }
+}

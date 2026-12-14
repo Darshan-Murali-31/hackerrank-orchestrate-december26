@@ -1,0 +1,81 @@
+{
+  "case_id": "case_351",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_865"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_865"
+        },
+        "spend_usd": 743.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 924
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_865"
+        },
+        "spend_usd": 743.3,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 462
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_351",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_865\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_865\"},\"spend_usd\":743.3,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":12.39,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":49,\"denominator\":924}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_865\"},\"spend_usd\":743.3,\"qualifying_outcomes\":190,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.06,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":462}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_351\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit invalid_estimate_rate <= 8.0%, cutoff 2026-11-07.\"},{\"source_id\":\"scope_865\",\"detail\":\"Eligible scope California (Facebook/facebook_feed, cap $155).\"},{\"source_id\":\"delivery_1641\",\"detail\":\"ad_37 in scope_865 on 2026-10-19: spend $743.3, clicks 2814, impressions 57910.\"},{\"source_id\":\"outcome-report_3452\",\"detail\":\"ad_37 (delivery_1641) first_completed_eligible_trade_in_estimate=60 (reported 2026-10-22).\"},{\"source_id\":\"secondary-report_1710\",\"detail\":\"ad_37 (delivery_1641) invalid_estimate_rate: 49/924 over 3d (reported 2026-10-23).\"},{\"source_id\":\"delivery_1642\",\"detail\":\"ad_38 in scope_865 on 2026-10-19: spend $743.3, clicks 1516, impressions 67811.\"},{\"source_id\":\"outcome-report_3454\",\"detail\":\"ad_38 (delivery_1642) first_completed_eligible_trade_in_estimate=190 (reported 2026-10-22).\"},{\"source_id\":\"secondary-report_1711\",\"detail\":\"ad_38 (delivery_1642) invalid_estimate_rate: 28/462 over 3d (reported 2026-10-22).\"}]",
+    "rationale": "The next spend of USD 155.0 (with a budget allocation_usd of 155.0 and unallocated_budget_usd of 0.0, to be clearly distinguished from historical spend_usd) should be backed by the most efficient qualified delivery for first completed eligible trade-in estimates in scope_865. The breakdown that matters is by ad variant. For ad_37, spend_usd was 743.3, delivering 60 qualifying outcomes at a cost_per_outcome of 12.39 USD, with an invalid_estimate_rate of 5.3 percent (numerator 49, denominator 924), meeting the limit of <= 8.0 percent. For ad_38, spend_usd was 743.3, delivering 190 qualifying outcomes at a much more efficient cost_per_outcome of 3.91 USD, with an invalid_estimate_rate of 6.06 percent (numerator 28, denominator 462), which also meets the limit of <= 8.0 percent. Therefore, ad_38 provides the most efficient qualified delivery for first completed eligible trade-in estimates."
+  }
+}

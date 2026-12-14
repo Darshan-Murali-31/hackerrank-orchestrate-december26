@@ -1,0 +1,84 @@
+{
+  "case_id": "case_244",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "spend_usd": 484.32,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_150",
+        "scope": {
+          "scope_id": "scope_146"
+        },
+        "spend_usd": 484.32,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 585
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_150",
+    "ad_24"
+  ],
+  "output_row": {
+    "case_id": "case_244",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":376}},{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":585}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_150\",\"element\":\"ad_copy\",\"reference\":\"ad_25\",\"proposed_change\":\"Building APIs in financial services? Get the FinServ edition of Postman's guide to managing API sprawl and avoiding unexpected changes. Find out who owns each API before your next platform review.\",\"reason\":\"Ad_150 achieved a cost per outcome of 3.10 USD with 156 qualifying outcomes and a failed guide delivery rate of 6.84 percent, outperforming ad_24 (cost per outcome of 6.73 USD with 72 qualifying outcomes). We can adapt the specialized vertical angle from ad_25 for financial services platform engineering leads.\",\"source_id\":\"ad_150\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_244\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"media_path\":\"media/postman/api-platform-guide-908447204974668.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Download\"},\"treatment\":{\"ad_copy\":\"Find out who owns each API before your next platform review.\\nTeams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.\",\"media_path\":\"media/postman/api-platform-guide-908447204974668.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy opening line and cta\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Arm 2 (ad_150) achieved 156 qualifying outcomes at a cost per outcome of 3.10 USD and a failed guide delivery rate of 6.84 percent (numerator 40, denominator 585), with a spend of 484.32 USD. Arm 1 (ad_24) achieved 72 qualifying outcomes at a cost per outcome of 6.73 USD and a failed guide delivery rate of 7.45 percent (numerator 28, denominator 376), with a spend of 484.32 USD.\",\"decision_rule\":\"Isolate the creative edit adding the opening line and changing CTA from Download to Learn More, which improved cost per outcome from 6.73 USD to 3.10 USD while keeping the failed guide delivery rate below the 8.0 percent limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_244\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit failed_guide_delivery_rate <= 8.0%, cutoff 2026-02-21.\"},{\"source_id\":\"scope_146\",\"detail\":\"Eligible scope United States (LinkedIn/linkedin_feed, cap $140).\"},{\"source_id\":\"delivery_552\",\"detail\":\"ad_24 in scope_146 on 2026-01-16: spend $484.32, clicks 1233, impressions 35401.\"},{\"source_id\":\"outcome-report_1160\",\"detail\":\"ad_24 (delivery_552) unique_confirmed_intended_guide_download=72 (reported 2026-01-19).\"},{\"source_id\":\"secondary-report_642\",\"detail\":\"ad_24 (delivery_552) failed_guide_delivery_rate: 28/376 over 3d (reported 2026-01-26).\"},{\"source_id\":\"delivery_553\",\"detail\":\"ad_150 in scope_146 on 2026-01-16: spend $484.32, clicks 1560, impressions 35401.\"},{\"source_id\":\"outcome-report_1162\",\"detail\":\"ad_150 (delivery_553) unique_confirmed_intended_guide_download=156 (reported 2026-01-19).\"},{\"source_id\":\"secondary-report_643\",\"detail\":\"ad_150 (delivery_553) failed_guide_delivery_rate: 40/585 over 3d (reported 2026-01-26).\"},{\"source_id\":\"ab-test_244\",\"detail\":\"Completed A/B comparison ab-test_244 across deliveries ['delivery_552'].\"},{\"source_id\":\"ad_150\",\"detail\":\"Ad ad_150 (campaign): media=media/postman/api-platform-guide-908447204974668.jpg.\"}]",
+    "rationale": "For case_244 under campaign_05, the requested budget allocation is 140.00 USD for ad_150 under scope_146, with 0.00 USD unallocated. Historical spend on ad_150 was 484.32 USD delivering 156 qualifying outcomes at a cost per outcome of 3.10 USD and a failed guide delivery rate of 6.84 percent (numerator 40, denominator 585). Historical spend on ad_24 was 484.32 USD delivering 72 qualifying outcomes at a cost per outcome of 6.73 USD and a failed guide delivery rate of 7.45 percent (numerator 28, denominator 376). Both variants met the secondary metric threshold of <= 8.0 percent. We can claim that the creative edit in ad_150 reduced the cost per outcome to 3.10 USD."
+  }
+}

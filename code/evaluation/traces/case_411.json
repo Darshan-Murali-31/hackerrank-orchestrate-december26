@@ -1,0 +1,84 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 726
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_171",
+    "ad_85"
+  ],
+  "output_row": {
+    "case_id": "case_411",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_171\",\"scope\":{\"scope_id\":\"scope_202\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_202\"},\"spend_usd\":640.8,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":60,\"denominator\":660}},{\"ad_variant_id\":\"ad_171\",\"scope\":{\"scope_id\":\"scope_202\"},\"spend_usd\":640.8,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":66,\"denominator\":726}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_171\",\"element\":\"ad_copy\",\"reference\":\"ad_86\",\"proposed_change\":\"Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.\",\"reason\":\"Ad 171 demonstrated improved performance with a cost per outcome of 3.81 USD compared to Ad 85's 7.63 USD by adding a specific pre-check callout. We can apply a similar actionable framing ('Start with something for your home...') to diversify our product angles while maintaining the successful PIN code verification hook.\",\"source_id\":\"ad_86\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_411\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check delivery for your PIN code before browsing the first-order offer.\\nNew to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience\",\"platform\",\"placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm 2 (ad_171) achieved 168 qualifying outcomes at a cost per outcome of 3.81 USD with a first order delivery failure rate of 9.09 percent (66 numerator, 726 denominator), whereas Arm 1 (ad_85) achieved 84 qualifying outcomes at a cost per outcome of 7.63 USD with a first order delivery failure rate of 9.09 percent (60 numerator, 660 denominator).\",\"decision_rule\":\"Isolate the added opening line in the ad copy to evaluate its impact on cost per outcome while keeping the failure rate at or below 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_411\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-20.\"},{\"source_id\":\"scope_202\",\"detail\":\"Eligible scope Hyderabad (Google Ads/google_display, cap $120).\"},{\"source_id\":\"delivery_637\",\"detail\":\"ad_85 in scope_202 on 2026-07-17: spend $640.8, clicks 2675, impressions 122936.\"},{\"source_id\":\"outcome-report_1330\",\"detail\":\"ad_85 (delivery_637) first_paid_delivered_eligible_app_order=84 (reported 2026-07-22).\"},{\"source_id\":\"secondary-report_731\",\"detail\":\"ad_85 (delivery_637) first_order_delivery_failure_rate: 60/660 over 3d (reported 2026-07-27).\"},{\"source_id\":\"delivery_638\",\"detail\":\"ad_171 in scope_202 on 2026-07-17: spend $640.8, clicks 3044, impressions 122936.\"},{\"source_id\":\"outcome-report_1332\",\"detail\":\"ad_171 (delivery_638) first_paid_delivered_eligible_app_order=168 (reported 2026-07-22).\"},{\"source_id\":\"secondary-report_732\",\"detail\":\"ad_171 (delivery_638) first_order_delivery_failure_rate: 66/726 over 3d (reported 2026-07-27).\"},{\"source_id\":\"ab-test_411\",\"detail\":\"Completed A/B comparison ab-test_411 across deliveries ['delivery_637'].\"},{\"source_id\":\"ad_86\",\"detail\":\"Ad ad_86 (campaign): media=media/flipkart/pet-accessory-first-order-4829636330599991.jpg.\"}]",
+    "rationale": "In campaign_19, the requested budget allocation is 120.0 USD (with 0.0 USD unallocated budget), distinct from the historical spend of 640.8 USD for ad_85 and 640.8 USD for ad_171 in decision metrics. The A/B test ab-test_411 confirms that adding the opening line 'Check delivery for your PIN code before browsing the first-order offer.' improved the cost per completed first app order from 7.63 USD (ad_85, qualifying outcomes: 84) down to 3.81 USD (ad_171, qualifying outcomes: 168), while both variants maintained a first order delivery failure rate of 9.09 percent (meeting the <= 10.0 percent limit)."
+  }
+}

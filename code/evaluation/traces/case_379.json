@@ -1,0 +1,84 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_206",
+    "ad_207"
+  ],
+  "output_row": {
+    "case_id": "case_379",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_206\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.26,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.96,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":402}},{\"ad_variant_id\":\"ad_207\",\"scope\":{\"scope_id\":\"scope_1268\"},\"spend_usd\":473.16,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":8.7,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":36,\"denominator\":414}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_207\",\"element\":\"video_segment\",\"reference\":\"video-segment_601\",\"proposed_change\":\"Trim video segment 601 (960-2131ms) to optimize engagement and lower the first exercise test failure rate below the 12.0 percent limit.\",\"reason\":\"Video segment 601 in arm_02 (delivery_2220) achieved a cta_rate_pct of 0.73% with playbacks starting at 6616 and ending at 5192, outperforming arm_01. Testing variations on this rollout-ready creative will sustain high performance.\",\"source_id\":\"video-segment_601\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_379\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Open the assigned starter repository, run the tests, then submit your first review.\",\"media_path\":\"media/cursor/review-agent-work-faster-1594766782215046.mp4\",\"start_ms\":7363,\"end_ms\":2900,\"cta\":\"Open the starter exercise\"},\"treatment\":{\"ad_copy\":\"Open the assigned starter repository, run the tests, then submit your first review.\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"start_ms\":8375,\"end_ms\":3000,\"cta\":\"Sign Up\"},\"varied\":[\"media_path\",\"cta\",\"video playback window: delivery_2219 (arm_01) ran from 7363ms across video-segment_597 (0-933ms), video-segment_598 (933-2071ms), and video-segment_599 (2071-2900ms); delivery_2220 (arm_02) ran from 8375ms across video-segment_600 (0-960ms), video-segment_601 (960-2131ms), and video-segment_602 (2131-3000ms).\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"ad_copy\"],\"finding\":\"ad_207 achieved 42 qualifying outcomes at a cost_per_outcome of 11.27 USD with a first_exercise_test_failure_rate of 8.7 percent (numerator 36, denominator 414), outperforming ad_206 which had 31 qualifying outcomes at a cost_per_outcome of 15.26 USD and a failure rate of 8.96 percent (numerator 36, denominator 402).\",\"decision_rule\":\"Select the ad variant that achieves a cost_per_outcome below 15.26 USD and keeps the first_exercise_test_failure_rate <= 12.0 percent.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Open the assigned starter repository, run the tests, then submit your first review.\\\" media=media/cursor/demo-first-review-1533986461599660.mp4 [8375-3000ms] cta=\\\"Sign Up\\\"\",\"Treatment: copy=\\\"Open the assigned starter repository, run the tests, then submit your first review.\\\" media=media/cursor/demo-first-review-1533986461599660.mp4 [8375-3000ms] cta=\\\"Access starter exercise\\\"\"],\"control\":{\"ad_copy\":\"Open the assigned starter repository, run the tests, then submit your first review.\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"start_ms\":8375,\"end_ms\":3000,\"cta\":\"Sign Up\"},\"treatment\":{\"ad_copy\":\"Open the assigned starter repository, run the tests, then submit your first review.\",\"media_path\":\"media/cursor/demo-first-review-1533986461599660.mp4\",\"start_ms\":8375,\"end_ms\":3000,\"cta\":\"Access starter exercise\"},\"varied\":[\"cta\"],\"held_fixed\":[\"ad_copy\",\"media_path\",\"audience\",\"placement\"],\"decision_rule\":\"Deploy Treatment if cost_per_outcome is <= 11.27 USD and first_exercise_test_failure_rate is <= 12.0 percent.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_379\",\"detail\":\"Budget $125, objective cost_per_outcome, secondary limit first_exercise_test_failure_rate <= 12.0%, cutoff 2026-10-08.\"},{\"source_id\":\"scope_1268\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $125).\"},{\"source_id\":\"delivery_2219\",\"detail\":\"ad_206 in scope_1268 on 2026-09-18: spend $473.16, clicks 710, impressions 32013.\"},{\"source_id\":\"outcome-report_5248\",\"detail\":\"ad_206 (delivery_2219) first_submitted_review_of_passing_agent_change=31 (reported 2026-10-08).\"},{\"source_id\":\"secondary-report_2248\",\"detail\":\"ad_206 (delivery_2219) first_exercise_test_failure_rate: 36/402 over 3d (reported 2026-09-21).\"},{\"source_id\":\"ad-limit_861\",\"detail\":\"Ad limit for ad_206 in scope_1268: max_spend_usd=$125.0 (Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_2220\",\"detail\":\"ad_207 in scope_1268 on 2026-09-18: spend $473.16, clicks 960, impressions 36415.\"},{\"source_id\":\"outcome-report_5249\",\"detail\":\"ad_207 (delivery_2220) first_submitted_review_of_passing_agent_change=42 (reported 2026-10-08).\"},{\"source_id\":\"secondary-report_2249\",\"detail\":\"ad_207 (delivery_2220) first_exercise_test_failure_rate: 36/414 over 3d (reported 2026-09-23).\"},{\"source_id\":\"ad-limit_862\",\"detail\":\"Ad limit for ad_207 in scope_1268: max_spend_usd=$125.0 (Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_379\",\"detail\":\"Completed A/B comparison ab-test_379 across deliveries ['delivery_2219'].\"},{\"source_id\":\"video-segment_597\",\"detail\":\"Video segment 0-933ms (delivery_2219): 7363->5816 playbacks, 21 CTA clicks.\"},{\"source_id\":\"video-segment_598\",\"detail\":\"Video segment 933-2071ms (delivery_2219): 5816->4565 playbacks, 35 CTA clicks.\"},{\"source_id\":\"video-segment_599\",\"detail\":\"Video segment 2071-2900ms (delivery_2219): 4565->4049 playbacks, 28 CTA clicks.\"},{\"source_id\":\"video-segment_600\",\"detail\":\"Video segment 0-960ms (delivery_2220): 8375->6616 playbacks, 28 CTA clicks.\"},{\"source_id\":\"video-segment_601\",\"detail\":\"Video segment 960-2131ms (delivery_2220): 6616->5192 playbacks, 48 CTA clicks.\"},{\"source_id\":\"video-segment_602\",\"detail\":\"Video segment 2131-3000ms (delivery_2220): 5192->4606 playbacks, 38 CTA clicks.\"}]",
+    "rationale": "For campaign_29 in scope_1268 (Northeast US, desktop, macOS, LinkedIn feed), the requested budget allocation is USD 125.0, distinct from historical spend_usd of 473.16 USD for ad_206 and 473.16 USD for ad_207. Ad_207 (arm_02, delivery_2220) is rollout-ready, achieving 42 qualifying outcomes, a cost_per_outcome of 11.27 USD, and a first_exercise_test_failure_rate of 8.7 percent (numerator 36, denominator 414), which satisfies the <= 12.0 percent limit. Ad_206 (arm_01, delivery_2219) achieved 31 qualifying outcomes at a cost_per_outcome of 15.26 USD and a first_exercise_test_failure_rate of 8.96 percent (numerator 36, denominator 402). In ab-test_379, arm_01 ran delivery_2219 starting at 7363ms with video segments video-segment_597 (0-933ms, 7363 starts, 5816 ends, 21 cta clicks, 0.29% cta rate), video-segment_598 (933-2071ms, 5816 starts, 4565 ends, 35 cta clicks, 0.6% cta rate), and video-segment_599 (2071-2900ms, 4565 starts, 4049 ends, 28 cta clicks, 0.61% cta rate). Arm_02 ran delivery_2220 starting at 8375ms with video segments video-segment_600 (0-960ms, 8375 starts, 6616 ends, 28 cta clicks, 0.33% cta rate), video-segment_601 (960-2131ms, 6616 starts, 5192 ends, 48 cta clicks, 0.73% cta rate), and video-segment_602 (2131-3000ms, 5192 starts, 4606 ends, 38 cta clicks, 0.73% cta rate). Based on these findings, ad_207 is approved to go live today using its delivered asset, caption, and CTA under deterministic allocation of USD 125.0."
+  }
+}

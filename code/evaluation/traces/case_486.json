@@ -1,0 +1,84 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 410
+        }
+      },
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 552
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_165",
+    "ad_63"
+  ],
+  "output_row": {
+    "case_id": "case_486",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":410}},{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":552}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_165\",\"element\":\"ad_copy\",\"reference\":\"ad_165\",\"proposed_change\":\"Expand the introductory copy to further highlight the Battle Royale format by testing an additional descriptive headline line about gameplay mechanics.\",\"reason\":\"Ad ad_165 achieved a qualifying cost per outcome of 3.25 USD with 189 qualifying outcomes and a secondary install eligibility rejection rate of 4.35 percent (24 rejections out of 552 denominators), meeting the limit of 5.0 percent. Building on ad_165 can further improve engagement.\",\"source_id\":\"ad_165\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_486\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"media_path\":\"media/draftkings/battle-royale-app-1697032385453118.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Install Now\"},\"treatment\":{\"ad_copy\":\"Eligible adults can open the fantasy app to see the Battle Royale format.\\nWant to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.\",\"media_path\":\"media/draftkings/battle-royale-app-1697032385453118.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\",\"cta\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Control ad_63 generated a cost per outcome of 6.75 USD with 91 qualifying outcomes and an install eligibility rejection rate of 3.66 percent (numerator 15, denominator 410). Treatment ad_165 generated a cost per outcome of 3.25 USD with 189 qualifying outcomes and an install eligibility rejection rate of 4.35 percent (numerator 24, denominator 552).\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per eligible first app open while maintaining an install eligibility rejection rate of <= 5.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_486\",\"detail\":\"Budget $140, objective cost_per_outcome, secondary limit install_eligibility_rejection_rate <= 5.0%, cutoff 2026-09-18.\"},{\"source_id\":\"scope_183\",\"detail\":\"Eligible scope designated area A (Facebook/facebook_feed, cap $140).\"},{\"source_id\":\"delivery_608\",\"detail\":\"ad_63 in scope_183 on 2026-09-04: spend $614.18, clicks 1782, impressions 48215.\"},{\"source_id\":\"outcome-report_1272\",\"detail\":\"ad_63 (delivery_608) eligible_attributed_first_app_open=91 (reported 2026-09-07).\"},{\"source_id\":\"secondary-report_700\",\"detail\":\"ad_63 (delivery_608) install_eligibility_rejection_rate: 15/410 over 3d (reported 2026-09-14).\"},{\"source_id\":\"delivery_609\",\"detail\":\"ad_165 in scope_183 on 2026-09-04: spend $614.18, clicks 1918, impressions 48215.\"},{\"source_id\":\"outcome-report_1274\",\"detail\":\"ad_165 (delivery_609) eligible_attributed_first_app_open=189 (reported 2026-09-07).\"},{\"source_id\":\"secondary-report_701\",\"detail\":\"ad_165 (delivery_609) install_eligibility_rejection_rate: 24/552 over 3d (reported 2026-09-14).\"},{\"source_id\":\"ab-test_486\",\"detail\":\"Completed A/B comparison ab-test_486 across deliveries ['delivery_608'].\"},{\"source_id\":\"ad_165\",\"detail\":\"Ad ad_165 (campaign): media=media/draftkings/battle-royale-app-1697032385453118.jpg.\"}]",
+    "rationale": "For campaign_14, the requested budget allocation is USD 140.0 for ad_165 with unallocated budget of USD 0.0. Historical spend across the evaluated variants ad_63 and ad_165 was USD 614.18 each. Ad variant ad_63 achieved 91 qualifying outcomes at a cost per outcome of 6.75 USD, with an install eligibility rejection rate of 3.66 percent (15 rejections out of 410). Ad variant ad_165 achieved 189 qualifying outcomes at a cost per outcome of 3.25 USD, with an install eligibility rejection rate of 4.35 percent (24 rejections out of 552), successfully meeting the secondary limit of <= 5.0 percent."
+  }
+}

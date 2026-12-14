@@ -1,0 +1,131 @@
+{
+  "case_id": "case_450",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_933"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_932"
+        },
+        "spend_usd": 523.8,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 536
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_932"
+        },
+        "spend_usd": 523.8,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_933"
+        },
+        "spend_usd": 523.8,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_933"
+        },
+        "spend_usd": 523.8,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 420
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_450",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":85,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.21,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":536}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_932\"},\"spend_usd\":523.8,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":420}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":40,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":25,\"denominator\":360}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_933\"},\"spend_usd\":523.8,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":420}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_450\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit featured_bar_substitution_rate <= 10.0%, cutoff 2026-05-08.\"},{\"source_id\":\"scope_932\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $0).\"},{\"source_id\":\"scope_933\",\"detail\":\"Eligible scope Northeast (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_1739\",\"detail\":\"ad_127 in scope_932 on 2026-04-23: spend $523.8, clicks 1922, impressions 44667.\"},{\"source_id\":\"outcome-report_3656\",\"detail\":\"ad_127 (delivery_1739) retained_order_with_featured_creme_bar=85 (reported 2026-04-28).\"},{\"source_id\":\"secondary-report_1808\",\"detail\":\"ad_127 (delivery_1739) featured_bar_substitution_rate: 44/536 over 3d (reported 2026-04-27).\"},{\"source_id\":\"delivery_1740\",\"detail\":\"ad_128 in scope_932 on 2026-04-23: spend $523.8, clicks 1493, impressions 46768.\"},{\"source_id\":\"outcome-report_3658\",\"detail\":\"ad_128 (delivery_1740) retained_order_with_featured_creme_bar=45 (reported 2026-04-28).\"},{\"source_id\":\"secondary-report_1809\",\"detail\":\"ad_128 (delivery_1740) featured_bar_substitution_rate: 30/420 over 3d (reported 2026-04-28).\"},{\"source_id\":\"delivery_1741\",\"detail\":\"ad_127 in scope_933 on 2026-04-23: spend $523.8, clicks 1222, impressions 45479.\"},{\"source_id\":\"outcome-report_3660\",\"detail\":\"ad_127 (delivery_1741) retained_order_with_featured_creme_bar=40 (reported 2026-04-28).\"},{\"source_id\":\"secondary-report_1810\",\"detail\":\"ad_127 (delivery_1741) featured_bar_substitution_rate: 25/360 over 3d (reported 2026-04-28).\"},{\"source_id\":\"delivery_1742\",\"detail\":\"ad_128 in scope_933 on 2026-04-23: spend $523.8, clicks 1640, impressions 41084.\"},{\"source_id\":\"outcome-report_3662\",\"detail\":\"ad_128 (delivery_1742) retained_order_with_featured_creme_bar=105 (reported 2026-04-28).\"},{\"source_id\":\"secondary-report_1811\",\"detail\":\"ad_128 (delivery_1742) featured_bar_substitution_rate: 35/420 over 3d (reported 2026-04-29).\"}]",
+    "rationale": "The deterministic allocation assigns the requested budget of 160.0 USD entirely to scope_933 with ad_variant_id ad_128. Reviewing the historical spend and outcomes under deterministic_decision_metrics, ad_127 at scope_932 achieved a cost per outcome of 6.16 USD with a substitution rate of 8.21 percent (numerator 44, denominator 536), while ad_128 at scope_932 achieved 11.64 USD with a substitution rate of 7.14 percent (numerator 30, denominator 420). For scope_933, ad_127 achieved a cost per outcome of 13.09 USD with a substitution rate of 6.94 percent (numerator 25, denominator 360), and ad_128 achieved 4.99 USD with a substitution rate of 8.33 percent (numerator 35, denominator 420). The breakdown that matters is the interaction between ad variant and device/scope segment, showing that ad_128 on desktop (scope_933) is the most efficient qualified delivery yielding a cost per outcome of 4.99 USD, which successfully meets the secondary metric limit of less than or equal to 10.0 percent substitution rate."
+  }
+}

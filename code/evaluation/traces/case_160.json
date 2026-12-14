@@ -1,0 +1,85 @@
+{
+  "case_id": "case_160",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 475
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 520
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_20",
+    "ad_21",
+    "ad_23"
+  ],
+  "output_row": {
+    "case_id": "case_160",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1144\"},\"spend_usd\":1135.4,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.11,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":19,\"denominator\":475}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1144\"},\"spend_usd\":1135.4,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":520}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"visual\",\"reference\":\"ad_20\",\"proposed_change\":\"Adopt a warm, festive holiday interior setting featuring a decorated Christmas tree with wrapped gift boxes piled at its base, replacing the postal kiosk booth setting.\",\"reason\":\"Inspired by the peer ad structure (ad_20), incorporating a decorated holiday tree visual structure to engage Christmas gift shoppers.\",\"source_id\":\"ad_20\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_160\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-13.\"},{\"source_id\":\"scope_1144\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_2047\",\"detail\":\"ad_21 in scope_1144 on 2026-12-02: spend $1135.4, clicks 900, impressions 73910.\"},{\"source_id\":\"outcome-report_4301\",\"detail\":\"ad_21 (delivery_2047) confirmed_eligible_gift_claim=140 (reported 2026-12-05).\"},{\"source_id\":\"secondary-report_2104\",\"detail\":\"ad_21 (delivery_2047) rejected_eligible_area_claim_rate: 19/475 over 3d (reported 2026-12-06).\"},{\"source_id\":\"delivery_2048\",\"detail\":\"ad_23 in scope_1144 on 2026-12-02: spend $1135.4, clicks 1647, impressions 76913.\"},{\"source_id\":\"outcome-report_4303\",\"detail\":\"ad_23 (delivery_2048) confirmed_eligible_gift_claim=100 (reported 2026-12-05).\"},{\"source_id\":\"secondary-report_2105\",\"detail\":\"ad_23 (delivery_2048) rejected_eligible_area_claim_rate: 30/520 over 3d (reported 2026-12-07).\"},{\"source_id\":\"ad_20\",\"detail\":\"Ad ad_20 (peer): media=media/lindt/christmas-gifts-delivered-1155160400293009.jpg.\"}]",
+    "rationale": "Yes. Peer benchmark comparison using delivery_2050 as the reference extract: Goal is cost_per_outcome (cost per confirmed free-gift claim), audience is Christmas gift shoppers checking how to claim a bar, and measurement window is through 2026-12-13. Target metric is cost_per_outcome of 8.11 USD for ad_21. Client spend for confirmed free-gift claims makes sense on ad_21 with a spend of 1135.40 USD, 140 qualifying outcomes, a cost per outcome of 8.11 USD, and a secondary rejected eligible area claim rate of 4.00 percent (numerator 19, denominator 475), meeting the <= 8.0 percent limit. The request's budget is 135.0 USD (with allocation_usd of 135.0 USD and unallocated_budget_usd of 0.0 USD), which is distinct from the historical spend_usd of 1135.40 USD in deterministic_decision_metrics."
+  }
+}

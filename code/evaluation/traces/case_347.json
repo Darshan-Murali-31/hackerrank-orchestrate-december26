@@ -1,0 +1,84 @@
+{
+  "case_id": "case_347",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 515
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_155",
+    "ad_37"
+  ],
+  "output_row": {
+    "case_id": "case_347",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":7.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":399}},{\"ad_variant_id\":\"ad_155\",\"scope\":{\"scope_id\":\"scope_158\"},\"spend_usd\":475.92,\"qualifying_outcomes\":150,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.8,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":515}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_155\",\"element\":\"ad_copy\",\"reference\":\"ad_37\",\"proposed_change\":\"Maintain the winning copy line 'Check whether your Android model qualifies before starting an estimate.\\nSave on a new iPhone 18 Pro by trading in your Android phone.' and CTA 'Learn More' as proven in variant ad_155.\",\"reason\":\"Variant ad_155 achieved a cost per completed eligible trade-in estimate of USD 3.17 with 150 qualifying outcomes, compared to ad_37 which resulted in USD 7.21 with 66 qualifying outcomes. Furthermore, ad_155 maintained a safe invalid_estimate_rate of 6.8 percent (numerator 35, denominator 515), meeting the required limit of <= 8.0 percent.\",\"source_id\":\"ab-test_347\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_347\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy\",\"cta\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"total arm spend\"],\"finding\":\"Arm B (ad_155) generated 150 qualifying outcomes at a cost per completed eligible trade-in estimate of USD 3.17 and an invalid_estimate_rate of 6.8 percent (numerator 35, denominator 515). Arm A (ad_37) generated 66 qualifying outcomes at a cost per completed eligible trade-in estimate of USD 7.21 and an invalid_estimate_rate of 7.02 percent (numerator 28, denominator 399).\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per completed eligible trade-in estimate while keeping the invalid_estimate_rate at or below 8.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_347\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit invalid_estimate_rate <= 8.0%, cutoff 2026-11-07.\"},{\"source_id\":\"scope_158\",\"detail\":\"Eligible scope California (Google Ads/google_display, cap $155).\"},{\"source_id\":\"delivery_570\",\"detail\":\"ad_37 in scope_158 on 2026-10-20: spend $475.92, clicks 1257, impressions 39889.\"},{\"source_id\":\"outcome-report_1196\",\"detail\":\"ad_37 (delivery_570) first_completed_eligible_trade_in_estimate=66 (reported 2026-10-23).\"},{\"source_id\":\"secondary-report_661\",\"detail\":\"ad_37 (delivery_570) invalid_estimate_rate: 28/399 over 3d (reported 2026-10-30).\"},{\"source_id\":\"delivery_571\",\"detail\":\"ad_155 in scope_158 on 2026-10-20: spend $475.92, clicks 1506, impressions 39889.\"},{\"source_id\":\"outcome-report_1198\",\"detail\":\"ad_155 (delivery_571) first_completed_eligible_trade_in_estimate=150 (reported 2026-10-23).\"},{\"source_id\":\"secondary-report_662\",\"detail\":\"ad_155 (delivery_571) invalid_estimate_rate: 35/515 over 3d (reported 2026-10-30).\"},{\"source_id\":\"ab-test_347\",\"detail\":\"Completed A/B comparison ab-test_347 across deliveries ['delivery_570'].\"}]",
+    "rationale": "Based on the A/B test ab-test_347, the account team can claim that adding an opening line ('Check whether your Android model qualifies before starting an estimate.') and updating the CTA to 'Learn More' (ad_155) significantly improved performance over the control ad_37. Specifically, ad_155 achieved a cost per completed eligible trade-in estimate of USD 3.17 across 150 qualifying outcomes with a spend of USD 475.92 and an invalid_estimate_rate of 6.8 percent (numerator 35, denominator 515). In contrast, control ad_37 resulted in a higher cost per completed eligible trade-in estimate of USD 7.21 across 66 qualifying outcomes with a spend of USD 475.92 and an invalid_estimate_rate of 7.02 percent (numerator 28, denominator 399). Both variants successfully met the secondary metric limit of <= 8.0 percent for invalid_estimate_rate. For the upcoming allocation under case_347, the requested budget_usd is USD 155.0, with an allocation_usd of USD 155 for ad_155 and an unallocated_budget_usd of USD 0, which is distinct from the historical historical spend_usd of USD 475.92 per variant."
+  }
+}

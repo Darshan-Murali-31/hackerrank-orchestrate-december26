@@ -1,0 +1,81 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 114
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 93
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_619",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"allocation_usd\":80}]",
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":114}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_647\"},\"spend_usd\":106.89,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.91,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":7,\"denominator\":93}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_619\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-01.\"},{\"source_id\":\"scope_647\",\"detail\":\"Eligible scope Atlanta (Instagram/instagram_reels, cap $160).\"},{\"source_id\":\"delivery_1300\",\"detail\":\"ad_81 in scope_647 on 2026-06-20: spend $106.89, clicks 213, impressions 9064.\"},{\"source_id\":\"outcome-report_2737\",\"detail\":\"ad_81 (delivery_1300) fulfilled_eligible_first_grocery_order=None (reported 2026-06-28).\"},{\"source_id\":\"secondary-report_1369\",\"detail\":\"ad_81 (delivery_1300) substitution_rate: 9/114 over 3d (reported 2026-06-26).\"},{\"source_id\":\"delivery_1301\",\"detail\":\"ad_82 in scope_647 on 2026-06-20: spend $106.89, clicks 232, impressions 10056.\"},{\"source_id\":\"outcome-report_2736\",\"detail\":\"ad_82 (delivery_1301) fulfilled_eligible_first_grocery_order=12 (reported 2026-06-24).\"},{\"source_id\":\"secondary-report_1370\",\"detail\":\"ad_82 (delivery_1301) substitution_rate: 7/93 over 3d (reported 2026-06-24).\"},{\"source_id\":\"ad-limit_127\",\"detail\":\"Ad limit for ad_82 in scope_647: max_spend_usd=$80.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "We can commit the remaining unallocated budget of USD 80 today out of the requested USD 160. Specifically, deterministic allocations assign USD 80 to ad_82, leaving an unallocated budget of USD 80 for scope_647. Historical spend shows ad_81 spent USD 106.89 with a pending qualifying outcomes count and a substitution rate of 7.89 percent (numerator 9, denominator 114, meeting the limit of <= 10.0 percent). Meanwhile, ad_82 spent USD 106.89, generated 12 qualifying outcomes, achieved a confirmed cost per outcome of USD 8.91, and a substitution rate of 7.53 percent (numerator 7, denominator 93, meeting the limit of <= 10.0 percent)."
+  }
+}

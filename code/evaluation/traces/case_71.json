@@ -1,0 +1,84 @@
+{
+  "case_id": "case_71",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_200",
+    "ad_201"
+  ],
+  "output_row": {
+    "case_id": "case_71",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_200\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":51,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":300}},{\"ad_variant_id\":\"ad_201\",\"scope\":{\"scope_id\":\"scope_1094\"},\"spend_usd\":685.71,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":20,\"denominator\":315}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_201\",\"element\":\"video_segment\",\"reference\":\"video-segment_556\",\"proposed_change\":\"Trim the video playback start timestamp from 31700ms to 1679ms to use the higher-converting video-segment_556 window (00:01-00:03, cta_rate_pct=0.77%) instead of video-segment_558 (00:31-00:33, cta_rate_pct=0.32%).\",\"reason\":\"Segment video-segment_556 achieved a higher cta_rate_pct of 0.77% compared to 0.32% in video-segment_558, driving more efficient engagement.\",\"source_id\":\"video-segment_556\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_71\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"start_ms\":13555,\"end_ms\":null,\"cta\":\"Shop now\"},\"treatment\":{\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"start_ms\":14913,\"end_ms\":null,\"cta\":\"Shop now\"},\"varied\":[\"video playback start timestamp (arm_01 started at 13555ms with video segment window 00:00-00:04, arm_02 started at 14913ms with video segment window 00:31-00:35)\"],\"held_fixed\":[\"ad_copy\",\"media_path\",\"cta\",\"audience\",\"placement\"],\"finding\":\"Arm_02 (ad_201) achieved 69 qualifying outcomes at a primary cost_per_outcome of 9.94 USD with a secondary eligible_soundgear_clips_return_rate of 6.35% (numerator=20, denominator=315), outperforming ad_200 which had a primary cost_per_outcome of 13.45 USD with 51 qualifying outcomes and a return rate of 6.67% (numerator=20, denominator=300).\",\"decision_rule\":\"Select ad variant with lower cost_per_outcome provided return rate <= 10.0%.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\\\" media=media/jbl/soundgear-sisters-training-1022795287549995.mp4 [14913-Nonems] cta=\\\"Shop now\\\"\",\"Treatment: copy=\\\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\\\" media=media/jbl/soundgear-sisters-training-1022795287549995.mp4 [1679-Nonems] cta=\\\"Shop now\\\"\"],\"control\":{\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"start_ms\":14913,\"end_ms\":null,\"cta\":\"Shop now\"},\"treatment\":{\"ad_copy\":\"See how JBL Soundgear Clips sit on the ear during an everyday workout.\",\"media_path\":\"media/jbl/soundgear-sisters-training-1022795287549995.mp4\",\"start_ms\":1679,\"end_ms\":null,\"cta\":\"Shop now\"},\"varied\":[\"video playback start timestamp\"],\"held_fixed\":[\"ad_copy\",\"media_path\",\"cta\",\"audience\",\"placement\",\"offer\",\"destination\"],\"decision_rule\":\"Adopt treatment if cost_per_outcome <= 9.94 USD and eligible_soundgear_clips_return_rate <= 6.35% while keeping eligible_soundgear_clips_return_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_71\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_soundgear_clips_return_rate <= 10.0%, cutoff 2026-07-16.\"},{\"source_id\":\"scope_1094\",\"detail\":\"Eligible scope California (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"delivery_1978\",\"detail\":\"ad_200 in scope_1094 on 2026-06-23: spend $685.71, clicks 1659, impressions 58936.\"},{\"source_id\":\"outcome-report_5234\",\"detail\":\"ad_200 (delivery_1978) retained_eligible_soundgear_clips_order=51 (reported 2026-07-16).\"},{\"source_id\":\"secondary-report_2044\",\"detail\":\"ad_200 (delivery_1978) eligible_soundgear_clips_return_rate: 20/300 over 7d (reported 2026-07-08).\"},{\"source_id\":\"ad-limit_819\",\"detail\":\"Ad limit for ad_200 in scope_1094: max_spend_usd=$150.0 (Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"delivery_1979\",\"detail\":\"ad_201 in scope_1094 on 2026-06-23: spend $685.71, clicks 1576, impressions 64839.\"},{\"source_id\":\"outcome-report_5235\",\"detail\":\"ad_201 (delivery_1979) retained_eligible_soundgear_clips_order=69 (reported 2026-07-16).\"},{\"source_id\":\"secondary-report_2045\",\"detail\":\"ad_201 (delivery_1979) eligible_soundgear_clips_return_rate: 20/315 over 7d (reported 2026-07-12).\"},{\"source_id\":\"ad-limit_820\",\"detail\":\"Ad limit for ad_201 in scope_1094: max_spend_usd=$150.0 (Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement.).\"},{\"source_id\":\"ab-test_71\",\"detail\":\"Completed A/B comparison ab-test_71 across deliveries ['delivery_1978'].\"},{\"source_id\":\"video-segment_555\",\"detail\":\"Video segment 400-1679ms (delivery_1978): 13555->10708 playbacks, 49 CTA clicks.\"},{\"source_id\":\"video-segment_556\",\"detail\":\"Video segment 1679-3239ms (delivery_1978): 10708->8404 playbacks, 82 CTA clicks.\"},{\"source_id\":\"video-segment_557\",\"detail\":\"Video segment 3239-4400ms (delivery_1978): 8404->7455 playbacks, 66 CTA clicks.\"},{\"source_id\":\"video-segment_558\",\"detail\":\"Video segment 31700-33011ms (delivery_1979): 14913->11781 playbacks, 47 CTA clicks.\"},{\"source_id\":\"video-segment_559\",\"detail\":\"Video segment 33011-34610ms (delivery_1979): 11781->9246 playbacks, 78 CTA clicks.\"},{\"source_id\":\"video-segment_560\",\"detail\":\"Video segment 34610-35800ms (delivery_1979): 9246->8202 playbacks, 63 CTA clicks.\"}]",
+    "rationale": "For case_71, the allocated budget is 150.0 USD for scope_1094 under campaign_25, which is distinct from historical spend_usd of 685.71 USD for ad_200 and ad_201. The completed trial (ab-test_71) established that ad_201 achieved 69 qualifying outcomes with a cost_per_outcome of 9.94 USD and an eligible_soundgear_clips_return_rate of 6.35% (numerator=20, denominator=315, meeting the <= 10.0% limit), outperforming ad_200 which had a cost_per_outcome of 13.45 USD, 51 qualifying outcomes, and a return rate of 6.67% (numerator=20, denominator=300). Ad_201 can go live today in California (scope_1094) as it is rollout-ready. To test a single creative edit next, we propose shifting the playback start from 14913ms to 1679ms to leverage the higher cta_rate_pct observed in video-segment_556 (0.77%) compared to video-segment_558 (0.32%)."
+  }
+}

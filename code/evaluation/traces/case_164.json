@@ -1,0 +1,84 @@
+{
+  "case_id": "case_164",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_01",
+    "ad_05"
+  ],
+  "output_row": {
+    "case_id": "case_164",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_400\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_400\"},\"spend_usd\":111.83,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.3,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":129}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_400\"},\"spend_usd\":111.83,\"qualifying_outcomes\":17,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.62,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":104}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_164\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff 2026-01-29.\"},{\"source_id\":\"scope_400\",\"detail\":\"Eligible scope New York City (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_923\",\"detail\":\"ad_01 in scope_400 on 2026-01-18: spend $111.83, clicks 363, impressions 11022.\"},{\"source_id\":\"outcome-report_5212\",\"detail\":\"ad_01 (delivery_923) confirmed_eligible_kit_request=27 (reported 2026-01-29).\"},{\"source_id\":\"secondary-report_992\",\"detail\":\"ad_01 (delivery_923) kit_eligibility_rejection_rate: 12/129 over 3d (reported 2026-01-21).\"},{\"source_id\":\"delivery_924\",\"detail\":\"ad_05 in scope_400 on 2026-01-18: spend $111.83, clicks 333, impressions 7798.\"},{\"source_id\":\"outcome-report_1881\",\"detail\":\"ad_05 (delivery_924) confirmed_eligible_kit_request=17 (reported 2026-01-26).\"},{\"source_id\":\"secondary-report_993\",\"detail\":\"ad_05 (delivery_924) kit_eligibility_rejection_rate: 10/104 over 3d (reported 2026-01-21).\"}]",
+    "rationale": "The request asks which creative should get the remaining budget of USD 120.00 for eligible New York City anchoring kit requests, and which reported counts support the plan. Per deterministic_allocations, ad_01 is allocated USD 120.00 of the total requested USD 120.00 budget. For ad_01, the historical spend_usd is USD 111.83, generating 27 qualifying outcomes at a cost_per_outcome of USD 4.14, and a kit_eligibility_rejection_rate of 9.3 percent with a numerator of 12 and denominator of 129, meeting the limit of <= 12.0 percent. By contrast, ad_05 has a historical spend_usd of USD 111.83, generating 17 qualifying outcomes at a cost_per_outcome of USD 6.58, and a kit_eligibility_rejection_rate of 9.62 percent with a numerator of 10 and denominator of 104. Therefore, ad_01 should receive the USD 120.00 budget."
+  }
+}

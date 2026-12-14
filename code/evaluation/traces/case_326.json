@@ -1,0 +1,81 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_326",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1240\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.68,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":186}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":183}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_326\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff 2026-04-09.\"},{\"source_id\":\"scope_1240\",\"detail\":\"Eligible scope US Eastern (Fanout/workspace_prompt, cap $135).\"},{\"source_id\":\"delivery_2181\",\"detail\":\"ad_58 in scope_1240 on 2026-02-11: spend $216.54, clicks 419, impressions 20925.\"},{\"source_id\":\"outcome-report_4582\",\"detail\":\"ad_58 (delivery_2181) first_confirmed_two_channel_cross_post=45 (reported 2026-02-14).\"},{\"source_id\":\"secondary-report_2218\",\"detail\":\"ad_58 (delivery_2181) two_channel_publication_failure_rate: 18/186 over 3d (reported 2026-02-15).\"},{\"source_id\":\"delivery_2182\",\"detail\":\"ad_61 in scope_1240 on 2026-02-11: spend $216.54, clicks 351, impressions 23223.\"},{\"source_id\":\"outcome-report_4584\",\"detail\":\"ad_61 (delivery_2182) first_confirmed_two_channel_cross_post=45 (reported 2026-02-14).\"},{\"source_id\":\"secondary-report_2219\",\"detail\":\"ad_61 (delivery_2182) two_channel_publication_failure_rate: 15/183 over 3d (reported 2026-02-15).\"}]",
+    "rationale": "Under the placement review for campaign_13, ad_58 can be funded with the request budget of USD 135.0 (which differs from its historical spend_usd of 216.54), achieving a cost per outcome of 4.81 USD and a two_channel_publication_failure_rate of 9.68 percent (meeting the limit of <= 12.0 percent with 18 failures out of 186 denominator). We should keep visible the instruction to 'Schedule a test post Open on the calendar'. The instruction should not point to the preview and both publishing statuses as that variant is not the funded ad_58. Historical spend_usd for ad_58 is 216.54 with 45 qualifying outcomes."
+  }
+}

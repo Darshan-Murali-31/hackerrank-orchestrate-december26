@@ -1,0 +1,84 @@
+{
+  "case_id": "case_304",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 310
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_123",
+    "ad_124"
+  ],
+  "output_row": {
+    "case_id": "case_304",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1227\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1227\"},\"spend_usd\":395.22,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":360}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1227\"},\"spend_usd\":395.22,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":15,\"denominator\":310}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_304\",\"detail\":\"Budget $155, objective net_value, secondary limit coastal_collection_return_rate <= 8.0%, cutoff 2026-06-19.\"},{\"source_id\":\"scope_1227\",\"detail\":\"Eligible scope New York (Facebook/facebook_feed, cap $155).\"},{\"source_id\":\"delivery_2163\",\"detail\":\"ad_123 in scope_1227 on 2026-06-07: spend $395.22, clicks 1570, impressions 30776.\"},{\"source_id\":\"outcome-report_4544\",\"detail\":\"ad_123 (delivery_2163) retained_eligible_coastal_collection_order=84 (reported 2026-06-15).\"},{\"source_id\":\"secondary-report_2203\",\"detail\":\"ad_123 (delivery_2163) coastal_collection_return_rate: 18/360 over 7d (reported 2026-06-17).\"},{\"source_id\":\"delivery_2164\",\"detail\":\"ad_124 in scope_1227 on 2026-06-07: spend $395.22, clicks 1036, impressions 35884.\"},{\"source_id\":\"outcome-report_4546\",\"detail\":\"ad_124 (delivery_2164) retained_eligible_coastal_collection_order=84 (reported 2026-06-15).\"},{\"source_id\":\"secondary-report_2204\",\"detail\":\"ad_124 (delivery_2164) coastal_collection_return_rate: 15/310 over 7d (reported 2026-06-16).\"}]",
+    "rationale": "Under the deterministic allocation for case_304, we fund ad_123 with a budget allocation of 155.0 USD (distinct from its historical spend_usd of 395.22 USD). Ad_123 generated 84 qualifying outcomes with a net_value of 3132.78 USD and a coastal_collection_return_rate of 5.0 percent, which meets the limit of <= 8.0 percent. We keep the Creative elements featuring Bose Sport Open Earbuds visible as specified in the deterministic allocation."
+  }
+}

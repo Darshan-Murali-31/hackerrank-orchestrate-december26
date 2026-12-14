@@ -1,0 +1,84 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 383.05,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 648
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 454.85,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 535
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_113",
+    "ad_114"
+  ],
+  "output_row": {
+    "case_id": "case_124",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"allocation_usd\":72}]",
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":383.05,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":648}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_381\"},\"spend_usd\":454.85,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.48,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":535}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_113\",\"element\":\"ad_copy\",\"reference\":\"ad_114\",\"proposed_change\":\"Update ad copy from 'Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.' to 'Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.'\",\"reason\":\"ad_113 generated 0 qualifying outcomes with a spend of 383.05 USD, whereas ad_114 generated 50 qualifying outcomes at a cost per outcome of 9.10 USD with a spend of 454.85 USD. Recommend revising ad_113 copy to align with ad_114.\",\"source_id\":\"ad_113\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_124\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit post_publish_verification_failure_rate <= 10.0%, cutoff 2026-02-04.\"},{\"source_id\":\"scope_381\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $145).\"},{\"source_id\":\"delivery_893\",\"detail\":\"ad_113 in scope_381 on 2026-01-20: spend $383.05, clicks 1075, impressions 31440.\"},{\"source_id\":\"outcome-report_1813\",\"detail\":\"ad_113 (delivery_893) verified_first_published_working_project=0 (reported 2026-02-04).\"},{\"source_id\":\"secondary-report_962\",\"detail\":\"ad_113 (delivery_893) post_publish_verification_failure_rate: 48/648 over 3d (reported 2026-01-27).\"},{\"source_id\":\"delivery_894\",\"detail\":\"ad_114 in scope_381 on 2026-01-20: spend $454.85, clicks 914, impressions 28955.\"},{\"source_id\":\"outcome-report_1811\",\"detail\":\"ad_114 (delivery_894) verified_first_published_working_project=50 (reported 2026-01-28).\"},{\"source_id\":\"secondary-report_963\",\"detail\":\"ad_114 (delivery_894) post_publish_verification_failure_rate: 40/535 over 3d (reported 2026-01-27).\"},{\"source_id\":\"ad-limit_83\",\"detail\":\"Ad limit for ad_114 in scope_381: max_spend_usd=$72.0 (Current approved ceiling for this delivery line.).\"},{\"source_id\":\"ad_113\",\"detail\":\"Ad ad_113 (campaign): media=media/lovable/tools-that-fit-15s-2671352843267916.mp4.\"}]",
+    "rationale": "For campaign_24 under case_124, ad_113 spent 383.05 USD with 0 qualifying outcomes and a post_publish_verification_failure_rate of 7.41 percent (numerator 48, denominator 648), failing to achieve outcomes. Ad_114 spent 454.85 USD, achieved 50 qualifying outcomes at 9.10 USD per outcome, and a post_publish_verification_failure_rate of 7.48 percent (numerator 40, denominator 535) which meets the limit of <= 10.0 percent. The current budget allocation under scope_381 for the decision deadline is 72.00 USD (with an unallocated budget of 73.00 USD, totaling 145.00 USD budget_usd), distinct from historical spend_usd. Since ad_113 has a settled count of zero qualifying outcomes, a follow-up creative test for ad_113 is recommended."
+  }
+}

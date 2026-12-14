@@ -1,0 +1,84 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_71",
+    "ad_72"
+  ],
+  "output_row": {
+    "case_id": "case_595",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_1355\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":7.69,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":156}},{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_1356\"},\"spend_usd\":249.36,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":12,\"denominator\":150}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"ad_copy\",\"reference\":\"ad_71\",\"proposed_change\":\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\",\"reason\":\"Ad_71 is funded under scope_1355 with an allocation of 150.0 USD, achieving 48 qualifying outcomes at a cost per outcome of 5.2 USD and an invalid campaign code rate of 7.69 percent (numerator 12, denominator 156), which successfully meets the secondary limit of <= 10.0 percent.\",\"source_id\":\"ad_71\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_595\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit invalid_campaign_code_rate <= 10.0%, cutoff 2026-05-21.\"},{\"source_id\":\"scope_1355\",\"detail\":\"Eligible scope Nashik (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"scope_1356\",\"detail\":\"Eligible scope Parbhani (Facebook/facebook_feed, cap $150).\"},{\"source_id\":\"delivery_2339\",\"detail\":\"ad_71 in scope_1355 on 2026-03-15: spend $249.36, clicks 838, impressions 48086.\"},{\"source_id\":\"outcome-report_4912\",\"detail\":\"ad_71 (delivery_2339) verified_eligible_in_store_purchase=48 (reported 2026-03-18).\"},{\"source_id\":\"secondary-report_2353\",\"detail\":\"ad_71 (delivery_2339) invalid_campaign_code_rate: 12/156 over 3d (reported 2026-03-20).\"},{\"source_id\":\"delivery_2340\",\"detail\":\"ad_72 in scope_1356 on 2026-03-15: spend $249.36, clicks 559, impressions 44407.\"},{\"source_id\":\"outcome-report_4914\",\"detail\":\"ad_72 (delivery_2340) verified_eligible_in_store_purchase=48 (reported 2026-03-18).\"},{\"source_id\":\"secondary-report_2354\",\"detail\":\"ad_72 (delivery_2340) invalid_campaign_code_rate: 12/150 over 3d (reported 2026-03-18).\"},{\"source_id\":\"ad_71\",\"detail\":\"Ad ad_71 (campaign): media=media/amul/nashik-scooping-parlour-1931441694681199.jpg.\"}]",
+    "rationale": "Under case_595 for campaign_16, ad_71 is funded with an allocation of 150.0 USD under scope_1355 (max_spend_usd 150.0). Historical decision metrics show ad_71 incurred a spend_usd of 249.36 with 48 qualifying outcomes, a primary cost_per_outcome of 5.2 USD, and an invalid_campaign_code_rate of 7.69 percent (numerator 12, denominator 156), which meets the limit of <= 10.0 percent. Ad_72 achieved a primary cost_per_outcome of 5.2 USD and an invalid_campaign_code_rate of 8.0 percent (numerator 12, denominator 150) under scope_1356. To address the placement review requiring Panchvati, Nashik parlour wording and storefront creative, ad_71 should be funded and kept visible as it matches the Nashik region and meets all performance criteria."
+  }
+}

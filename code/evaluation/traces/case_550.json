@@ -1,0 +1,84 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_09",
+    "ad_145"
+  ],
+  "output_row": {
+    "case_id": "case_550",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_131\"},\"spend_usd\":864.64,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":637}},{\"ad_variant_id\":\"ad_145\",\"scope\":{\"scope_id\":\"scope_131\"},\"spend_usd\":864.64,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":154,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":5.36,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6.0,\"meets_limit\":true,\"numerator\":42,\"denominator\":784}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_145\",\"element\":\"ad_copy\",\"reference\":\"ab-test_550\",\"proposed_change\":\"Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"reason\":\"The team can apply the proposed creative edit in Twin Cities because ad_145 successfully generated 154 qualifying outcomes with a late_gift_fulfillment_rate of 5.36% (numerator 42, denominator 784), meeting the limit of <= 6.0%, compared to ad_09 which had 91 qualifying outcomes and a late_gift_fulfillment_rate of 5.49% (numerator 35, denominator 637).\",\"source_id\":\"ab-test_550\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_550\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"media_path\":\"media/target/apple-watch-series-12-1413050974101019.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check holiday pickup availability for this Apple Watch before you order.\\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target\",\"media_path\":\"media/target/apple-watch-series-12-1413050974101019.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_145) achieved 154 qualifying outcomes with a spend of USD 864.64 and a late_gift_fulfillment_rate of 5.36% (numerator 42, denominator 784), whereas Arm A (ad_09) achieved 91 qualifying outcomes with a spend of USD 864.64 and a late_gift_fulfillment_rate of 5.49% (numerator 35, denominator 637).\",\"decision_rule\":\"Adopt treatment if it increases net fulfilled units while maintaining late_gift_fulfillment_rate <= 6.0%.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_550\",\"detail\":\"Budget $125, objective max_confirmed_outcomes, secondary limit late_gift_fulfillment_rate <= 6.0%, cutoff 2026-12-19.\"},{\"source_id\":\"scope_131\",\"detail\":\"Eligible scope Twin Cities (Facebook/facebook_feed, cap $125).\"},{\"source_id\":\"delivery_529\",\"detail\":\"ad_09 in scope_131 on 2026-12-07: spend $864.64, clicks 1927, impressions 57641.\"},{\"source_id\":\"outcome-report_1114\",\"detail\":\"ad_09 (delivery_529) net_fulfilled_featured_apple_unit=91 (reported 2026-12-12).\"},{\"source_id\":\"secondary-report_618\",\"detail\":\"ad_09 (delivery_529) late_gift_fulfillment_rate: 35/637 over 3d (reported 2026-12-17).\"},{\"source_id\":\"delivery_530\",\"detail\":\"ad_145 in scope_131 on 2026-12-07: spend $864.64, clicks 2013, impressions 57641.\"},{\"source_id\":\"outcome-report_1116\",\"detail\":\"ad_145 (delivery_530) net_fulfilled_featured_apple_unit=154 (reported 2026-12-12).\"},{\"source_id\":\"secondary-report_619\",\"detail\":\"ad_145 (delivery_530) late_gift_fulfillment_rate: 42/784 over 3d (reported 2026-12-17).\"},{\"source_id\":\"ab-test_550\",\"detail\":\"Completed A/B comparison ab-test_550 across deliveries ['delivery_529'].\"}]",
+    "rationale": "The team can apply the proposed creative edit (ad_145) in Twin Cities before the next flight. Historical deterministic decision metrics show that ad_145 achieved 154 qualifying outcomes with a spend of USD 864.64 and a late_gift_fulfillment_rate of 5.36% (numerator 42, denominator 784, meeting the <= 6.0% limit), outperforming ad_09 which achieved 91 qualifying outcomes with a spend of USD 864.64 and a late_gift_fulfillment_rate of 5.49% (numerator 35, denominator 637). For the upcoming flight, the requested campaign budget allocation for ad_145 in scope_131 is USD 125.0 (with a max_spend_usd of USD 125.0 and unallocated budget of USD 0.0), which is distinct from the historical spend of USD 864.64."
+  }
+}

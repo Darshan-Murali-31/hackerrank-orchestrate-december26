@@ -1,0 +1,84 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 378
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_131",
+    "ad_132"
+  ],
+  "output_row": {
+    "case_id": "case_572",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":306}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":24,\"denominator\":378}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_572\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff 2026-08-27.\"},{\"source_id\":\"scope_1337\",\"detail\":\"Eligible scope Texas (LinkedIn/linkedin_feed, cap $120).\"},{\"source_id\":\"delivery_2315\",\"detail\":\"ad_131 in scope_1337 on 2025-10-29: spend $457.8, clicks 1206, impressions 35707.\"},{\"source_id\":\"outcome-report_4863\",\"detail\":\"ad_131 (delivery_2315) verified_first_sandbox_campaign_published=54 (reported 2025-11-02).\"},{\"source_id\":\"secondary-report_2332\",\"detail\":\"ad_131 (delivery_2315) first_sandbox_publish_failure_rate: 24/306 over 3d (reported 2025-11-02).\"},{\"source_id\":\"delivery_2316\",\"detail\":\"ad_132 in scope_1337 on 2025-10-29: spend $457.8, clicks 1218, impressions 31059.\"},{\"source_id\":\"outcome-report_4865\",\"detail\":\"ad_132 (delivery_2316) verified_first_sandbox_campaign_published=54 (reported 2025-11-02).\"},{\"source_id\":\"secondary-report_2333\",\"detail\":\"ad_132 (delivery_2316) first_sandbox_publish_failure_rate: 24/378 over 3d (reported 2025-11-03).\"}]",
+    "rationale": "Under the placement review for campaign_28, the deterministic allocation funds ad_131 with USD 120 under scope_1337. Historical decision metrics show ad_131 achieved a spend of USD 457.8, 54 qualifying outcomes, a cost per outcome of USD 8.48, and a first sandbox publish failure rate of 7.84 percent (numerator 24, denominator 306), which meets the secondary limit of <= 10.0 percent. Meanwhile, ad_132 achieved USD 457.8 spend, 54 qualifying outcomes, a cost per outcome of USD 8.48, and a failure rate of 6.35 percent (numerator 24, denominator 378). The request's allocated budget is USD 120.0, completely distinct from historical spend."
+  }
+}

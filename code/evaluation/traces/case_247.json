@@ -1,0 +1,81 @@
+{
+  "case_id": "case_247",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 107
+      }
+    ],
+    "unallocated_budget_usd": 13,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 12,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 17,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_247",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"allocation_usd\":107}]",
+    "unallocated_budget_usd": 13,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.92,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":202}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":17,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.04,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":30,\"denominator\":426}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_247\",\"detail\":\"Budget $120, objective max_confirmed_outcomes, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff 2026-08-27.\"},{\"source_id\":\"scope_451\",\"detail\":\"Eligible scope Texas (LinkedIn/linkedin_feed, cap $120).\"},{\"source_id\":\"delivery_1000\",\"detail\":\"ad_131 in scope_451 on 2026-08-12: spend $590.1, clicks 707, impressions 29888.\"},{\"source_id\":\"outcome-report_2056\",\"detail\":\"ad_131 (delivery_1000) verified_first_sandbox_campaign_published=140 (reported 2026-08-20).\"},{\"source_id\":\"secondary-report_1069\",\"detail\":\"ad_131 (delivery_1000) first_sandbox_publish_failure_rate: 16/202 over 3d (reported 2026-08-19).\"},{\"source_id\":\"ad-limit_731\",\"detail\":\"Ad limit for ad_131 in scope_451: max_spend_usd=$53.0 (Signed indivisible booking for the next flight: $53 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"},{\"source_id\":\"delivery_1001\",\"detail\":\"ad_132 in scope_451 on 2026-08-12: spend $590.1, clicks 1146, impressions 34984.\"},{\"source_id\":\"outcome-report_2058\",\"detail\":\"ad_132 (delivery_1001) verified_first_sandbox_campaign_published=98 (reported 2026-08-20).\"},{\"source_id\":\"secondary-report_1070\",\"detail\":\"ad_132 (delivery_1001) first_sandbox_publish_failure_rate: 30/426 over 3d (reported 2026-08-19).\"},{\"source_id\":\"ad-limit_733\",\"detail\":\"Ad limit for ad_132 in scope_451: max_spend_usd=$107.0 (Signed indivisible booking for the next flight: $107 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement.).\"}]",
+    "rationale": "To determine which signed block LinkedIn should reserve in Texas to get more organizations to their first verified sandbox publish, we evaluate the two available signed ad placement blocks for ad_131 and ad_132 in scope_451. For ad_131, the signed block price is $53.0 (from ad-limit_731). Historical spend for ad_131 is $590.1, with 140 qualifying outcomes, and its settled secondary rate (first_sandbox_publish_failure_rate) is 7.92%, which satisfies the requirement of <= 10.0%. The projected outcomes for ad_131 are floor((53.0 / 590.1) * 140) = floor(12.57) = 12 outcomes. For ad_132, the signed block price is $107.0 (from ad-limit_733). Historical spend for ad_132 is $590.1, with 98 qualifying outcomes, and its settled secondary rate is 7.04%, which also satisfies the requirement of <= 10.0%. The projected outcomes for ad_132 are floor((107.0 / 590.1) * 98) = floor(17.77) = 17 outcomes. Note that the request budget of $120.0 (with deterministic allocation of $107.0 for ad_132 and unallocated budget of $13.0) allows booking ad_132 entirely at its signed block price of $107.0, whereas historical spend refers to the past performance spend of $590.1."
+  }
+}

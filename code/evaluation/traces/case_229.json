@@ -1,0 +1,85 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 468
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_20",
+    "ad_21",
+    "ad_23"
+  ],
+  "output_row": {
+    "case_id": "case_229",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":16,\"denominator\":400}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1177\"},\"spend_usd\":1011.24,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":27,\"denominator\":468}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"visual\",\"reference\":\"ad_20\",\"proposed_change\":\"Introduce a holiday-themed background setting featuring a decorated Christmas tree with warm twinkling lights and wrapped gift boxes piled neatly at its base, replacing the postal booth background seen between 00:00 and 00:01 in media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4.\",\"reason\":\"Peer ad ad_20 uses a luxurious holiday interior with a decorated Christmas tree and wrapped gift boxes as its structural creative idea to inspire gift shoppers, which can be adapted structurally for the client without copying any prohibited peer offers, prices, discounts, or wording.\",\"source_id\":\"delivery_2096\"}]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_229\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit rejected_eligible_area_claim_rate <= 8.0%, cutoff 2026-12-13.\"},{\"source_id\":\"scope_1177\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_2093\",\"detail\":\"ad_21 in scope_1177 on 2026-12-02: spend $1011.24, clicks 810, impressions 52236.\"},{\"source_id\":\"outcome-report_4397\",\"detail\":\"ad_21 (delivery_2093) confirmed_eligible_gift_claim=126 (reported 2026-12-05).\"},{\"source_id\":\"secondary-report_2143\",\"detail\":\"ad_21 (delivery_2093) rejected_eligible_area_claim_rate: 16/400 over 3d (reported 2026-12-07).\"},{\"source_id\":\"delivery_2094\",\"detail\":\"ad_23 in scope_1177 on 2026-12-02: spend $1011.24, clicks 1379, impressions 61961.\"},{\"source_id\":\"outcome-report_4399\",\"detail\":\"ad_23 (delivery_2094) confirmed_eligible_gift_claim=90 (reported 2026-12-05).\"},{\"source_id\":\"secondary-report_2144\",\"detail\":\"ad_23 (delivery_2094) rejected_eligible_area_claim_rate: 27/468 over 3d (reported 2026-12-06).\"},{\"source_id\":\"delivery_2096\",\"detail\":\"Creative reference source delivery_2096.\"}]",
+    "rationale": "Yes. For scope_1177, the goal matches cost_per_outcome, the audience matches Christmas gift shoppers checking how to claim a bar, and the measurement window is aligned with the promotion ending on 20/12/2026. The target metric is the cost per confirmed free-gift claim. Regarding peer benchmarking: peer ad ad_20 features a fully decorated Christmas tree adorned with ornaments, warm twinkling lights, a golden star topper, and a red ribbon wrapped around it featuring the Lindt logo, along with the headline Chocolate Gifts Delivered to your Door. Historical decision metrics show that ad_21 achieved a spend_usd of 1011.24 with 126 qualifying outcomes, resulting in a primary cost_per_outcome of 8.03 USD and a secondary rejected_eligible_area_claim_rate of 4.0 percent (numerator 16, denominator 400). Ad_23 achieved a spend_usd of 1011.24 with 90 qualifying outcomes, resulting in a primary cost_per_outcome of 11.24 USD and a secondary rejected_eligible_area_claim_rate of 5.77 percent (numerator 27, denominator 468). For the upcoming allocation, scope_1177 has a designated request budget of 135.0 USD (with an allocation_usd of 135.0 USD and unallocated_budget_usd of 0.0 USD), which is distinct from the historical spend_usd values."
+  }
+}

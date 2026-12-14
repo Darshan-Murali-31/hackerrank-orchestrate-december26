@@ -1,0 +1,120 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 37,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      }
+    ],
+    "test_feasibility": {
+      "per_arm_usd": 27,
+      "setup_fee_usd": 0,
+      "estimated_cost_usd": 54,
+      "available_for_test_usd": 37,
+      "fits_budget": false,
+      "fits_deadline": null
+    }
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_122",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"allocation_usd\":68},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"allocation_usd\":71}]",
+    "unallocated_budget_usd": 37,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_325\"},\"spend_usd\":106.0,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.17,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":2,\"denominator\":48}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_326\"},\"spend_usd\":106.0,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.67,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":3,\"denominator\":45}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_325\"},\"spend_usd\":106.0,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":6,\"denominator\":56}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"media_path\",\"reference\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"proposed_change\":\"Increase the product crop size in media/chagee/tiramisu-teas-1-1714832280077078-01.jpg to feature the oolong tiramisu drink more prominently.\",\"reason\":\"A larger product crop helps people place and collect an oolong tiramisu drink order more clearly by focusing visual attention on the beverage.\",\"source_id\":\"ad_102\"}]",
+    "comparisons_json": "[{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\\\" media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg cta=\\\"Order Now\\\"\",\"Treatment: copy=\\\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\\\" media=media/chagee/tiramisu-teas-1-1714832280077078-02.jpg cta=\\\"Order Now\\\"\"],\"control\":{\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Order Now\"},\"treatment\":{\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-02.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Order Now\"},\"varied\":[\"media_path\"],\"held_fixed\":[\"ad_copy\",\"scope_id\",\"platform\",\"device\"],\"decision_rule\":\"Switch to treatment if cost_per_outcome is <= 5.05 USD and paid_pickup_cancellation_rate is <= 4.17 percent while keeping paid_pickup_cancellation_rate <= 8.0%.\",\"comparison_id\":null,\"estimated_cost_usd\":54,\"available_for_test_usd\":37,\"fits_budget\":false}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_122\",\"detail\":\"Budget $176, objective cost_per_outcome, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-22.\"},{\"source_id\":\"scope_325\",\"detail\":\"Eligible scope Los Angeles (Facebook/facebook_feed, cap $86).\"},{\"source_id\":\"scope_326\",\"detail\":\"Eligible scope Orange County (Facebook/facebook_feed, cap $71).\"},{\"source_id\":\"delivery_807\",\"detail\":\"ad_102 in scope_325 on 2026-07-11: spend $106.0, clicks 258, impressions 9880.\"},{\"source_id\":\"outcome-report_1613\",\"detail\":\"ad_102 (delivery_807) fulfilled_paid_featured_tiramisu_drink_order=21 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_876\",\"detail\":\"ad_102 (delivery_807) paid_pickup_cancellation_rate: 2/48 over 3d (reported 2026-07-14).\"},{\"source_id\":\"ad-limit_67\",\"detail\":\"Ad limit for ad_102 in scope_325: max_spend_usd=$68.0 (Signed placement clearance for the current rollout.).\"},{\"source_id\":\"delivery_808\",\"detail\":\"ad_101 in scope_326 on 2026-07-11: spend $106.0, clicks 297, impressions 10290.\"},{\"source_id\":\"outcome-report_1615\",\"detail\":\"ad_101 (delivery_808) fulfilled_paid_featured_tiramisu_drink_order=15 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_877\",\"detail\":\"ad_101 (delivery_808) paid_pickup_cancellation_rate: 3/45 over 3d (reported 2026-07-14).\"},{\"source_id\":\"delivery_809\",\"detail\":\"ad_101 in scope_325 on 2026-07-11: spend $106.0, clicks 336, impressions 10700.\"},{\"source_id\":\"outcome-report_1617\",\"detail\":\"ad_101 (delivery_809) fulfilled_paid_featured_tiramisu_drink_order=28 (reported 2026-07-14).\"},{\"source_id\":\"secondary-report_878\",\"detail\":\"ad_101 (delivery_809) paid_pickup_cancellation_rate: 6/56 over 3d (reported 2026-07-14).\"},{\"source_id\":\"ad_102\",\"detail\":\"Ad ad_102 (campaign): media=media/chagee/tiramisu-teas-1-1714832280077078-01.jpg.\"}]",
+    "rationale": "Based on the deterministic budget and allocation data for campaign_22, the approved rollout placements are funded with USD 68 for ad_102 in scope_325 (Los Angeles) and USD 71 for ad_101 in scope_326 (Orange County). This leaves an unallocated budget of USD 37. Since a useful comparison requires at least USD 27 of media per arm (total USD 54 required for a two-arm test), the available balance of USD 37 does not fit the test feasibility requirement of USD 54. Therefore, an additional test slot in Los Angeles cannot be funded using the remaining balance alone. The creative recommendation proposes increasing the product crop size to test its effectiveness on order placements."
+  }
+}

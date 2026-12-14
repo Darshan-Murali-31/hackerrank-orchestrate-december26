@@ -1,0 +1,84 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 588
+        }
+      },
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 78,
+          "denominator": 708
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_01",
+    "ad_143"
+  ],
+  "output_row": {
+    "case_id": "case_539",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.71,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":63,\"denominator\":588}},{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":11.02,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":78,\"denominator\":708}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_143\",\"element\":\"ad_copy\",\"reference\":\"ad_143\",\"proposed_change\":\"Maintain the headline prefix 'Check your dresser model before requesting the free anchoring kit.' which was successfully isolated in ad_143.\",\"reason\":\"Ad_143 achieved a lower cost per outcome of 3.67 USD compared to ad_01's 7.95 USD, with qualifying outcomes of 182 versus 84 and a secondary rejection rate of 11.02 percent meeting the <= 12.0 percent limit.\",\"source_id\":\"ab-test_539\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_539\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Check your dresser model before requesting the free anchoring kit.\\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.\",\"media_path\":\"media/ikea/free-kit-family-context-1336231831609815.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_143) achieved 182 qualifying outcomes at 3.67 USD cost per outcome and a kit eligibility rejection rate of 11.02 percent, whereas Arm A (ad_01) achieved 84 qualifying outcomes at 7.95 USD cost per outcome and a kit eligibility rejection rate of 10.71 percent.\",\"decision_rule\":\"Adopt treatment if cost per outcome is lower and kit eligibility rejection rate is <= 12.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_539\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit kit_eligibility_rejection_rate <= 12.0%, cutoff 2026-01-30.\"},{\"source_id\":\"scope_127\",\"detail\":\"Eligible scope New York City (Instagram/instagram_feed, cap $120).\"},{\"source_id\":\"delivery_523\",\"detail\":\"ad_01 in scope_127 on 2025-12-06: spend $668.01, clicks 1568, impressions 37020.\"},{\"source_id\":\"outcome-report_1102\",\"detail\":\"ad_01 (delivery_523) confirmed_eligible_kit_request=84 (reported 2025-12-09).\"},{\"source_id\":\"secondary-report_612\",\"detail\":\"ad_01 (delivery_523) kit_eligibility_rejection_rate: 63/588 over 3d (reported 2025-12-16).\"},{\"source_id\":\"delivery_524\",\"detail\":\"ad_143 in scope_127 on 2025-12-06: spend $668.01, clicks 1820, impressions 37020.\"},{\"source_id\":\"outcome-report_1104\",\"detail\":\"ad_143 (delivery_524) confirmed_eligible_kit_request=182 (reported 2025-12-09).\"},{\"source_id\":\"secondary-report_613\",\"detail\":\"ad_143 (delivery_524) kit_eligibility_rejection_rate: 78/708 over 3d (reported 2025-12-16).\"},{\"source_id\":\"ab-test_539\",\"detail\":\"Completed A/B comparison ab-test_539 across deliveries ['delivery_523'].\"}]",
+    "rationale": "For campaign_01, ad_01 (control) spent 668.01 USD to secure 84 qualifying outcomes at a cost per outcome of 7.95 USD and a kit eligibility rejection rate of 10.71 percent (numerator 63, denominator 588). Ad_143 (treatment) spent 668.01 USD to secure 182 qualifying outcomes at a cost per outcome of 3.67 USD and a kit eligibility rejection rate of 11.02 percent (numerator 78, denominator 708). Both variants met the secondary limit of <= 12.0 percent. The request's budget allocation for ad_143 is 120.0 USD out of a total budget of 600.0 USD, with deterministic unallocated budget of 0 USD."
+  }
+}

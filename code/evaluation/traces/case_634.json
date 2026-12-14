@@ -1,0 +1,81 @@
+{
+  "case_id": "case_634",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 91
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_634",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_653\"},\"spend_usd\":94.36,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6.19,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":97}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_653\"},\"spend_usd\":94.36,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.49,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":5,\"denominator\":91}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_634\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit invalid_estimate_rate <= 8.0%, cutoff 2026-11-04.\"},{\"source_id\":\"scope_653\",\"detail\":\"Eligible scope California (Google Ads/google_display, no scope cap).\"},{\"source_id\":\"delivery_1310\",\"detail\":\"ad_37 in scope_653 on 2026-10-24: spend $94.36, clicks 381, impressions 10900.\"},{\"source_id\":\"outcome-report_2761\",\"detail\":\"ad_37 (delivery_1310) first_completed_eligible_trade_in_estimate=19 (reported 2026-11-04).\"},{\"source_id\":\"secondary-report_1379\",\"detail\":\"ad_37 (delivery_1310) invalid_estimate_rate: 6/97 over 3d (reported 2026-10-29).\"},{\"source_id\":\"delivery_1311\",\"detail\":\"ad_38 in scope_653 on 2026-10-24: spend $94.36, clicks 231, impressions 8970.\"},{\"source_id\":\"outcome-report_2759\",\"detail\":\"ad_38 (delivery_1311) first_completed_eligible_trade_in_estimate=10 (reported 2026-10-27).\"},{\"source_id\":\"secondary-report_1380\",\"detail\":\"ad_38 (delivery_1311) invalid_estimate_rate: 5/91 over 3d (reported 2026-10-29).\"},{\"source_id\":\"ad-limit_129\",\"detail\":\"Ad limit for ad_38 in scope_653: max_spend_usd=$77.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "We can commit the last $155 today to ad_37 as per deterministic_allocations, leaving an unallocated budget of $0.00. Historical metrics from deterministic_decision_metrics show ad_37 achieved 19 qualifying outcomes at a spend of $94.36, resulting in a cost_per_outcome of $4.97 USD and an invalid_estimate_rate of 6.19 percent (meeting the limit of <= 8.0 percent with numerator 6 and denominator 97). In contrast, ad_38 recorded a spend of $94.36, 10 qualifying outcomes, a cost_per_outcome of $9.44 USD, and an invalid_estimate_rate of 5.49 percent. The requested $155 allocation for today matches the deterministic allocation for ad_37, satisfying the requirement of at least 8 confirmed outcomes (19 qualifying outcomes > 8)."
+  }
+}

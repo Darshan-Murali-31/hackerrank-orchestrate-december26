@@ -1,0 +1,81 @@
+{
+  "case_id": "case_253",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_253",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_453\"},\"spend_usd\":104.45,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.25,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":6,\"denominator\":96}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_453\"},\"spend_usd\":104.45,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.03,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":4,\"denominator\":74}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_253\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit stock_related_cancellation_rate <= 8.0%, cutoff 2026-12-16.\"},{\"source_id\":\"scope_453\",\"detail\":\"Eligible scope Greater London (Facebook/facebook_stories, cap $145).\"},{\"source_id\":\"delivery_1003\",\"detail\":\"ad_67 in scope_453 on 2026-12-05: spend $104.45, clicks 343, impressions 12991.\"},{\"source_id\":\"outcome-report_2066\",\"detail\":\"ad_67 (delivery_1003) fulfilled_featured_multipack_order=22 (reported 2026-12-16).\"},{\"source_id\":\"secondary-report_1072\",\"detail\":\"ad_67 (delivery_1003) stock_related_cancellation_rate: 6/96 over 3d (reported 2026-12-10).\"},{\"source_id\":\"delivery_1004\",\"detail\":\"ad_68 in scope_453 on 2026-12-05: spend $104.45, clicks 215, impressions 9429.\"},{\"source_id\":\"outcome-report_2064\",\"detail\":\"ad_68 (delivery_1004) fulfilled_featured_multipack_order=13 (reported 2026-12-10).\"},{\"source_id\":\"secondary-report_1073\",\"detail\":\"ad_68 (delivery_1004) stock_related_cancellation_rate: 4/74 over 3d (reported 2026-12-10).\"},{\"source_id\":\"ad-limit_96\",\"detail\":\"Ad limit for ad_68 in scope_453: max_spend_usd=$72.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "The request asks whether we can commit the last USD 145.0 today for scope_453. Based on deterministic allocations, ad_67 is allocated USD 145.0, with zero unallocated budget (deterministic_unallocated_budget_usd = 0.0). Historically, ad_67 achieved 22 qualifying outcomes with a spend of USD 104.45 and a primary cost per outcome of USD 4.75, along with a secondary stock_related_cancellation_rate of 6.25% (numerator 6, denominator 96), which meets the limit of <= 8.0%. Meanwhile, ad_68 spent USD 104.45 with 13 qualifying outcomes, resulting in a higher cost per outcome of USD 8.03 and a secondary cancellation rate of 5.41% (numerator 4, denominator 74). Because ad_67 satisfies the requirement of at least 11 confirmed outcomes (achieving 22) and meets the secondary limit, we commit the final USD 145.0 allocation to ad_67."
+  }
+}

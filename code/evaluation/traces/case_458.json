@@ -1,0 +1,84 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "net_value",
+          "value": 1819.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "net_value",
+          "value": 3457.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 678
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_159",
+    "ad_50"
+  ],
+  "output_row": {
+    "case_id": "case_458",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"allocation_usd\":125}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"net_value\",\"value\":1819.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.14,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":43,\"denominator\":602}},{\"ad_variant_id\":\"ad_159\",\"scope\":{\"scope_id\":\"scope_169\"},\"spend_usd\":728.28,\"qualifying_outcomes\":161,\"primary\":{\"name\":\"net_value\",\"value\":3457.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":7.08,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":678}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_159\",\"element\":\"ad_copy\",\"reference\":\"ad_159\",\"proposed_change\":\"Check when the Cozy Cottage playset can arrive before ordering.\\nShopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"reason\":\"Ad_159 has already been tested against ad_50 in the Northeast region under ab-test_458, demonstrating superior net contribution of 3457.72 USD (with 161 qualifying outcomes and spend of 728.28 USD) compared to ad_50's net contribution of 1819.72 USD (with 98 qualifying outcomes and spend of 728.28 USD). Furthermore, ad_159's late gift delivery rate was 7.08 percent (48 numerator, 678 denominator), successfully meeting the <= 8.0 percent limit. Therefore, the team can and should apply this creative edit (ad_159) in the Northeast before the next flight.\",\"source_id\":\"ad_159\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_458\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"ad_copy opening line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_159) generated 3457.72 USD in net contribution with 161 qualifying outcomes and a late gift delivery rate of 7.08 percent (48 numerator, 678 denominator) on 728.28 USD spend. Arm A (ad_50) generated 1819.72 USD in net contribution with 98 qualifying outcomes and a late gift delivery rate of 7.14 percent (43 numerator, 602 denominator) on 728.28 USD spend. The test confirms that adding the delivery check opening line significantly increases net contribution while keeping the late gift delivery rate within the required <= 8.0 percent limit.\",\"decision_rule\":\"Select ad_159 over ad_50 as it yields higher net value (3457.72 USD vs 1819.72 USD) while satisfying the secondary metric limit of <= 8.0 percent (7.08 percent vs 7.14 percent).\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_458\",\"detail\":\"Budget $125, objective net_value, secondary limit late_gift_delivery_rate <= 8.0%, cutoff 2026-12-19.\"},{\"source_id\":\"scope_169\",\"detail\":\"Eligible scope Northeast (Instagram/instagram_feed, cap $125).\"},{\"source_id\":\"delivery_587\",\"detail\":\"ad_50 in scope_169 on 2026-12-02: spend $728.28, clicks 1759, impressions 44026.\"},{\"source_id\":\"outcome-report_1230\",\"detail\":\"ad_50 (delivery_587) retained_eligible_playset_order=98 (reported 2026-12-09).\"},{\"source_id\":\"secondary-report_678\",\"detail\":\"ad_50 (delivery_587) late_gift_delivery_rate: 43/602 over 3d (reported 2026-12-12).\"},{\"source_id\":\"delivery_588\",\"detail\":\"ad_159 in scope_169 on 2026-12-02: spend $728.28, clicks 1929, impressions 44026.\"},{\"source_id\":\"outcome-report_1232\",\"detail\":\"ad_159 (delivery_588) retained_eligible_playset_order=161 (reported 2026-12-09).\"},{\"source_id\":\"secondary-report_679\",\"detail\":\"ad_159 (delivery_588) late_gift_delivery_rate: 48/678 over 3d (reported 2026-12-12).\"},{\"source_id\":\"ab-test_458\",\"detail\":\"Completed A/B comparison ab-test_458 across deliveries ['delivery_587'].\"},{\"source_id\":\"ad_159\",\"detail\":\"Ad ad_159 (campaign): media=media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4.\"}]",
+    "rationale": "For case_458 under campaign_11, the request asks to review the A/B report for net contribution from retained eligible playsets and determine if the team can apply the proposed creative edit in Northeast before the next flight. Historical decision metrics show that ad_50 (control) incurred a spend_usd of 728.28, achieved 98 qualifying outcomes, generated a primary net_value of 1819.72 USD, and recorded a late_gift_delivery_rate of 7.14 percent (numerator 43, denominator 602, limit 8.0 percent, meets_limit true). Meanwhile, ad_159 (treatment) incurred a spend_usd of 728.28, achieved 161 qualifying outcomes, generated a primary net_value of 3457.72 USD, and recorded a late_gift_delivery_rate of 7.08 percent (numerator 48, denominator 678, limit 8.0 percent, meets_limit true). Comparing this to the request budget parameters, the specific budget allocated for the upcoming flight is budget_usd of 125.0 with deterministic_allocations of 125.0 USD assigned to ad_159 under scope_169, and deterministic_unallocated_budget_usd of 0. Because ad_159 has proven superior performance in the A/B test (ab-test_458) while fully complying with the late gift delivery threshold, the team can successfully apply the creative edit in the Northeast before the next flight."
+  }
+}

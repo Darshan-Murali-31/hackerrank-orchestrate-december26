@@ -1,0 +1,81 @@
+{
+  "case_id": "case_543",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 976
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 533
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_543",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":72,\"denominator\":976}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.32,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":39,\"denominator\":533}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_543\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-20.\"},{\"source_id\":\"scope_1003\",\"detail\":\"Eligible scope Hyderabad (Facebook/app_acquisition, cap $120).\"},{\"source_id\":\"delivery_1841\",\"detail\":\"ad_85 in scope_1003 on 2026-04-18: spend $761.2, clicks 4288, impressions 144304.\"},{\"source_id\":\"outcome-report_3870\",\"detail\":\"ad_85 (delivery_1841) first_paid_delivered_eligible_app_order=152 (reported 2026-04-23).\"},{\"source_id\":\"secondary-report_1910\",\"detail\":\"ad_85 (delivery_1841) first_order_delivery_failure_rate: 72/976 over 3d (reported 2026-04-21).\"},{\"source_id\":\"delivery_1842\",\"detail\":\"ad_86 in scope_1003 on 2026-04-18: spend $761.2, clicks 2099, impressions 137809.\"},{\"source_id\":\"outcome-report_3872\",\"detail\":\"ad_86 (delivery_1842) first_paid_delivered_eligible_app_order=88 (reported 2026-04-23).\"},{\"source_id\":\"secondary-report_1911\",\"detail\":\"ad_86 (delivery_1842) first_order_delivery_failure_rate: 39/533 over 3d (reported 2026-04-21).\"}]",
+    "rationale": "The requested budget for the decision deadline is USD 120.0 (with a deterministic allocation of USD 120.0 to ad_85 in scope_1003 and USD 0.0 unallocated budget). This is distinct from historical spend: ad_85 accumulated a historical spend_usd of USD 761.2 yielding 152 qualifying outcomes at a cost_per_outcome of USD 5.01, with a first_order_delivery_failure_rate of 7.38 percent (numerator 72, denominator 976, meeting the <= 10.0 limit). Meanwhile, ad_86 accumulated a historical spend_usd of USD 761.2 yielding 88 qualifying outcomes at a cost_per_outcome of USD 8.65, with a first_order_delivery_failure_rate of 7.32 percent (numerator 39, denominator 533, meeting the <= 10.0 limit). Therefore, the next spend is backed by the most efficient qualified delivery for ad_85 (cost_per_outcome of USD 5.01 versus ad_86 at USD 8.65). The breakdown that matters is by ad variant (ad_85 vs ad_86) within scope_1003 (Hyderabad, iOS, mobile app_acquisition), where ad_85 delivers significantly superior cost efficiency while keeping the delivery failure rate well below the 10.0 percent limit."
+  }
+}

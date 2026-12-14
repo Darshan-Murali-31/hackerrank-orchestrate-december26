@@ -1,0 +1,81 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 98
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_189",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":true,\"numerator\":50,\"denominator\":60}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"status\":\"pending\",\"operator\":\">=\",\"limit\":82.0,\"meets_limit\":null,\"numerator\":null,\"denominator\":98}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_189\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit correct_practice_org_share_of_workflow_starts >= 82.0%, cutoff 2026-11-13.\"},{\"source_id\":\"scope_415\",\"detail\":\"Eligible scope Northeast (YouTube/youtube_in_feed, cap $130).\"},{\"source_id\":\"delivery_946\",\"detail\":\"ad_139 in scope_415 on 2026-10-30: spend $559.38, clicks 2056, impressions 68719.\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"ad_139 (delivery_946) first_verified_assigned_workflow_after_install=84 (reported 2026-11-09).\"},{\"source_id\":\"secondary-report_2516\",\"detail\":\"ad_139 (delivery_946) correct_practice_org_share_of_workflow_starts: 50/60 over 7d (reported 2026-11-12).\"},{\"source_id\":\"delivery_947\",\"detail\":\"ad_140 in scope_415 on 2026-10-30: spend $559.38, clicks 1241, impressions 41302.\"},{\"source_id\":\"outcome-report_1933\",\"detail\":\"ad_140 (delivery_947) first_verified_assigned_workflow_after_install=108 (reported 2026-11-03).\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"ad_140 (delivery_947) correct_practice_org_share_of_workflow_starts: pending (settles 2026-11-18) over 7d (reported 2026-11-12).\"}]",
+    "rationale": "For campaign_30 in scope_415 (Northeast region), the requested budget allocation for this action is USD 130.0, with an unallocated budget of USD 0.0. Historical spend of ad_139 was USD 559.38 with 84 qualifying outcomes, a primary cost per outcome of USD 6.66, and a secondary correct practice organization share of workflow starts of 83.33% (numerator 50, denominator 60), which meets the >= 82.0% limit (status: confirmed). Historical spend of ad_140 was USD 559.38 with 108 qualifying outcomes, a primary cost per outcome of USD 5.18, but its secondary metric status is pending (numerator null, denominator 98). As instructed for pending audits, ad_140 is deferred and the settled eligible alternative ad_139 is used."
+  }
+}

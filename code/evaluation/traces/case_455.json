@@ -1,0 +1,84 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 469
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_216",
+    "ad_217"
+  ],
+  "output_row": {
+    "case_id": "case_455",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":469}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":448}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_216\",\"element\":\"ad_copy\",\"reference\":\"ad_216\",\"proposed_change\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code. Download now to redeem your first order benefits.\",\"reason\":\"Ad_216 delivered a lower cost per outcome of 5.47 USD compared to ad_217 at 7.38 USD, while meeting the secondary failure rate limit at 7.46 percent (numerator 35, denominator 469). Proposing an expanded call-to-action copy based on the winning English variant.\",\"source_id\":\"ad_216\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience\",\"placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\",\"media_path\",\"cta\"],\"finding\":\"Arm 01 using ad_216 achieved a cost per outcome of 5.47 USD with 93 qualifying outcomes and a spend of 509.04 USD, and a first_order_delivery_failure_rate of 7.46 percent (numerator 35, denominator 469). Arm 02 using ad_217 achieved a cost per outcome of 7.38 USD with 69 qualifying outcomes and a spend of 509.04 USD, and a first_order_delivery_failure_rate of 7.81 percent (numerator 35, denominator 448).\",\"decision_rule\":\"Select the ad variant that achieves a lower cost per outcome while keeping the first_order_delivery_failure_rate <= 10.0 percent.\"},{\"status\":\"proposed\",\"arms\":[\"Control: copy=\\\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\\\" media=media/flipkart/apparel-first-order-2747340085716616.jpg cta=\\\"Shop Now\\\"\",\"Treatment: copy=\\\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code. Download now to redeem your first order benefits.\\\" media=media/flipkart/apparel-first-order-2747340085716616.jpg cta=\\\"Shop Now\\\"\"],\"control\":{\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code. Download now to redeem your first order benefits.\",\"media_path\":\"media/flipkart/apparel-first-order-2747340085716616.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience\",\"placement\",\"media_path\",\"cta\"],\"decision_rule\":\"Proceed with treatment if cost_per_outcome <= 5.40 USD and first_order_delivery_failure_rate <= 7.46 percent while keeping first_order_delivery_failure_rate <= 10.0%.\",\"comparison_id\":null}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_455\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_order_delivery_failure_rate <= 10.0%, cutoff 2026-11-19.\"},{\"source_id\":\"scope_1301\",\"detail\":\"Eligible scope Hyderabad (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_2265\",\"detail\":\"ad_216 in scope_1301 on 2026-04-02: spend $509.04, clicks 1897, impressions 83940.\"},{\"source_id\":\"outcome-report_5268\",\"detail\":\"ad_216 (delivery_2265) first_paid_delivered_eligible_app_order=93 (reported 2026-11-19).\"},{\"source_id\":\"secondary-report_2290\",\"detail\":\"ad_216 (delivery_2265) first_order_delivery_failure_rate: 35/469 over 3d (reported 2026-04-08).\"},{\"source_id\":\"ad-limit_921\",\"detail\":\"Ad limit for ad_216 in scope_1301: max_spend_usd=$120.0 (Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"delivery_2266\",\"detail\":\"ad_217 in scope_1301 on 2026-04-02: spend $509.04, clicks 2090, impressions 65278.\"},{\"source_id\":\"outcome-report_5269\",\"detail\":\"ad_217 (delivery_2266) first_paid_delivered_eligible_app_order=69 (reported 2026-11-19).\"},{\"source_id\":\"secondary-report_2291\",\"detail\":\"ad_217 (delivery_2266) first_order_delivery_failure_rate: 35/448 over 3d (reported 2026-04-07).\"},{\"source_id\":\"ad-limit_922\",\"detail\":\"Ad limit for ad_217 in scope_1301: max_spend_usd=$120.0 (Signed trafficking handoff for both trial variants in this placement. The current Hyderabad inventory requires the offer explanation in Telugu body copy. A shared image and English button do not establish body-copy language. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference.).\"},{\"source_id\":\"ab-test_455\",\"detail\":\"Completed A/B comparison ab-test_455 across deliveries ['delivery_2265'].\"},{\"source_id\":\"ad_216\",\"detail\":\"Ad ad_216 (campaign): media=media/flipkart/apparel-first-order-2747340085716616.jpg.\"}]",
+    "rationale": "For campaign_19 in scope_1301 (Hyderabad, iOS, mobile, facebook_feed), the requested budget is 120.0 USD, with deterministic allocations assigning the entire 120.0 USD to ad_216 and 0 USD unallocated. Historical spend in decision_metrics shows ad_216 spent 509.04 USD, generating 93 qualifying outcomes at a cost_per_outcome of 5.47 USD, and a secondary first_order_delivery_failure_rate of 7.46 percent (numerator 35, denominator 469), which meets the <= 10.0 percent limit. Ad_217 spent 509.04 USD, generating 69 qualifying outcomes at a cost_per_outcome of 7.38 USD, and a secondary first_order_delivery_failure_rate of 7.81 percent (numerator 35, denominator 448). Ad_216 is the winning variant and can go live today for the 120.0 USD budget. The creative inspection for ad_216 shows a young male model wearing a short-sleeve black polo shirt featuring a small white 'NIKE' logo on the left chest against a plain solid white background."
+  }
+}

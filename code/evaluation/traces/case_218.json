@@ -1,0 +1,84 @@
+{
+  "case_id": "case_218",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 73,
+          "denominator": 730
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_81",
+    "ad_82"
+  ],
+  "output_row": {
+    "case_id": "case_218",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_429\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_429\"},\"spend_usd\":691.2,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":10.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":73,\"denominator\":730}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_429\"},\"spend_usd\":691.2,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":800}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_218\",\"detail\":\"Budget $160, objective cost_per_outcome, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-05.\"},{\"source_id\":\"scope_429\",\"detail\":\"Eligible scope Atlanta (Instagram/instagram_reels, cap $160).\"},{\"source_id\":\"delivery_967\",\"detail\":\"ad_81 in scope_429 on 2026-06-16: spend $691.2, clicks 2149, impressions 62768.\"},{\"source_id\":\"outcome-report_1981\",\"detail\":\"ad_81 (delivery_967) fulfilled_eligible_first_grocery_order=136 (reported 2026-06-20).\"},{\"source_id\":\"secondary-report_1036\",\"detail\":\"ad_81 (delivery_967) substitution_rate: 73/730 over 3d (reported 2026-06-19).\"},{\"source_id\":\"delivery_968\",\"detail\":\"ad_82 in scope_429 on 2026-06-16: spend $691.2, clicks 2440, impressions 73534.\"},{\"source_id\":\"outcome-report_1983\",\"detail\":\"ad_82 (delivery_968) fulfilled_eligible_first_grocery_order=96 (reported 2026-06-20).\"},{\"source_id\":\"secondary-report_1037\",\"detail\":\"ad_82 (delivery_968) substitution_rate: 64/800 over 3d (reported 2026-06-20).\"}]",
+    "rationale": "Ad ad_81 earns the next $160 allocation under scope_429 as specified in deterministic_allocations. Ad ad_81 achieved a cost per fulfilled first grocery order of $5.08, whereas ad_82 achieved $7.20. Both ads met the substitution rate limit of <=10.0%, with ad_81 at 10.0% (73 substitutions out of 730 orders) and ad_82 at 8.0% (64 substitutions out of 800 orders)."
+  }
+}

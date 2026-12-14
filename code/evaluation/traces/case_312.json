@@ -1,0 +1,81 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_312",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"allocation_usd\":145}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_838\"},\"spend_usd\":941.05,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":792}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_839\"},\"spend_usd\":941.05,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6.35,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":693}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_312\",\"detail\":\"Budget $145, objective cost_per_outcome, secondary limit stock_related_cancellation_rate <= 8.0%, cutoff 2026-12-17.\"},{\"source_id\":\"scope_838\",\"detail\":\"Eligible scope Greater London (YouTube/youtube_in_feed, no scope cap).\"},{\"source_id\":\"scope_839\",\"detail\":\"Eligible scope West Midlands (YouTube/youtube_in_feed, no scope cap).\"},{\"source_id\":\"delivery_1602\",\"detail\":\"ad_67 in scope_838 on 2026-11-14: spend $941.05, clicks 2272, impressions 126585.\"},{\"source_id\":\"outcome-report_3369\",\"detail\":\"ad_67 (delivery_1602) fulfilled_featured_multipack_order=198 (reported 2026-11-19).\"},{\"source_id\":\"secondary-report_1671\",\"detail\":\"ad_67 (delivery_1602) stock_related_cancellation_rate: 44/792 over 3d (reported 2026-11-21).\"},{\"source_id\":\"ad-limit_269\",\"detail\":\"Ad limit for ad_67 in scope_838: max_spend_usd=$145.0 (Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1603\",\"detail\":\"ad_68 in scope_839 on 2026-11-14: spend $941.05, clicks 2431, impressions 84236.\"},{\"source_id\":\"outcome-report_3371\",\"detail\":\"ad_68 (delivery_1603) fulfilled_featured_multipack_order=132 (reported 2026-11-19).\"},{\"source_id\":\"secondary-report_1672\",\"detail\":\"ad_68 (delivery_1603) stock_related_cancellation_rate: 44/693 over 3d (reported 2026-11-19).\"},{\"source_id\":\"ad-limit_271\",\"detail\":\"Ad limit for ad_68 in scope_839: max_spend_usd=$72.0 (Approved local backup capacity.).\"}]",
+    "rationale": "Based on the operational limits and deterministic allocations for campaign_15 (case_312), the additional spend we can actually use for fulfilled featured multipack orders before the next operating cutoff is USD 145.0, as specified in deterministic_allocations and ad-limit_269 for scope_838 (ad_67). This is distinct from the historical spend of USD 941.05 reported for ad_67 in deterministic_decision_metrics. The requested budget for this allocation is USD 145.0 with an unallocated budget of USD 0.0."
+  }
+}

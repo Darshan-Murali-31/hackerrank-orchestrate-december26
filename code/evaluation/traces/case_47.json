@@ -1,0 +1,81 @@
+{
+  "case_id": "case_47",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 356
+        }
+      },
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 372
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_47",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_177\"},\"spend_usd\":453.12,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":11.24,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":356}},{\"ad_variant_id\":\"ad_162\",\"scope\":{\"scope_id\":\"scope_177\"},\"spend_usd\":453.12,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.75,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":372}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_61\",\"element\":\"ad_copy\",\"reference\":\"ad_162\",\"proposed_change\":\"Open the preview and check both publishing destinations.\\nSchedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist\",\"reason\":\"Ad_162 improved the cost per first confirmed cross-post to 4.36 USD compared to ad_58 at 9.44 USD, while maintaining a two_channel_publication_failure_rate of 10.75 percent below the limit of 12.0 percent. We can repeat this winning structural copy edit (adding an introductory preview instruction) on other variants like ad_61.\",\"source_id\":\"ab-test_47\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_47\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Added an opening line to the existing ad copy: 'Open the preview and check both publishing destinations.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm 2 (ad_162) achieved 104 qualifying outcomes at a cost per outcome of 4.36 USD and a two_channel_publication_failure_rate of 10.75 percent (numerator 40, denominator 372), spending 453.12 USD. Arm 1 (ad_58) achieved 48 qualifying outcomes at a cost per outcome of 9.44 USD and a two_channel_publication_failure_rate of 11.24 percent (numerator 40, denominator 356), spending 453.12 USD. The single creative edit isolating the opening line successfully improved performance.\",\"decision_rule\":\"Isolate the creative edit and compare primary cost_per_outcome and secondary two_channel_publication_failure_rate <= 12.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_47\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit two_channel_publication_failure_rate <= 12.0%, cutoff 2026-04-10.\"},{\"source_id\":\"scope_177\",\"detail\":\"Eligible scope US Eastern (Fanout/workspace_home_prompt, cap $135).\"},{\"source_id\":\"delivery_599\",\"detail\":\"ad_58 in scope_177 on 2025-10-11: spend $453.12, clicks 911, impressions 28189.\"},{\"source_id\":\"outcome-report_1254\",\"detail\":\"ad_58 (delivery_599) first_confirmed_two_channel_cross_post=48 (reported 2025-10-14).\"},{\"source_id\":\"secondary-report_691\",\"detail\":\"ad_58 (delivery_599) two_channel_publication_failure_rate: 40/356 over 3d (reported 2025-10-21).\"},{\"source_id\":\"delivery_600\",\"detail\":\"ad_162 in scope_177 on 2025-10-11: spend $453.12, clicks 1407, impressions 28189.\"},{\"source_id\":\"outcome-report_1256\",\"detail\":\"ad_162 (delivery_600) first_confirmed_two_channel_cross_post=104 (reported 2025-10-14).\"},{\"source_id\":\"secondary-report_692\",\"detail\":\"ad_162 (delivery_600) two_channel_publication_failure_rate: 40/372 over 3d (reported 2025-10-21).\"},{\"source_id\":\"ab-test_47\",\"detail\":\"Completed A/B comparison ab-test_47 across deliveries ['delivery_599'].\"}]",
+    "rationale": "For case_47 and campaign_13, the request budget allocation for ad_162 under scope_177 is 135.0 USD, with a deterministic unallocated budget of 0 USD, which is distinct from historical spend_usd of 453.12 USD in decision metrics. The account team credits the single creative edit in ad_162 (adding 'Open the preview and check both publishing destinations.') for improving the cost per first confirmed cross-post from 9.44 USD (ad_58) to 4.36 USD (ad_162), while the secondary metric two_channel_publication_failure_rate remained within limits at 10.75 percent (meets_limit=true, numerator 40, denominator 372) compared to ad_58 at 11.24 percent (numerator 40, denominator 356)."
+  }
+}

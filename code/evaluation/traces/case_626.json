@@ -1,0 +1,81 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "net_value",
+          "value": 109.1,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "net_value",
+          "value": 27.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_626",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_649\"},\"allocation_usd\":160}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_649\"},\"spend_usd\":589.6,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"net_value\",\"value\":109.1,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":64,\"denominator\":800}},{\"ad_variant_id\":\"ad_82\",\"scope\":{\"scope_id\":\"scope_649\"},\"spend_usd\":589.6,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"net_value\",\"value\":27.0,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.23,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":48,\"denominator\":664}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_626\",\"detail\":\"Budget $160, objective net_value, secondary limit substitution_rate <= 10.0%, cutoff 2026-07-03.\"},{\"source_id\":\"scope_649\",\"detail\":\"Eligible scope Atlanta (Facebook/facebook_feed, cap $160).\"},{\"source_id\":\"delivery_1304\",\"detail\":\"ad_81 in scope_649 on 2025-11-21: spend $589.6, clicks 1287, impressions 44667.\"},{\"source_id\":\"outcome-report_2748\",\"detail\":\"ad_81 (delivery_1304) fulfilled_eligible_first_grocery_order=96 (reported 2025-12-01).\"},{\"source_id\":\"secondary-report_1373\",\"detail\":\"ad_81 (delivery_1304) substitution_rate: 64/800 over 3d (reported 2025-11-25).\"},{\"source_id\":\"ad-limit_758\",\"detail\":\"Ad limit for ad_81 in scope_649: max_spend_usd=$160.0 (Signed account finance terms for this full $160 booking. Contribution is $11.60 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"},{\"source_id\":\"delivery_1305\",\"detail\":\"ad_82 in scope_649 on 2025-11-21: spend $589.6, clicks 1576, impressions 44998.\"},{\"source_id\":\"outcome-report_2747\",\"detail\":\"ad_82 (delivery_1305) fulfilled_eligible_first_grocery_order=128 (reported 2025-11-25).\"},{\"source_id\":\"secondary-report_1374\",\"detail\":\"ad_82 (delivery_1305) substitution_rate: 48/664 over 3d (reported 2025-11-25).\"},{\"source_id\":\"ad-limit_760\",\"detail\":\"Ad limit for ad_82 in scope_649: max_spend_usd=$160.0 (Signed account finance terms for this full $160 booking. Contribution is $6.75 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only.).\"}]",
+    "rationale": "For scope_649, the requested budget_usd is $160.00, with deterministic_allocations of $160.00 allocated to ad_variant_id ad_81 and $0.00 unallocated. Historical spend_usd for ad_81 is $589.60 with 96 qualifying outcomes, and for ad_82 is $589.60 with 128 qualifying outcomes. For ad_81, contribution per qualifying order before incentives is $11.60 (per ad-limit_758), the per-order incentive is $1.25, and the reservation price (spend) is $160.00. Projected outcomes = floor(160 * (96 / 589.6)) = floor(26.12) = 26. Net value for ad_81 = (26 * (11.60 - 1.25)) - 160.00 = (26 * 10.35) - 160.00 = 269.10 - 160.00 = $109.10, with a settled secondary substitution_rate of 8.0% (confirmed, meeting the <= 10.0% limit). For ad_82, contribution before incentives is $6.75 (per ad-limit_760), per-order incentive is $1.25, and reservation price is $160.00. Projected outcomes = floor(160 * (128 / 589.6)) = floor(34.74) = 34. Net value for ad_82 = (34 * (6.75 - 1.25)) - 160.00 = (34 * 5.00) - 160.00 = 170.00 - 160.00 = $10.00, with a settled secondary substitution_rate of 7.23% (confirmed, meeting the <= 10.0% limit). Therefore, ad_81 yields the highest positive net contribution ($109.10) while respecting substitution limits."
+  }
+}

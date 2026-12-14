@@ -1,0 +1,84 @@
+{
+  "case_id": "case_378",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 530
+        }
+      },
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 540
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_102",
+    "ad_175"
+  ],
+  "output_row": {
+    "case_id": "case_378",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":35,\"denominator\":530}},{\"ad_variant_id\":\"ad_175\",\"scope\":{\"scope_id\":\"scope_215\"},\"spend_usd\":637.14,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.41,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":540}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_175\",\"element\":\"ad_copy\",\"reference\":\"ab-test_378\",\"proposed_change\":\"Add the opening hook line \\\"Picking up one tiramisu tea? Check which drinks your shop has available.\\\" to existing ad copy across eligible regional placements.\",\"reason\":\"In test ab-test_378, ad_175 (treatment) achieved a cost per fulfilled paid featured-drink order of 3.93 USD across 162 outcomes and 637.14 USD spend, outperforming control ad_102 which recorded 8.17 USD per outcome across 78 outcomes and 637.14 USD spend. Secondary paid pickup cancellation rates met the <= 8.0 percent limit in both arms (7.41 percent for treatment, 6.6 percent for control).\",\"source_id\":\"ab-test_378\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_378\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"none\"},\"treatment\":{\"ad_copy\":\"Picking up one tiramisu tea? Check which drinks your shop has available.\\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"media_path\":\"media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"none\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm 2 (ad_175) achieved 162 qualifying outcomes with a spend of 637.14 USD, resulting in a cost per outcome of 3.93 USD and a secondary paid pickup cancellation rate of 7.41 percent (numerator 40, denominator 540). Arm 1 (ad_102) achieved 78 qualifying outcomes with a spend of 637.14 USD, resulting in a cost per outcome of 8.17 USD and a secondary paid pickup cancellation rate of 6.6 percent (numerator 35, denominator 530).\",\"decision_rule\":\"The creative edit adding the opening line successfully improved primary cost per outcome while maintaining secondary paid pickup cancellation rate below the 8.0 percent limit.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_378\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-25.\"},{\"source_id\":\"scope_215\",\"detail\":\"Eligible scope Los Angeles (Instagram/instagram_feed, cap $135).\"},{\"source_id\":\"delivery_657\",\"detail\":\"ad_102 in scope_215 on 2026-07-12: spend $637.14, clicks 1532, impressions 32753.\"},{\"source_id\":\"outcome-report_1370\",\"detail\":\"ad_102 (delivery_657) fulfilled_paid_featured_tiramisu_drink_order=78 (reported 2026-07-15).\"},{\"source_id\":\"secondary-report_752\",\"detail\":\"ad_102 (delivery_657) paid_pickup_cancellation_rate: 35/530 over 3d (reported 2026-07-22).\"},{\"source_id\":\"delivery_658\",\"detail\":\"ad_175 in scope_215 on 2026-07-12: spend $637.14, clicks 1654, impressions 32753.\"},{\"source_id\":\"outcome-report_1372\",\"detail\":\"ad_175 (delivery_658) fulfilled_paid_featured_tiramisu_drink_order=162 (reported 2026-07-15).\"},{\"source_id\":\"secondary-report_753\",\"detail\":\"ad_175 (delivery_658) paid_pickup_cancellation_rate: 40/540 over 3d (reported 2026-07-22).\"},{\"source_id\":\"ab-test_378\",\"detail\":\"Completed A/B comparison ab-test_378 across deliveries ['delivery_657'].\"}]",
+    "rationale": "The account team credits the single creative edit in ad_175 for improving fulfilled paid featured-drink orders. In test ab-test_378, control ad_102 spent 637.14 USD to generate 78 qualifying outcomes at 8.17 USD per outcome, with a paid pickup cancellation rate of 6.6 percent (numerator 35, denominator 530). Treatment ad_175 spent 637.14 USD to generate 162 qualifying outcomes at 3.93 USD per outcome, with a paid pickup cancellation rate of 7.41 percent (numerator 40, denominator 540), meeting the <= 8.0 percent limit. For the current request, the allocated budget is 135.0 USD for ad_175 with 0 USD unallocated, distinct from historical spend of 637.14 USD."
+  }
+}

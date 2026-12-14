@@ -1,0 +1,81 @@
+{
+  "case_id": "case_473",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_951"
+        },
+        "spend_usd": 789.53,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 609
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "spend_usd": 789.53,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 646
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_473",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_952\"},\"allocation_usd\":77}]",
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_951\"},\"spend_usd\":789.53,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.6,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":609}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_952\"},\"spend_usd\":789.53,\"qualifying_outcomes\":56,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.26,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":34,\"denominator\":646}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_473\",\"detail\":\"Budget $155, objective cost_per_outcome, secondary limit invalid_estimate_rate <= 8.0%, cutoff 2026-11-05.\"},{\"source_id\":\"scope_951\",\"detail\":\"Eligible scope California (Instagram/instagram_feed, cap $70).\"},{\"source_id\":\"scope_952\",\"detail\":\"Eligible scope New York (Instagram/instagram_feed, no scope cap).\"},{\"source_id\":\"delivery_1769\",\"detail\":\"ad_37 in scope_951 on 2026-10-15: spend $789.53, clicks 2677, impressions 69680.\"},{\"source_id\":\"outcome-report_3718\",\"detail\":\"ad_37 (delivery_1769) first_completed_eligible_trade_in_estimate=98 (reported 2026-10-18).\"},{\"source_id\":\"secondary-report_1838\",\"detail\":\"ad_37 (delivery_1769) invalid_estimate_rate: 28/609 over 3d (reported 2026-10-21).\"},{\"source_id\":\"ad-limit_371\",\"detail\":\"Ad limit for ad_37 in scope_951: max_spend_usd=$0.0 (Updated operations approval for supported trade-in devices before the price list changes. Availability is local and cannot be transferred.).\"},{\"source_id\":\"delivery_1770\",\"detail\":\"ad_38 in scope_952 on 2026-10-15: spend $789.53, clicks 2320, impressions 62754.\"},{\"source_id\":\"outcome-report_3720\",\"detail\":\"ad_38 (delivery_1770) first_completed_eligible_trade_in_estimate=56 (reported 2026-10-18).\"},{\"source_id\":\"secondary-report_1839\",\"detail\":\"ad_38 (delivery_1770) invalid_estimate_rate: 34/646 over 3d (reported 2026-10-20).\"},{\"source_id\":\"ad-limit_373\",\"detail\":\"Ad limit for ad_38 in scope_952: max_spend_usd=$77.0 (Approved local backup capacity.).\"}]",
+    "rationale": "For campaign_08 (case_473), the request asks which additional spend we can actually use for first completed eligible trade-in estimates before the next operating cutoff on 2026-11-09, given a budget_usd of 155.0. Looking at the deterministic allocations and ad limits: for scope_951 (California), ad_37 had a provisional max_spend_usd of 155.0 under ad-limit_370, but under ad-limit_371 on 2026-11-04, the max_spend_usd was updated to 0.0 with remaining_capacity 0 due to local operations approval constraints where availability cannot be transferred. For scope_952 (New York), ad_38 has a deterministic allocation of 77 USD under deterministic_allocations with an approved local backup capacity of 77.0 USD under ad-limit_373, and a deterministic_unallocated_budget_usd of 78 USD. Historical spend_usd in decision_metrics for ad_37 is 789.53 USD (with 98 qualifying outcomes, a cost_per_outcome of 8.06 USD, and an invalid_estimate_rate of 4.6% meeting the limit of <=8.0%), and for ad_38 spend_usd is 789.53 USD (with 56 qualifying outcomes, a cost_per_outcome of 14.1 USD, and an invalid_estimate_rate of 5.26% meeting the limit of <=8.0%). Therefore, the additional spend we can actually use is restricted entirely to the available allocation and unallocated budget for scope_952 (New York), totaling 77.0 USD in allocation and 78 USD in unallocated budget, while scope_951 has 0.0 USD available."
+  }
+}

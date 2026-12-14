@@ -1,0 +1,81 @@
+{
+  "case_id": "case_602",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 205
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 584
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_602",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1047\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1047\"},\"spend_usd\":384.1,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":4.88,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":10,\"denominator\":205}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1047\"},\"spend_usd\":384.1,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.49,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":44,\"denominator\":584}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_602\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff 2026-08-28.\"},{\"source_id\":\"scope_1047\",\"detail\":\"Eligible scope Texas (Facebook/facebook_feed, cap $120).\"},{\"source_id\":\"delivery_1905\",\"detail\":\"ad_131 in scope_1047 on 2026-04-16: spend $384.1, clicks 1152, impressions 28861.\"},{\"source_id\":\"outcome-report_4006\",\"detail\":\"ad_131 (delivery_1905) verified_first_sandbox_campaign_published=110 (reported 2026-04-20).\"},{\"source_id\":\"secondary-report_1974\",\"detail\":\"ad_131 (delivery_1905) first_sandbox_publish_failure_rate: 10/205 over 3d (reported 2026-04-22).\"},{\"source_id\":\"delivery_1906\",\"detail\":\"ad_132 in scope_1047 on 2026-04-16: spend $384.1, clicks 1776, impressions 44000.\"},{\"source_id\":\"outcome-report_4008\",\"detail\":\"ad_132 (delivery_1906) verified_first_sandbox_campaign_published=70 (reported 2026-04-20).\"},{\"source_id\":\"secondary-report_1975\",\"detail\":\"ad_132 (delivery_1906) first_sandbox_publish_failure_rate: 44/584 over 3d (reported 2026-04-21).\"}]",
+    "rationale": "For campaign_28 under case_602, the request specifies a budget allocation of 120.0 USD for scope_1047 (Texas, mobile, iOS). Historically, ad_131 achieved 110 qualifying outcomes with a spend of 384.1 USD and a cost per outcome of 3.49 USD, while maintaining a first_sandbox_publish_failure_rate of 4.88 percent (10 failures out of 205, meeting the <= 10.0 percent limit). By contrast, ad_132 had a spend of 384.1 USD, 70 outcomes, a higher cost per outcome of 5.49 USD, and a first_sandbox_publish_failure_rate of 7.53 percent (44 failures out of 584). Therefore, ad_131 is the most efficient qualified delivery for verified first sandbox campaigns published. Unallocated budget is 0.0 USD."
+  }
+}

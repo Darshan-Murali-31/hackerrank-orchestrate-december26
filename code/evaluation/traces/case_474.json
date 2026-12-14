@@ -1,0 +1,84 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3725.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6749.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 744
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_123",
+    "ad_182"
+  ],
+  "output_row": {
+    "case_id": "case_474",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"value\":3725.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":40,\"denominator\":605}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6749.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.53,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":56,\"denominator\":744}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"ad_copy\",\"reference\":\"ad_182\",\"proposed_change\":\"Keep the winning ad copy introduced in ad_182: 'Check availability for the Coastal Collection open earbuds first.\\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.'\",\"reason\":\"Ad_182 outperformed the baseline ad_123 in net value ($6,749.68 vs $3,725.68) and qualifying outcomes (176 vs 104) while maintaining an acceptable return rate of 7.53%.\",\"source_id\":\"ab-test_474\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_474\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"media_path\":\"media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"treatment\":{\"ad_copy\":\"Check availability for the Coastal Collection open earbuds first.\\nLooking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.\",\"media_path\":\"media/bose/coastal-sport-open-earbuds-2400310990780695.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Shop Now\"},\"varied\":[\"ad_copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm B (ad_182) generated USD 6,749.68 in net value across 176 qualifying outcomes with a 7.53% return rate (numerator 56, denominator 744) and 642.32 USD spend, outperforming Arm A (ad_123) which generated USD 3,725.68 in net value across 104 qualifying outcomes with a 6.61% return rate (numerator 40, denominator 605) and 642.32 USD spend.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_474\",\"detail\":\"Budget $155, objective net_value, secondary limit coastal_collection_return_rate <= 8.0%, cutoff 2026-06-20.\"},{\"source_id\":\"scope_231\",\"detail\":\"Eligible scope New York (Instagram/instagram_feed, cap $155).\"},{\"source_id\":\"delivery_681\",\"detail\":\"ad_123 in scope_231 on 2026-06-03: spend $642.32, clicks 1808, impressions 42176.\"},{\"source_id\":\"outcome-report_1418\",\"detail\":\"ad_123 (delivery_681) retained_eligible_coastal_collection_order=104 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_777\",\"detail\":\"ad_123 (delivery_681) coastal_collection_return_rate: 40/605 over 7d (reported 2026-06-14).\"},{\"source_id\":\"delivery_682\",\"detail\":\"ad_182 in scope_231 on 2026-06-03: spend $642.32, clicks 2035, impressions 42176.\"},{\"source_id\":\"outcome-report_1420\",\"detail\":\"ad_182 (delivery_682) retained_eligible_coastal_collection_order=176 (reported 2026-06-11).\"},{\"source_id\":\"secondary-report_778\",\"detail\":\"ad_182 (delivery_682) coastal_collection_return_rate: 56/744 over 7d (reported 2026-06-14).\"},{\"source_id\":\"ab-test_474\",\"detail\":\"Completed A/B comparison ab-test_474 across deliveries ['delivery_681'].\"}]",
+    "rationale": "The team can and should apply the proposed creative edit (ad_182) in New York before the next flight. The A/B test results confirm that ad_182 outperformed the control ad_123, yielding a net value of USD 6,749.68 versus USD 3,725.68, and 176 qualifying outcomes versus 104, while keeping the coastal collection return rate at 7.53% (below the 8.0% limit). The requested allocation of USD 155.0 for ad_182 under scope_231 is fully supported by these historical metrics (where historical spend for ad_182 was USD 642.32)."
+  }
+}

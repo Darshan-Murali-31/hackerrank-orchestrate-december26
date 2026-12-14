@@ -1,0 +1,84 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 750
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [
+    "ad_101",
+    "ad_102"
+  ],
+  "output_row": {
+    "case_id": "case_141",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_387\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_387\"},\"spend_usd\":898.7,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":9.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":false,\"numerator\":45,\"denominator\":500}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_387\"},\"spend_usd\":898.7,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8.0,\"meets_limit\":true,\"numerator\":45,\"denominator\":750}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_141\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit paid_pickup_cancellation_rate <= 8.0%, cutoff 2026-07-26.\"},{\"source_id\":\"scope_387\",\"detail\":\"Eligible scope Los Angeles (Facebook/facebook_feed, cap $135).\"},{\"source_id\":\"delivery_903\",\"detail\":\"ad_102 in scope_387 on 2026-07-08: spend $898.7, clicks 1213, impressions 43549.\"},{\"source_id\":\"outcome-report_1835\",\"detail\":\"ad_102 (delivery_903) fulfilled_paid_featured_tiramisu_drink_order=210 (reported 2026-07-11).\"},{\"source_id\":\"secondary-report_972\",\"detail\":\"ad_102 (delivery_903) paid_pickup_cancellation_rate: 45/500 over 3d (reported 2026-07-11).\"},{\"source_id\":\"delivery_904\",\"detail\":\"ad_101 in scope_387 on 2026-07-08: spend $898.7, clicks 1686, impressions 41174.\"},{\"source_id\":\"outcome-report_1837\",\"detail\":\"ad_101 (delivery_904) fulfilled_paid_featured_tiramisu_drink_order=160 (reported 2026-07-11).\"},{\"source_id\":\"secondary-report_973\",\"detail\":\"ad_101 (delivery_904) paid_pickup_cancellation_rate: 45/750 over 3d (reported 2026-07-11).\"}]",
+    "rationale": "For campaign_22 and scope_387, ad_101 is allocated the next $135 (budget_usd = 135.0, deterministic_allocations = [{'ad_variant_id': 'ad_101', 'scope': {'scope_id': 'scope_387'}, 'allocation_usd': 135}]). Ad ad_101 achieved a confirmed cost per fulfilled featured-drink order of $5.62 with a paid pickup cancellation rate of 6.0% (numerator 45, denominator 750), which meets the limit of <= 8.0%. On the other hand, ad_102 achieved a cost per outcome of $4.28 but failed the secondary limit with a paid pickup cancellation rate of 9.0% (numerator 45, denominator 500), exceeding the 8% cap. Therefore, ad_101 is selected to earn the next $135 within the specified constraints."
+  }
+}

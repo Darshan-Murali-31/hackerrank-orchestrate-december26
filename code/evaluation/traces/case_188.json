@@ -1,0 +1,81 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 424
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_188",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1156\"},\"allocation_usd\":150}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_1156\"},\"spend_usd\":539.52,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.0,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":400}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_1156\"},\"spend_usd\":539.52,\"qualifying_outcomes\":128,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":32,\"denominator\":424}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_188\",\"detail\":\"Budget $150, objective cost_per_outcome, secondary limit eligible_case_return_rate <= 10.0%, cutoff 2026-05-15.\"},{\"source_id\":\"scope_1156\",\"detail\":\"Eligible scope Mumbai (Instagram/instagram_feed, cap $150).\"},{\"source_id\":\"delivery_2065\",\"detail\":\"ad_33 in scope_1156 on 2025-12-30: spend $539.52, clicks 2416, impressions 86058.\"},{\"source_id\":\"outcome-report_4340\",\"detail\":\"ad_33 (delivery_2065) retained_eligible_stack_case_order=128 (reported 2026-01-06).\"},{\"source_id\":\"secondary-report_2119\",\"detail\":\"ad_33 (delivery_2065) eligible_case_return_rate: 32/400 over 7d (reported 2026-01-06).\"},{\"source_id\":\"ad-limit_665\",\"detail\":\"Ad limit for ad_33 in scope_1156: max_spend_usd=$150.0 (Cross-check this unit against the same placement sign-off. The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.).\"},{\"source_id\":\"delivery_2066\",\"detail\":\"ad_34 in scope_1156 on 2025-12-30: spend $539.52, clicks 2729, impressions 98048.\"},{\"source_id\":\"outcome-report_4342\",\"detail\":\"ad_34 (delivery_2066) retained_eligible_stack_case_order=128 (reported 2026-01-06).\"},{\"source_id\":\"secondary-report_2120\",\"detail\":\"ad_34 (delivery_2066) eligible_case_return_rate: 32/424 over 7d (reported 2026-01-06).\"},{\"source_id\":\"ad-limit_662\",\"detail\":\"Ad limit for ad_34 in scope_1156: max_spend_usd=$118.0 (The paid unit accepts exactly one image. Show a real hand holding the dark-red case and keep the visible camera cutout. The cover showing multiple colorways is not the accepted render.).\"}]",
+    "rationale": "For campaign_07 in scope_1156 (Mumbai mobile placement), ad_33 has a deterministic allocation of USD 150.0 against a total request budget of USD 150.0, with zero unallocated budget. Historical decision metrics show ad_33 achieved a spend_usd of 539.52, 128 qualifying outcomes, a cost per retained eligible case order of 4.21 USD, and an eligible case return rate of 8.0 percent (numerator 32, denominator 400), meeting the secondary limit of <= 10.0 percent. Ad_34 achieved a spend_usd of 539.52, 128 qualifying outcomes, a cost per outcome of 4.21 USD, and a return rate of 7.55 percent (numerator 32, denominator 424). Ad limits specify that the paid unit accepts exactly one image showing a real hand holding the dark-red case while keeping the visible camera cutout."
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 62
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 106
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_103",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":130}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.74,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":11,\"denominator\":62}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20.0,\"meets_limit\":true,\"numerator\":18,\"denominator\":106}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_103\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit qualified_demo_no_show_rate <= 20.0%, cutoff 2026-01-15.\"},{\"source_id\":\"scope_1115\",\"detail\":\"Eligible scope Northeast (LinkedIn/linkedin_feed, cap $130).\"},{\"source_id\":\"delivery_2008\",\"detail\":\"ad_54 in scope_1115 on 2025-07-22: spend $315.6, clicks 399, impressions 19118.\"},{\"source_id\":\"outcome-report_4219\",\"detail\":\"ad_54 (delivery_2008) attended_qualified_token_spend_demo=24 (reported 2025-07-27).\"},{\"source_id\":\"secondary-report_2071\",\"detail\":\"ad_54 (delivery_2008) qualified_demo_no_show_rate: 11/62 over 3d (reported 2025-07-25).\"},{\"source_id\":\"ad-limit_647\",\"detail\":\"Ad limit for ad_54 in scope_1115: max_spend_usd=$130.0 (Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.).\"},{\"source_id\":\"delivery_2009\",\"detail\":\"ad_55 in scope_1115 on 2025-07-22: spend $315.6, clicks 500, impressions 19078.\"},{\"source_id\":\"outcome-report_4221\",\"detail\":\"ad_55 (delivery_2009) attended_qualified_token_spend_demo=24 (reported 2025-07-27).\"},{\"source_id\":\"secondary-report_2072\",\"detail\":\"ad_55 (delivery_2009) qualified_demo_no_show_rate: 18/106 over 3d (reported 2025-07-27).\"},{\"source_id\":\"ad-limit_644\",\"detail\":\"Ad limit for ad_55 in scope_1115: max_spend_usd=$108.0 (Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo.).\"}]",
+    "rationale": "For the Northeast Ramp follow-up slot under scope_1115, ad_54 is eligible with an allocated budget of USD 130.0 and historical spend of USD 315.6 achieving 24 qualifying outcomes, a cost per attended qualified demo of USD 13.15, and a secondary qualified demo no-show rate of 17.74 percent (meeting the limit of <= 20.0 percent)."
+  }
+}

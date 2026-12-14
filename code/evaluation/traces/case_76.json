@@ -1,0 +1,81 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": false,
+          "numerator": 90,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": true,
+          "numerator": 97,
+          "denominator": 110
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_76",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"allocation_usd\":135}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":288,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":83.33,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":false,\"numerator\":90,\"denominator\":108}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_353\"},\"spend_usd\":1234.08,\"qualifying_outcomes\":192,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"approved_poster_share_of_qr_entries\",\"value\":88.18,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":88.0,\"meets_limit\":true,\"numerator\":97,\"denominator\":110}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_76\",\"detail\":\"Budget $135, objective cost_per_outcome, secondary limit approved_poster_share_of_qr_entries >= 88.0%, cutoff 2026-12-11.\"},{\"source_id\":\"scope_353\",\"detail\":\"Eligible scope Greater London (YouTube/youtube_in_feed, cap $135).\"},{\"source_id\":\"delivery_850\",\"detail\":\"ad_21 in scope_353 on 2026-11-26: spend $1234.08, clicks 4762, impressions 112437.\"},{\"source_id\":\"outcome-report_1710\",\"detail\":\"ad_21 (delivery_850) confirmed_eligible_gift_claim=288 (reported 2026-12-03).\"},{\"source_id\":\"secondary-report_2511\",\"detail\":\"ad_21 (delivery_850) approved_poster_share_of_qr_entries: 90/108 over 7d (reported 2026-12-10).\"},{\"source_id\":\"delivery_851\",\"detail\":\"ad_23 in scope_353 on 2026-11-26: spend $1234.08, clicks 5492, impressions 106987.\"},{\"source_id\":\"outcome-report_1712\",\"detail\":\"ad_23 (delivery_851) confirmed_eligible_gift_claim=192 (reported 2026-12-03).\"},{\"source_id\":\"secondary-report_2512\",\"detail\":\"ad_23 (delivery_851) approved_poster_share_of_qr_entries: 97/110 over 7d (reported 2026-12-10).\"}]",
+    "rationale": "For campaign_04 in scope_353 (Greater London), the requested allocation budget for ad_23 is USD 135.0, distinct from historical spend_usd of 1234.08. Variant ad_23 achieved 192 qualifying outcomes at a cost per confirmed free-gift claim of 6.43 USD. Its secondary metric, approved_poster_share_of_qr_entries, reached 88.18 percent (numerator 97, denominator 110), meeting the >= 88.0 limit. By comparison, variant ad_21 recorded historical spend_usd of 1234.08, 288 qualifying outcomes, a cost per outcome of 4.29 USD, and an approved_poster_share_of_qr_entries of 83.33 percent (numerator 90, denominator 108), which failed the 88.0 limit."
+  }
+}

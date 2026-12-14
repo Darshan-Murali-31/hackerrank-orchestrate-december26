@@ -1,0 +1,81 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_58",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"allocation_usd\":120}]",
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_241\"},\"spend_usd\":615.9,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.89,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":28,\"denominator\":315}},{\"ad_variant_id\":\"ad_184\",\"scope\":{\"scope_id\":\"scope_241\"},\"spend_usd\":615.9,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.77,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":50,\"denominator\":570}}]",
+    "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"ad_copy\",\"reference\":\"ad_184\",\"proposed_change\":\"Incorporate the prefix line: Create a draft in the sandbox, then publish your first test campaign. before the original ad copy.\",\"reason\":\"The variant ad_184 includes this expanded opening, but its primary outcome is still pending confirmation whereas ad_131 has confirmed outcome performance.\",\"source_id\":\"ad_184\"}]",
+    "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_58\",\"arms\":[\"arm_01\",\"arm_02\"],\"control\":{\"ad_copy\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"media_path\":\"media/linkedin/designed-to-work-1117316390974202.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"treatment\":{\"ad_copy\":\"Create a draft in the sandbox, then publish your first test campaign.\\nNew to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"media_path\":\"media/linkedin/designed-to-work-1117316390974202.jpg\",\"start_ms\":null,\"end_ms\":null,\"cta\":\"Learn More\"},\"varied\":[\"The caption adds 'Create a draft in the sandbox, then publish your first test campaign.' before the original first sentence.\"],\"held_fixed\":[\"Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window.\"],\"finding\":\"Incumbent ad_131 achieved 55 qualifying outcomes with a confirmed cost per outcome of 11.2 USD and a first sandbox publish failure rate of 8.89 percent (numerator 28, denominator 315, limit <= 10.0 percent, meets limit: true). Treatment ad_184 has spend_usd of 615.9, pending primary status, and a first sandbox publish failure rate of 8.77 percent (numerator 50, denominator 570, limit <= 10.0 percent, meets limit: true).\",\"decision_rule\":\"Finance ad_131 for the next enrollment given its confirmed primary status and meeting the secondary failure rate threshold of <= 10.0 percent.\"}]",
+    "evidence_refs_json": "[{\"source_id\":\"case_58\",\"detail\":\"Budget $120, objective cost_per_outcome, secondary limit first_sandbox_publish_failure_rate <= 10.0%, cutoff 2026-08-28.\"},{\"source_id\":\"scope_241\",\"detail\":\"Eligible scope Texas (LinkedIn/linkedin_feed, cap $120).\"},{\"source_id\":\"delivery_697\",\"detail\":\"ad_131 in scope_241 on 2026-05-25: spend $615.9, clicks 1096, impressions 35519.\"},{\"source_id\":\"outcome-report_1450\",\"detail\":\"ad_131 (delivery_697) verified_first_sandbox_campaign_published=55 (reported 2026-05-29).\"},{\"source_id\":\"secondary-report_795\",\"detail\":\"ad_131 (delivery_697) first_sandbox_publish_failure_rate: 28/315 over 3d (reported 2026-06-04).\"},{\"source_id\":\"delivery_698\",\"detail\":\"ad_184 in scope_241 on 2026-05-25: spend $369.55, clicks 890, impressions 21310.\"},{\"source_id\":\"delivery_699\",\"detail\":\"ad_184 in scope_241 on 2026-05-25: spend $246.35, clicks 563, impressions 14209.\"},{\"source_id\":\"outcome-report_5213\",\"detail\":\"ad_184 (delivery_698) verified_first_sandbox_campaign_published=None (reported 2026-08-28).\"},{\"source_id\":\"outcome-report_5215\",\"detail\":\"ad_184 (delivery_699) verified_first_sandbox_campaign_published=None (reported 2026-08-28).\"},{\"source_id\":\"secondary-report_796\",\"detail\":\"ad_184 (delivery_698) first_sandbox_publish_failure_rate: 30/355 over 3d (reported 2026-06-04).\"},{\"source_id\":\"secondary-report_797\",\"detail\":\"ad_184 (delivery_699) first_sandbox_publish_failure_rate: 20/215 over 3d (reported 2026-06-04).\"},{\"source_id\":\"ab-test_58\",\"detail\":\"Completed A/B comparison ab-test_58 across deliveries ['delivery_697'].\"},{\"source_id\":\"ad_184\",\"detail\":\"Ad ad_184 (campaign): media=media/linkedin/designed-to-work-1117316390974202.jpg.\"}]",
+    "rationale": "For campaign_28 in Texas (scope_241), the assigned budget of USD 120.0 is allocated to ad_131. Across historical delivery, ad_131 generated 55 qualifying outcomes with a confirmed cost per outcome of 11.2 USD and a confirmed first sandbox publish failure rate of 8.89 percent (28 numerator out of 315 denominator), which satisfies the <= 10.0 percent secondary metric limit. Meanwhile, ad_184 (treatment) has a pending primary outcome status with 50 failures out of 570 (8.77 percent failure rate). Therefore, Texas should continue financing ad_131 for the next enrollment."
+  }
+}

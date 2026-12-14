@@ -1,0 +1,81 @@
+{
+  "case_id": "case_87",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "deterministic": {
+    "allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "spend_usd": 77.87,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_360"
+        },
+        "spend_usd": 77.87,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 102
+        }
+      }
+    ],
+    "test_feasibility": null
+  },
+  "creative_inspections_keys": [],
+  "output_row": {
+    "case_id": "case_87",
+    "allocations_json": "[{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"allocation_usd\":65}]",
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.38,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":9,\"denominator\":122}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_360\"},\"spend_usd\":77.87,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.84,\"unit\":\"percent\",\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10.0,\"meets_limit\":true,\"numerator\":8,\"denominator\":102}}]",
+    "creative_recommendations_json": "[]",
+    "comparisons_json": "[]",
+    "evidence_refs_json": "[{\"source_id\":\"case_87\",\"detail\":\"Budget $130, objective cost_per_outcome, secondary limit seven_day_uninstall_rate <= 10.0%, cutoff 2026-06-02.\"},{\"source_id\":\"scope_360\",\"detail\":\"Eligible scope Seattle (Facebook/facebook_feed, cap $130).\"},{\"source_id\":\"delivery_861\",\"detail\":\"ad_13 in scope_360 on 2026-05-22: spend $77.87, clicks 260, impressions 5365.\"},{\"source_id\":\"outcome-report_1738\",\"detail\":\"ad_13 (delivery_861) first_fulfilled_attributed_app_order=None (reported 2026-05-30).\"},{\"source_id\":\"secondary-report_930\",\"detail\":\"ad_13 (delivery_861) seven_day_uninstall_rate: 9/122 over 7d (reported 2026-05-30).\"},{\"source_id\":\"delivery_862\",\"detail\":\"ad_12 in scope_360 on 2026-05-22: spend $77.87, clicks 300, impressions 6585.\"},{\"source_id\":\"outcome-report_1737\",\"detail\":\"ad_12 (delivery_862) first_fulfilled_attributed_app_order=13 (reported 2026-05-26).\"},{\"source_id\":\"secondary-report_931\",\"detail\":\"ad_12 (delivery_862) seven_day_uninstall_rate: 8/102 over 7d (reported 2026-05-30).\"},{\"source_id\":\"ad-limit_77\",\"detail\":\"Ad limit for ad_12 in scope_360: max_spend_usd=$65.0 (Current approved ceiling for this delivery line.).\"}]",
+    "rationale": "Regarding the request to commit the remaining $130 today for campaign_03 under scope_360, the deterministic allocation assigns $65 to ad_12 with a deterministic unallocated budget of $65. Historical spend shows ad_12 spent $77.87 and achieved 13 qualifying outcomes with a confirmed cost per outcome of $5.99 and a seven-day uninstall rate of 7.84% (numerator: 8, denominator: 102), meeting the <= 10.0% limit. Variant ad_13 spent $77.87 with 0 qualifying outcomes and a seven-day uninstall rate of 7.38% (numerator: 9, denominator: 122), showing pending primary status. Since ad_12 has achieved 13 confirmed outcomes (exceeding the required at least 11 confirmed outcomes before funding an unproven option), we can fund ad_12 up to its maximum spend limit of $65.00 from ad-limit_77."
+  }
+}
